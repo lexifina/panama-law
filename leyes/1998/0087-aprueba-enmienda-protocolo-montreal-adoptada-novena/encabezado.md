@@ -1,0 +1,1 @@
+LEY N* 87 (De 30 de noviembre de 1998) Por la cual se Eruena la ENMIENDA DEL PROTOCOLO DE MONTREAL, Adopzada en la Novena Revnión da EIstacos Partes, celebrada en Montr=al del 15 ai 17 de septierbre de 1997 A ASAMBLEA LEGISLATIVA TICRITA
