@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 20 (DE. 25 DE ENERG DE 1970) Por el cua? se adiciona el Artículo 36 de la Ley No. 11 de 7 de febrero de 1956, Orgánica del Banco Nacional de Panamá. La Junta Provisional de Gobierno, DECRETA":
