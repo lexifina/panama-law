@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 78 (BE 18 DE DICIEMBRE DE 1968) LA por el cual se modifica el Artículo 29 de la Ley No. 76 de 28 de diciembre de 1961, adicionado per la Lev 92 de 30 de noviembre de 1903. La Junta Provisionci de CGnbierno,
