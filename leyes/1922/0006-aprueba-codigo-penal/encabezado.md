@@ -1,0 +1,1 @@
+LEY 6% DE 17 DE NOVIEMBRE DE 1922 EDICION OFICIAL PANAMA IMPRENTA NACIONAL 1923 4 170 S EC A ir (DE 1/ DE NOVIEMBRE) por la cual se aprueba el Código Penal, La Asamblea Nacional, de Panamá, DECRETA: e : 5 Artículo único.—Apruébase el siguiente “Código Penal.”. LIBRO I E De la ley penal en general. A TETULDOS De la vigencia y aplicación de la. Ley Penal.
