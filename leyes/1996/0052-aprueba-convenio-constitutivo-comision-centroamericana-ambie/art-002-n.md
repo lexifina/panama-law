@@ -1,0 +1,1 @@
+ARTICULO 2 N Modifícase el Artículo XV así: "ARTICULO XV. DEPOSITO. Los instrumentos de ratificación o de adhesión de este Convenio o sus enmiendas, según sea el caso, serán depositados en el Ministerio de Relaciones Exteriores de la República de Guatemala, el que enviará copia certificada de los mismos a las Cancillerías de los demás Estados Partes,"
