@@ -1,0 +1,1 @@
+DECRETO DE GABINETE No. 27 (De 7 de febrero de 1990) "Por el cual se crea la Fiscalía Delegada Il de la Procuraduría General de la Nación. EL CONSEJO DE GABINETE En uso de las facultades que le confiere el Estatuto de Retorno Inmediato a la Plenitud del Orden Constitucional y la Constitución Poítica de la República de Panamá, DECRETA:
