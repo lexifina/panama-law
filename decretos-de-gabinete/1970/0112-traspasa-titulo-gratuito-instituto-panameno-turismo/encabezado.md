@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 112 (DE 7 DE MATO DE 1970) Por el cual se a título gratuito al Instituto Panameño de Turismo un globo de terreno, parte de una Finca de propiedad de la Nación ubicada en el Distrito de Chame, Provincia de Panamá. La Junta Provisional de Cobierno DECRETA:
