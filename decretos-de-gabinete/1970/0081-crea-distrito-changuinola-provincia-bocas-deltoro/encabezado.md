@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 81 _ (DE 17 DE ABRIL DE 1970) Por el cual se crea el Distrito de Changuinola Y se elimina el Distrito, de Bastimentos, en la Pro. vincia de Bocas del Toro, La Junto Provisional de Gobieran DECRETA +
