@@ -1,0 +1,1 @@
+LEY 49 DE 1928 (DE 29 DE NOVIEMBRE) ror la cua: se faculta a) Poder Ejecutivo para la construcción de un edificio en la ciudad de La Palma, cabecera de la Provincia del Darién. La Asambles Nacional de Panamá, DECRETA:
