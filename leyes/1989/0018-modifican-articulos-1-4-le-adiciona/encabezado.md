@@ -1,0 +1,1 @@
+G.O. 21368 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 18 De 7 de agosto de 1989 Por la cual se modifican los artículos 1 y 4 y se le adiciona un nuevo artículo a la Ley 6 de 1987. LA ASAMBLEA LEGISLATIVA DECRETA:
