@@ -1,0 +1,1 @@
+G. O. 23846 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 30 (De 20 de julio de 1999) Por la cual se prorroga la vigencia del régimen de intereses preferenciales en ciertos préstamos hipotecarios LA ASAMBLEA LEGISLATIVA DECRETA:
