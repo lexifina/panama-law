@@ -1,0 +1,1 @@
+LEY NUMERO 21 LEY NUMERO 95 (DE 30 DE ABRIL DE 19493 D DE ABRIL DE 1f por la cual ss vota un crédito adicional al Presupuesto de trastos. . , . A se matnite La Asamblea Nacional de Ponamá, NI 18 de 17 de DECRETA: ultimo púrrafo N la parte prim o are. A del Artiento 1% cel Decreto Leg
