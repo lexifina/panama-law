@@ -1,0 +1,1 @@
+G.O. 20186 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 40 De 8 de noviembre de 1984 Por la cual se reorganiza la Dirección General para el Desarrollo de la Comunidad, se reforma la Ley 102 de 30 de diciembre de 1974. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
