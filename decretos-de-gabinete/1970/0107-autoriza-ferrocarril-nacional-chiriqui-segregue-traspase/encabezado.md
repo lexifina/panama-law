@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 107 (DE 7 DE MAYO DE 1970) “Por el cual se autoriza al Ferrocarril Nacio nal de Chiriguí para que segregte y traspase, a título gratuito, a la Asociación de Periodistas de Chiriqui, vn Jota de terreno”. La Junta Provisional de Gobierno; DECRETA:
