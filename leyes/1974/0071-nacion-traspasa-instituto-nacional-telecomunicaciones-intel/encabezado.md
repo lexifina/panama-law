@@ -1,0 +1,1 @@
+G.O.17681 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 71 (De 6 de Septiembre de 1974) Por la cual la Nación traspasa al Instituto Nacional de Telecomunicaciones (INTEL) los bienes y activos adquiridos de la empresa COMUNICACIONES S.A. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
