@@ -1,0 +1,1 @@
+G.O.17774 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 100 (De 30 de Diciembre de 1974) Por la cual se reorganiza el Registro Civil EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA: TÍTULO I De la Organización y Funciones
