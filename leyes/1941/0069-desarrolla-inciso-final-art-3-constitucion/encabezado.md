@@ -1,0 +1,1 @@
+LEY NUMERO 69 (DE 11 DE JUNIO DE 1941) por la cual se desarrolla el inciao final del avticulo 8* de la Constitución Nacional, se dictan otras disposiciones, y se reforman e! inciso 59 del artículo 18 de la Ley número 15, el artículo 419 dal Código Judicial y el artículo 111 del Código Civil, La ASAMBLEA NACIONAL DE PAÑANA, DECRETA
