@@ -1,0 +1,1 @@
+Comuníquese y publíquese. (Fdo) ARNULFO ARIAS. El Ministro de Educación, Encargato del Mi- nisterio de Relaciones Exteriores, (Fdo) JosE PEZET. —e——————”¡—— PODER EJECUTIVO NACIONAL Ministerio de Gobierno y Justicia SINO183IS ISNVIOYYOYUd
