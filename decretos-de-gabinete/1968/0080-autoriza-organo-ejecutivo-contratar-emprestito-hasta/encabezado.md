@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 80 (DE 18 DE DICIEMBRE DE 1968) por el cual se concede una autorización al Organo Ejecutivo, para contratar un Empréstito Nacional. Le Junta Provisional de Gobierno, DECRETA:
