@@ -1,0 +1,1 @@
+G. O. 18318 ASAMBLEA NACIONAL – REPÚBLICA DE PANAMÁ LEY 13 (de 31 de marzo de 1977) Por la cual se autoriza a la Corporación para el Desarrollo Integral del Bayano para que celebre contratos con las sociedades Multiply International Limited y Multiply Development Corporation, Limited. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
