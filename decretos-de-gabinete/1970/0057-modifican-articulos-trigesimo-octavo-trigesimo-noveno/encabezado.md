@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 57 : (DE 17 DE MARZO DE 1970) “Por el-cual se modifican los Artículos Trigésimo Octavo , Trigésimo Noveno del Decreto de Gabihete-N*? 224-de 16 de julio de 1989, se adiciona un Artículo nuevo y se dictan otras medidas para reprimir los juegos clandestinos. La Junta Provisional de Gobierno, - DECRETA:
