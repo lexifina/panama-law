@@ -1,0 +1,1 @@
+G.O. 23279 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No.17 De 1 de mayo de 1997 Por la cual se Desarrolla el Artículo 283 de la Constitución Política y se Establece el Régimen Especial de las Cooperativas LA ASAMBLEA LEGISLATIVA DECRETA: Título I Cooperativas Capítulo I Disposiciones Generales
