@@ -1,0 +1,1 @@
+Artículo único Deciárase insub sistente el ombremierto hecho an el señor “así Ayarra particemiembro del persona! docente de-ivo, escusias prh marlss de la Repr” iones de es, Comunigiuaseablece la Ley 19 54. Dado en T - y stete
