@@ -1,0 +1,1 @@
+G.O. 24297 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 19 De 4 de mayo de 2001 Que crea un Régimen Fiscal y Aduanero Especial de Zona Franca Turística y de Apoyo Logístico Multimodal en Barú LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I La Zona Franca
