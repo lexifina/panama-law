@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 75 (DE 8 DE ABRIL DE 1970) “Por el cuál se crea un csrgo de Secretaria Administrativa en la Embajad: de Panamá | en Costa Rica, -— La Junta Provisional de Gobierno Me DECRETA: -.
