@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 148 (DE 4 DE JUNIO de 1970) por el cual se modifiea el artículo 34 de la Ley 48 de 31 de enero de 1963 y se derogan los artículos 85 y 36 de la misma Ley. La Junta Provisional de Gobierno, DECRETA:
