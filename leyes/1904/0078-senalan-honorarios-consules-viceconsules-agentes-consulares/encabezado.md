@@ -1,0 +1,1 @@
+LEY 78 DE 1904, (DE 21 DE JUNIO), por le cun] se señalan houorarios 4 los Cóneules, Vieccónsujes y Agentes Consuluros:de la Republica que no gocen dé sueldo -fijó, La Gonzención Nacional de Panamá, DECRETA;
