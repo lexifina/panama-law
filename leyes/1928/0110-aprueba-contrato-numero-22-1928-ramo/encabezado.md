@@ -1,0 +1,1 @@
+LEY 110 DE 1928 (DE 28 DE DICIEMBRE) porta cual se aprueba el Contrato número 22 de 1928, del Tamo de - Hacienda y Tesoro, celebrado con los señores Pinei Hermanos. La Asamblea Nucional de Panamá, DECRETA: “
