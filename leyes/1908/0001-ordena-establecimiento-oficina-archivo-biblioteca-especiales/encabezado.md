@@ -1,0 +1,1 @@
+LEY 1.* DE 1908, : (DE 25 DE SEPTIEMBRE), "por el cualse ordena el establecimtento de ¡una oficina para Archivo y de una Biblioteca especiales para la Asamblea Nacional; La Asamblea Nacional, DECSETA:"
