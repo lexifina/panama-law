@@ -1,0 +1,1 @@
+G.O.23698 ASAMBLEA NACIONAL REPÚBLICA DE PANAMÁ LEY 97 (De 21 de diciembre de 1998) Por la cual se crea el Ministerio de Economía y Finanzas y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
