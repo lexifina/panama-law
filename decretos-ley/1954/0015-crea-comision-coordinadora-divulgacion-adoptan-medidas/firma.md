@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los tres días del mes de Septiembre de mil novecientos cincuenta y cuatro. El Presidente, AQUILINO SANCHEZ G. El Vice-Presidente, Emiliano Márquez T. Los Comisionados: Tomás Rodrigo Arias Claudio C. Cedeño. Por el Secretario General, Francisco Bravo, / Sub-Secretario General a . q APRUEBANSE CREDITOS EXTRAORDINARIOS
