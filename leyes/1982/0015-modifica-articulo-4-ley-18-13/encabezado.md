@@ -1,0 +1,1 @@
+G.O.19578 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 15 (De 28 de mayo de 1982) Por la cual se modifica el artículo 4 de la Ley 18 de 13 de agosto de 1981, modificada por la Ley 7 de 17 de marzo de 1982. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
