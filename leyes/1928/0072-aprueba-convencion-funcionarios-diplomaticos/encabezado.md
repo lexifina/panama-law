@@ -1,0 +1,1 @@
+Ley 72 de 1928. de 19 de Picienbre. por la — y cual se aprteba UNA Convención sobre " Funcionarios Diplomáticos.. 18635 | Edictos . 18691 PopE ER Lecistátivo. LEY 72 DE 1928 (DE 19 DE DICIEMBRE) por la cual se aprueba una “Convención sobre Funcionarios Diplomáticos. * La Asamblea Nacional de DECRETA; Panamá,
