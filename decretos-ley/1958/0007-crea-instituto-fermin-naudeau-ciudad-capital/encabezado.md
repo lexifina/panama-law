@@ -1,0 +1,1 @@
+DECRETO LEY NUMERO 7 A (DE 29 DE ABRIL DE 1958) por el cual se crea el Instituto Fermín: Naudeau - en la ciudad. capital. El Presidente de la República, en uso de la facultad: extraordinaria que le confiere el Ordinal 19 del Artículo 144 de la Constituición Nacional, y el aparte “1” del :
