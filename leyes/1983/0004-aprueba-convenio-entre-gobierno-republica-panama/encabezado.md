@@ -1,0 +1,1 @@
+G.O. 19760 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 4 (De 24 de febrero de 1983) Por medio del cual se establece el régimen tributario aplicable a las naves de Servicio Exterior inscritas en la Marina Mercante Nacional, y se derogan algunas disposiciones. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
