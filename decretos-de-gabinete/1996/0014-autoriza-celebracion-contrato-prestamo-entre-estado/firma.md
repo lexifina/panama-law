@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE. Dada en la ciudad de Panamá, a los tres días del mes de junio de mil novecientos noventa y seis. (1996) ERNESTO PEREZ BALLADARES GUILLERMO O. CHAPMAN JR. Presidente de la República Ministro de Planificación y Política Económica MINISTERIO DE COMERCIO E INDUSTRIAS
