@@ -1,0 +1,1 @@
+Artículo único: Apruébase en todas sus partes el Convenio entre el Cobierno de Panamá y la Cooperativa Americana de Remesas el Exterior (CARE) de 11 de agosto de 1959, y que fue aprobado por medio del Decreto Ejecutivo núme- No 15.020 ro 272 de 20 de noviembre de 1963, que a la le- tra dice:
