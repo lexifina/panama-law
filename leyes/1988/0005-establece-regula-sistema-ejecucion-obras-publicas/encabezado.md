@@ -1,0 +1,1 @@
+G.O. 21030 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 5 De 15 de abril de 1988 Por la cual se establece y regula el sistema de ejecución de obras públicas por el sistema de concesión administrativa y se adoptan otras disposiciones. LA ASAMBLEA LEGISLATIVA DECRETA:
