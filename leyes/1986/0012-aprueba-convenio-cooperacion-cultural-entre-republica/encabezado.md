@@ -1,0 +1,1 @@
+Ley No. 12 de 23 de mayo de 1986, por la'cual se eprueba el convenio de esoperación cultural antra la República de Panamá y la República de Colombia. “AVISOS Y EDICTOS y cientificos del ciro poís, según 10 estipule en los programos de ejecución del presen'e Convenio.
