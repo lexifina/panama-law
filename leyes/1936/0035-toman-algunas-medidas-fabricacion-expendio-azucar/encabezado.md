@@ -1,0 +1,1 @@
+LEY 35 DE 1936 (DE 23 DE DICIEMBRE) por la cual se toman algunas medidas sobre fabricación y expendio de azúcar; envejecimiento y fabricación de aguardiente, y se derogan algunas disposiciones. fiscales, La Asamblea Nacional de Panamá, DECRETA:
