@@ -1,0 +1,1 @@
+G. O. 22080 ASAMBLEA LEGISLATIVA, REPÚBLICA DE PANAMÁ LEY 14 De 13 de julio de 1992 "Por la cual se establece la condecoración JOSE DE LA CRUZ BERRERA, destinada al máximo índice académico de la graduación anual de la Universidad de Panamá, de la Universidad Tecnológica, de la Universidad Santa María La Antigua y demás universidades". LA ASAMBLEA LEGISLATIVA DECRETA
