@@ -1,0 +1,1 @@
+G.O. 24735 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY 25 (De 3 de febrero de 2003) “Por el cual se aprueba el Protocolo entre El Salvador y Panamá al Tratado de Libre Comercio entre Centroamérica y Panamá” LA ASAMBLEA LEGISLATIVA DECRETA:
