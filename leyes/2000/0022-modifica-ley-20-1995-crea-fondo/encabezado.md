@@ -1,0 +1,1 @@
+G.O. 24084 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 22 De 27 de junio de 2000 Que modifica la Ley 20 de 1995, que crea el Fondo Fiduciario para el Desarrollo, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
