@@ -1,0 +1,1 @@
+LEY No. 57 Gaceta Oficial, Vienes 20 de Julio de 1973 No, 17,393 E “Por la cual se modifica el artículo 16 del Decreto de Gabinete No. 144 de 4 de jumo de 1969, EL CONSEJO NACIONAL DE LEGISLACION _ DECRETA:
