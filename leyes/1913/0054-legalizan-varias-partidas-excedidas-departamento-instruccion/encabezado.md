@@ -1,0 +1,1 @@
+LEY 54 DE 1913 (DE 25 DE Makzo) por la cual sejecalizan varias partidas exceGidas en el Departamento de Instrucción Pá- »lica en la virencia económiva de 1911 4 1912 La Asumbiea Nucional de Panamá DECRETA:
