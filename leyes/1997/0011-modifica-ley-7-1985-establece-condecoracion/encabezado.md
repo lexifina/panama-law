@@ -1,0 +1,1 @@
+G.O. 23256 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No.11 De 24 de marzo de 1997 Por la cual se modifica la Ley 7 de 1985, que establece la Condecoración Manuel Roy al mérito deportivo, y se adoptan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
