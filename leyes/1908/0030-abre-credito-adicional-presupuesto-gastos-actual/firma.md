@@ -1,0 +1,1 @@
+Publíquese y ejecúteso. Panamá, 103ah — Panamá, € de 108% Publíqueso y ejecútese 2OBALDÍA, El Subsecretario de Foment cargado del Despacho, E JUAN NNVARI RESOLUCIÓN NUMERO República de -Pananiá.- curivo Nacional Gobierno y Justic mera,— Número “viembre 9 de 190. JD. DE OBALDIA, - | El Secretario 8PrO, - Carros A; MEnpCZA,
