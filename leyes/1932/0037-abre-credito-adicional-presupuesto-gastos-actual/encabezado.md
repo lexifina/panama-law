@@ -1,0 +1,1 @@
+Ley 37 de 1937 LEY 37 DE 1982 (DE 23 DE DICISMBRE) por la cual se abre un crédito adicional al Presupuesto de Castos d act e la ual vigencia económica y se restablece la vigencia de una disposición. La Asamblea Nacional de Panemá, DECRETA:
