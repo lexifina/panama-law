@@ -1,0 +1,1 @@
+LEY 4% DE 1914 (DE 22 DE OCTUBRE) Por la cual se abren varios créditos adiciona-. da respuesto de Gastos dela vigencia económica de 1913 4 1914 imputables al Depar- tamento de Gobierno y Justicia, La Asamblea Nacional de Panamá! | DECRETA:
