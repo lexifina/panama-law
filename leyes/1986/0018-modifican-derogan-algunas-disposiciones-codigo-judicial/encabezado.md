@@ -1,0 +1,1 @@
+G.O. 20614 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 18 (De 8 de agosto de 1986) "Por la cual se modifican, adicionan y derogan algunas disposiciones del Código Judicial aprobado por la Ley 29 de 25 de octubre de 1984". LA ASAMBLEA LEGISLATIVA DECRETA:
