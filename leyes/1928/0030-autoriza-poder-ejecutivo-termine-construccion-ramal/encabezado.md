@@ -1,0 +1,1 @@
+LEY 30 DE 1928 (DE 31 DE OCTUBRE) , por la cual se autoriza al Poder Ejecutivo para que termine la construcción del rama) de Los Potrerillos clel Ferrocarril Nacio. nal de Chiriguí. Lau Asamblea Nacional de Panamá, DECRETA:
