@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 114 (DE 7 DE MAYO DE 1979) Por el cual se reforma el Decreto de Gabinete N“ 35 de 12 de febrero de 1970. Junta Provisional de Gobierno DECRETA: Astículo Primero: El artículo 19 del Decreto de Gabinete N9 35 de 12 de febrero de 1970, quedará así: “
