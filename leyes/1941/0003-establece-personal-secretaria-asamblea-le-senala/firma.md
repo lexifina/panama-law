@@ -1,0 +1,1 @@
+Comuníquese y publíquese. Dado en la ciudad de Panamá a los dieciséis días del mes de enero de mil novecientos cuarenta y uno. ARNULFO ARIAS, El Ministro de Gobierno y Justicia, Ricardo Adolfo de tu Guardia, “LLAMASE A UN SUPLENTE
