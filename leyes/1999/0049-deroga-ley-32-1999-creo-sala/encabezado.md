@@ -1,0 +1,1 @@
+G. O. 23914 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 49 (De 24 de octubre de 1999) Por la cual se deroga la Ley 32 de 1999, que creó la Sala Quinta de Instituciones de Garantías, se restablece la vigencia de artículos del Código Judicial y de la Ley 23 de 1986 y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
