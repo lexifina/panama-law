@@ -1,0 +1,1 @@
+G. O. 21100 ASAMBLEA LEGISLATIVA, REPÚBLICA DE PANAMÁ LEY 7 Por la cual se otorgan incentivos fiscales a los propietarios y armadores de naves de bandera panameña en servicio internacional, que contraten oficiales náuticos de cubierta de nacionalidad panameña. (De 21 de Julio de 1988) LA ASAMBLEA LEGISLATIVA DECRETA.
