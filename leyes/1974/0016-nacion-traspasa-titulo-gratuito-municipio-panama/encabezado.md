@@ -1,0 +1,1 @@
+G.O.17526 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 16 (De 24 de Enero de 1974) Por la cual la Nación traspasa, a título gratuito al Municipio de Panamá, un globo de terreno denominado “Parque Forestal”, ubicado en la Urbanización Hato Pintado EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA
