@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá a los siete días del mes de Febrero de mil noveciontos cinenenta y seis. El Presidente, sus INACENCIO GALINDO V. El Secretariy General, - GE, Sierra Gutiérrez, República de Par .—Organo Ejecutivo Na. cional. —Presidencia Panamá. 9 de Fehre de 1956. Fjecite.e + publíquese, RICARDO M. ARIAS E, <] Ministro de Educación, VICTOR C. URRUTIA, E i E 1 N 1 t
