@@ -1,0 +1,1 @@
+LEY 36 DÉ 1912. (de 5 de Diciembre) por.la “cual se aprueba in contrato Sobre. refinación de acelte “crudo y +86 concede una autorización al. Poder “Ejecutivo Nacional H AE. des, eE ara cuida qe princip el- petróleo, cantes; un: terias, 00: en el mos (B,-:7:50): “por de masolin: Í E (216%) de las entr: a. Lo | tres: meses, nor que en:“esta. a cuarenta” cen 0:40) por, tiún cent
