@@ -1,0 +1,1 @@
+G. O. 18481 ASAMBLEA NACIONAL – REPÚBLICA DE PANAMÁ LEY 48 (De 2 de Diciembre de 1977) Por la cual se crea el CONSEJO NACIONAL DEL BANANO y se modifica la Ley 4 de 27 de enero de 1977. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
