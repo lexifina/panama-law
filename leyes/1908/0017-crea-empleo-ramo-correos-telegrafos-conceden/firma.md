@@ -1,0 +1,1 @@
+Publíquese y ejecúteso, J. D. DB OBALDIA. — | Los Santos, seránlos siguientes "e a de Gobierno y Justi- ñazas en el río Santa arriba, -por el Cañaz : RAMÓN M. VALDES. | fluencia de éste con el Ci — arriba por el -Conaca hasta el 1 : en:que teniendo como” -punto cen

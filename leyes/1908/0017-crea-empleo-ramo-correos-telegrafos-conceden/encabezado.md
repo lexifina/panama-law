@@ -1,0 +1,1 @@
+LEY 17 DE 1908, IDE 7 DE NOVIEMBRE], "por la cualse cres un emplco' en el Ramo de Correos y Te.grafos y se conzeden cier- - M£ antorizaciones al Pode: Ejecativo. La Asembica Nacional de Panamá, , DECRETA::
