@@ -1,0 +1,1 @@
+LEY 89 DE 1928 G..C. López García. r po (DE 21 DE DICIEMBRE) A. — MA Nacional. —P. - ! por la cual reorganiza el Personal del Resguardo de Panamá, Co-. - Bere om 1. Ejecntivo Naci Enamo. lón y Bocas del Toro, se le fija sueldo y se da una autorización al _ dect Poder Ejecutivo. - ': +4 quese y ejecítese, La Asembiea Necional de Panamá, enla cif DECRETA: > — . conta .
