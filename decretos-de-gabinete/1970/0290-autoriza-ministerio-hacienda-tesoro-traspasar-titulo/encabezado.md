@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 290 (DE 27 DE AGOSTO DE 1970) E Por: el cual se traspasa, a título gratuito, al Patronato: Nacional de Clubes 4-8 de Panamá, un: globo de terreno de propiedad de la Reforma Agraria. Ja Junta Provisional de Gobierno, DECRETA: AE
