@@ -1,0 +1,1 @@
+Para contribuir con la difusión y el conocimiento del Presupuesto General del Estado para la vigencia fiscal del año 2005, hemos incluido una versión en formato PDF que permite copiar y pegar su contenido en un procesador de palabras.
