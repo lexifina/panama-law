@@ -1,0 +1,1 @@
+G.O.23485 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 13 (De 12 de febrero de 1998) Por medio de la cual se aprueban los Contratos de Operaciones y se modifica y prorroga el Contrato de Arrendamiento de Tierras No 2 de 1976, suscrito entre el Estado y la sociedad denominada Chiriqui Land Company LA ASAMBLEA LEGISLATIVA DECRETA:
