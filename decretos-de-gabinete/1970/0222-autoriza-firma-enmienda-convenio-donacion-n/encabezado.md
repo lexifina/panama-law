@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 222 (DE 26 DE JUNIO DE 1970) Por el cual se autoriza la firma de la Enmienda al Convenio de Donación No. 525-15-810-121.1, para el Programa de Voluntarios con la Agencia Internacional para el Desarrollo (A.ID.). - Le Junta Provisional de Gobiernr DECRETA: a.
