@@ -1,0 +1,1 @@
+LEY 22 DE 1934 . (DE 19 DE NOVIEMBRE) por la cual se votan dos créditos y se da una ción fiscal. : La Asamblea Nacional de ene Las plantas de luz es hiecidas o au Heguen a esta- DECRETA: — blecerse en aquellas poblaciones cabecera de Distrito, que
