@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 90 . (DE 17 DE ABRIL DE 1970) Portel cual -se-modifica el Artículo Primero del Decreto de Gabinete No. 15 de 20 de enero de 1976. - . La Junta Provisional de Gobierno DECRETA:
