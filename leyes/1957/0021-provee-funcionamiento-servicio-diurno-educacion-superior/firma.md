@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veinticna. tro días del mes de enero de mil novecientos cincuenta y siete, El Presidente, . ELIGIO CRESPO Y. El Secretario General, Francisco Bravo. República de Panamá. —Orsano Ejecutivo Nacio. hal, — Presidencia, — ná, 31 de enero de 1957. Ejecútese y publíquese. ERNESTO DE. LA GUARDIA JB. - El Ministro de Educación, VICTOR . JULIAO, Lo.
