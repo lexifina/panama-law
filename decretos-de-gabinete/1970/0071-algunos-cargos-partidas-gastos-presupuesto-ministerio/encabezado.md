@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 71 “(DE 31 DE MARZO DE'1970) por el cual” se crean alguños cargos y partidas de gastos en el Presupuesto del Ministerio de . Educación. “La Junta Provisional de Gobierno, DECRETA": “
