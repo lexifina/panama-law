@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los trece días del mes de Junio de mil novecientos cincuenta y uno. E El Presidente, - CESAR A. GUILLEN. El Secretario, Sebastián Ríos. República de Panamá.—Organo Ejecutivo Nacional.—Panamá, quince de junio de mil novecientos cincuenta y uno. Aprobado. Com:níquese y publíquese. ALCIBIADES AROSEMENA. El Ministro de Hacienda y Tesoro, Victor Navas,
