@@ -1,0 +1,1 @@
+Artículo 35-E, La Junta Directiva destinará en los presupuestos de egresos del riego de invalidez, las partidas que estime convenientes para contribuír al establecimiento y mantenimiento de un servicio de rehabilitación y readaptación de inválidos. TITULO 1V De las Inversiones
