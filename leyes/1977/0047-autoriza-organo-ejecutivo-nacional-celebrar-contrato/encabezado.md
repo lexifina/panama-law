@@ -1,0 +1,1 @@
+LEY NUMERO 47 — (De 2 de diciembre de 1977) Por la cual se > autoriza al Organo Ejecutivo Nacional a celebrar un Contrato con la Sociedad PANAMA SERVICES é DEVELOPMENT CORPORATION. EL CONSEJO NACIONAL DE LEGISLACION “DECRETA:
