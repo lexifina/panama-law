@@ -1,0 +1,1 @@
+Ley 2% de 1033 | LEY 2' DE 1933 - (DE-3 DE ENERO) : por la cual se faculta al Poder Ejecutivo para reglamentar el tránsito. vehículos y peatones en toda la República: y La Asamblea Nacional de Panamá, DECRETA :
