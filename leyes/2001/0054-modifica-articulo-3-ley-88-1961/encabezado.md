@@ -1,0 +1,1 @@
+G.O. 24423 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 54 DE 25 de octubre de 2001 Que modifica el artículo 3 de la Ley 88 de 1961, que crea un gravamen por llamadas telefónicas al exterior, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
