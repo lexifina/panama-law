@@ -1,0 +1,1 @@
+LEY NUMERO 31 esfuerzos, y conveniente difundir por medio de (DE 23 DE OCTUBRE DE 19 sus obras de expresión estética, el conocimiento hor la cual se regula el Oficio de As de los distintos aspectos de la fisonomía nacional, en la República de Panamá. DECRETA : eninmal DA ccional de Panemá
