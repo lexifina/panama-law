@@ -1,0 +1,1 @@
+Artículo único: Apruébase en todas sus partes el Canje de Notas entre el Ministerio de Relaciones Exteriores y la Honorable Embajada de los Estados Unidos de América, efectuado el 30 de octubre de 1963, y que fue aprobado por medio del Decreto Ejecutivo número 273 de 20 de noviembre de 19683, que a la letra dice: “
