@@ -1,0 +1,1 @@
+G.O. 18605 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 30 (De 13 de junio de 1978) “Por la cual se declara Día de Fiesta Nacional”. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
