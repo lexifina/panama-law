@@ -1,0 +1,1 @@
+G.O. 17294 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 18 De 28 de febrero de 1973 Por la cual se desarrollan los artículos 185 y 198 de la Constitución Política EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
