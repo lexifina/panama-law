@@ -1,0 +1,1 @@
+Artículo único, ñor Víctor Manuel Hernández Ofi. cial Segundo del Guarda Costa Na. cional Panguiaco. Comuníquese y publíquese, Dado en la ciudad de Panamá, primero de Diciembre de mil nove cientos treinta. F. HL. AROSEMENA, El Secretario de Gobierno y Jus ticia, DANIEL BALLEN,
