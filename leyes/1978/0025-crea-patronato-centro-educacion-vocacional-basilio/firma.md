@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE: G.O. 18573 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Dada en la ciudad de Panamá, a los 18 días del mes de abril de mil novecientos setenta y ocho. ING. DEMETRIO B. LAKAS Presidente de la República GERARDO GONZÁLEZ V. Vicepresidente de la República JOSÉ OCTAVIO HUERTA Presidente de la Asamblea Nacional de Representantes de Corregimientos
