@@ -1,0 +1,1 @@
+G.O.23684 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 80 De 23 de noviembre de 1998 Por la cual se crea una Base y un Banco Forense de Datos de Ácido Desoxirribonucleico y se adoptan otras medidas LA ASAMBLEA LEGISLATIVA DECRETA:
