@@ -1,0 +1,1 @@
+Publíquese y ejecútese. HARMODIO ARIAS. El Subsecretario de Instrucción Pública, encargado del Despacho, Jose PEZET. PODER EJECUTIVO NACIONAL LABOR EN GOBIERNO Y JUSTICIA AAA Nombran Personero y Suplentes en un Distrito
