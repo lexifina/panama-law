@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los quince días del mes si Noviembre de mil novecientos treinta y ocho. El Presidente, J. M. VARELA. El Secretario, Daniel P. Barrera. “República de Panamá. — Poder Ejecutiv diez y seis de Noviembre de mil novecientos treinta y ocho. Comuníquese y publíquese. NN J. D. AROSEMENA. El Secretario de Higiene, Beneficencia y Fomento, E. JAEN GUARDIA.
