@@ -1,0 +1,1 @@
+LEY N* 72 (De 5 de noviembre de 1998) Por la cual se aprueba el ACUERDO ENTRE LA REPUBLICA DE PANAMA Y LA REPUBLICA DE NICARAGUA SOBRE TRANSPORTE AEREO, firmado en Montelimar, Nicaragua, el 8 de enero de 1998 LA ASAMBLEA LEGISLATIVA DECRETA:
