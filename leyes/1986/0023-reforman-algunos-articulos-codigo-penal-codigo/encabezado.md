@@ -1,0 +1,1 @@
+G.O. 20710 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No.23 De 30 de Diciembre de 1986 Por la cual se reforman algunos artículos del Código Penal y del Código Judicial y se adoptan otras disposiciones especiales sobre delitos relacionados con drogas, para su prevención y rehabilitación. LA ASAMBLEA LEGISLATIVA DECRETA: DISPOSICIONES PENALES
