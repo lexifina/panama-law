@@ -1,0 +1,1 @@
+LEY 24 DE 1934 (DE 20 DE NOVIEMBRE) por la cual se fija el cánon de arrendamiento de los lotes de terreno que la Nación posca en la ciudad de Colón, y” se subroga la Ley 7' de 1909. : La Asamblea Nacional de Panamá, DECRETA:
