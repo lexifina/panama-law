@@ -1,0 +1,1 @@
+LEY 22 DE 1928. (DE 20 DE OCTUBRE) por la cual se señala la inversión que debe darse a los fondos depositados en el Hospital Santo Tomás a favor del de San Juan de Dios del Distrito de Natá. La Asomblea Nacional de Panamá, DECRETA:
