@@ -1,0 +1,1 @@
+G.O. 23419 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 33 (De 13 de noviembre de 1997) Por la cual se fijan normas para controlar los vectores transmisores del dengue LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Objetivos
