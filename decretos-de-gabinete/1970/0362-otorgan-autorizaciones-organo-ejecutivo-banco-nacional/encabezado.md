@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 362 (DE 2 DE DICIEMBRE DE 1970) por el cual se ctorgan autorizaciones al Organo Ejecutivo y al Banco Nacional, relativas al y Fondo - Monetario Internacional. La Junta Provisional de Gobierno DECRETA :
