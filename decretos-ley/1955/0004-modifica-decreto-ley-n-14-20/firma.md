@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los dos días del mes de Junio de mil novecientos cincuenta Y cinco, El Presidente, HERACLIO BARLETTA, El Vice-Presidente, Huco TORRIJOS. Los Comisionados, Carlos Uribe, Carlos Arrocha B., José Arosemena G. ll Secretario General, . G. Sierra Gui lérrez, El Director Ejecutivo del Conse--
