@@ -1,0 +1,1 @@
+DECRETO LEY 13 (De 26 de Octubre de 1989) Por el cual se restablece la vigencia de unas disposiciones legales y se derogan otras de la Ley 20 de 1986, como medios de protección al salario de los servidores públicos. EL PRESIDENTE PROVISIONAL DE LA REPUBLICA DECRETA:
