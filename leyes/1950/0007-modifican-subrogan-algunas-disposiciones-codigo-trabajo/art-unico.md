@@ -1,0 +1,1 @@
+Artículo único: Se nombra alas eñora Resa V, de Ramos, Oficial de 3% categoría del Minis. terio de Gobierno y Justicia, en reemplazo de la señora Clotilde Arboleda, cuyo nombramiento se derinva insubsistente, publíquese. ad de Panamá, a los 17 días Con:siniquess y Dado <n la citid del mes de enero de mil novecientos cincuenta. MERO 422 E 10504
