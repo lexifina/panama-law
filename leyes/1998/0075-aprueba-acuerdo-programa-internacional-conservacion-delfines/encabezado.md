@@ -1,0 +1,1 @@
+LEY N* 75 (De 10 de noviembre de 1998) Por la cual se aprueba el ACUERDO SOBRE EL PROGRAMA INTERNACIONAL PARA LA CONSERVACION DE LOS DELFINES, hecho en Washington, D.C., el 21 de mayo de 1998 LA ASAMBLEA LEGISLATIVA DECRETA:
