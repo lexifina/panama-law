@@ -1,0 +1,1 @@
+LEY 6: DE 1930 (DE 29 DE SEPTIEMBREY por la cual se abre un crédito extraordinario al Presupuesto de Gastos de lá actual vigencia económica, imputable al Departamen- - to de Gobierno y Justicia. La Asamblea Nacional de Pánamá, DECRETA:
