@@ -1,0 +1,1 @@
+G.O.19526 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 6 De 11 de marzo de 1982 Por la cual se crea el Escalafón para los Trabajadores Sociales y se establecen las nomenclaturas de cargos, normas, ascenso y reconocimiento por los años de servicio. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
