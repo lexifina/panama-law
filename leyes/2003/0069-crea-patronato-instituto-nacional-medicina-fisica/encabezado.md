@@ -1,0 +1,1 @@
+G.O. 24935 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 69 De 20 de noviembre de 2003 Que crea el Patronato del Instituto Nacional de Medicina Física y Rehabilitación LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Creación y Finalidad
