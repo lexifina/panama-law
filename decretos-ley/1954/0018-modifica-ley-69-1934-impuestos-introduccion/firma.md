@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los veintitrés días del mes de Septiembre de mil novecientos cincuenta y cuatro. El Presidente, AQUILINO SANCHEZ. El Vice Presidente, Emiliano Márquez. Los Comisionados: Claudio C. Cedeño. Ubaldino Ortega R. El Secretario General, G. Sierra Gutiérrez. — ORGANO EJECUTIVO NACIONAL Ministerio de Gobierno y Justicia NOMBRAMIENTOS
