@@ -1,0 +1,1 @@
+G.O. 23338 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No.24 De 18 de julio de 1997 Por la que se modifica el artículo 40 del Decreto-Ley 18 de 1948, Orgánico de la Zona Libre de Colón LA ASAMBLEA LEGISLATIVA DECRETA:
