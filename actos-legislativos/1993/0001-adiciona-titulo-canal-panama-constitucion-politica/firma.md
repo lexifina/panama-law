@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE ecunall la ciudad de Panamá, a les 27 cías del mes de Ciciembre de mi novecientos noventa y tras. ARTURO VALLARINO RUBEN AROSEMENA VALDES Presid Secretario General CONSEJO DE GABINETE
