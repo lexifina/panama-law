@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE G.O. 17928 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Dada en la ciudad de Panamá, a los 28 días del mes de agosto de mil novecientos setenta y cinco. ING. DEMETRIO B. LAKAS GERARDO GONZALEZ Presidente de la República Vicepresidente de la República RAUL E. CHANG P. Presidente de la Asamblea Nacional de Representantes de Corregimientos
