@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 38 (DE 12 DE FEBRERO. DE 1970) por el cual se autoriza al Tnstituto de Vivienda y Urbanismo traspasar, a título gratuito, ala E -. Nación un lote de terreno. La Junta Provisional de Gobierno, DECRETA:
