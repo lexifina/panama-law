@@ -1,0 +1,1 @@
+LEY 5 DE 1938 e Industrias (DE 27 DE SEPTIEMBRE) - a Solicitudes por la cual se aprueba la Convención sobre Nacionalidad 1e ja Mujer, suscrita TT _ el 26 de diciembre de 1933, en la Séptima Conferencia Internacional Americana PATENTES, MARCAS. NOMBRES N Y ROTULOS La Asambieu Nacional de Panamá, DECRETA:
