@@ -1,0 +1,1 @@
+LEY NUMERO 56 (LE 15 DE DICIEMBRE DE 1958) - por Ja cual se aprueban las Reformas introducidas al Segundo Convenio de San Salvador, etectuado en la ciudad de San Salvador, El Salvador, del 26 al 30 de octubre de 1953, La Asambieo Nacional de Panamá, DECRETA: -
