@@ -1,0 +1,1 @@
+G.O. 19294 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 2 (23 de febrero de 1981) Por la cual se modifica el Decreto Ley 14, de 27 de agosto de 1954, Orgánico de la Caja de Seguro Social, se aumentan las pensiones vigentes y se toman otras medidas relativas a las Jubilaciones Especiales del Estado y a la Seguridad Social. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
