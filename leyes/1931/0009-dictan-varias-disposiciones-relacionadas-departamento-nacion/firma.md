@@ -1,0 +1,1 @@
+Publíquese y ejecútese. E. J. ALFARO. El Secretario de Agricultura y Obras Públicas, Ramon E, Mona. NOTA :—Por adolecer de errores SICIAL procede en consecuencia : nueva publicación. El Arehivero de la Asamblea Nacional, Eustorgia Teicira P. evención y contral de las enfermedades; la reducción “SE OTORGAN VARIOS AUXILIOS PECUNIARIOS
