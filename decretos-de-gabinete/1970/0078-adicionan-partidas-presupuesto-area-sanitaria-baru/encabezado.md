@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 78 - (DE. 19 DE ABRIL DE 1970) Por el cual se adiiconan partidas al Presupuesto del Area Sanitaria de Barú (Centro de Salud de Puerto Armuelles) en el Ministerio de Salud. La: Junta Provisional de Gobierno, o DECRETA:
