@@ -1,0 +1,1 @@
+LEY NUMERO 42 (DE 2 DE DICIEMBRE DE 1957) por la cual se aprueba la Convención sobre Asilo Diplomático suserita en la Décima Conferencia Interamericana, eclebrada en la ciudad de Caracas, Venezuela, del 1% al 28 de marzo de 1954, La Asamblen Nacional de Penemá, DECRETA?
