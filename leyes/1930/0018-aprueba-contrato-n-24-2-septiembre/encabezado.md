@@ -1,0 +1,1 @@
+Ley 18 de 1930, de 21 de Octubre, por la Avisos Oficiales... cual se aprueba el Contrato número 24 de 2 de Septiembre de este año, celebra» PoDER LEGISLATIVO LEY 18 DE 1930 (DE 21 DE OCTUBRE) por la cual se aprueba el Contrato N* 24 de 2 de Septiembre de este año celebrado entre el Poder Ejecutivo y la Compañía de Hoteles S. A. La Asamblea Nacional de Panamá, — DECRETA:
