@@ -1,0 +1,1 @@
+LEY 43 De 1928 o 14 55 NOVIEMBRE) o de Bugaba, ara contratar un “ompróstito hasta por mil balboas (B. 10.000.00). La Asemblec Nucional de Panamá, ? DECRETA: se al Consejo Municipal de Lugab3 mprés estito hasta por la suma de DIEZ MIL SB. 10.009.00 ), sebre las bases siguientes: Provincia de suma de Chi diez TA
