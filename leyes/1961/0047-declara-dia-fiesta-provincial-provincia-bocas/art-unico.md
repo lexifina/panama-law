@@ -1,0 +1,1 @@
+Artículo único: Se nombra al señor José G. Tristán, Alcalde Municipal del Distrito de Santiago, Provincia de Veraguas, en reemplazo de José Angel Rodríguez. Comuníquese y publíquese. Dado en la ciudad de Panamá, a los seis días del mes de octubre de mil novecientos sesenía y uno. ROBERTO F. CHIARI. El Ministro de Gobierno y Justicia, Marco A. ROBLES.
