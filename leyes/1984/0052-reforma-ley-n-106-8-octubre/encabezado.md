@@ -1,0 +1,1 @@
+G.O. 20214 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 52 De 12 de diciembre de 1984 Por la cual se reforma la Ley 106 de 8 de octubre de 1973. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
