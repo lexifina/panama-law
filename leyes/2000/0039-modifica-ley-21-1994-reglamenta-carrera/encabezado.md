@@ -1,0 +1,1 @@
+G.O. 24111 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 39 De 1 de agosto de 2000 Por la cual se modifica la Ley 21 de 1994, que reglamenta la Carrera de Asistente Dental y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
