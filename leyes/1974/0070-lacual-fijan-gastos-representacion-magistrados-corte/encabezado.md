@@ -1,0 +1,1 @@
+G.O.17680 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 70 (De 6 de septiembre de 1974) Por la cual se fijan los gastos de Representación de los Magistrados de la Corte Suprema de Justicia. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
