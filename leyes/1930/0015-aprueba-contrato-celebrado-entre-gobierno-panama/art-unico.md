@@ -1,0 +1,1 @@
+Artículo único. Apruébase en todas sus partes el Contrato por el cual se cede al Instituto Conmemorativo de Gorgas, de Medicina Tropical y Preventiva, el edificio construído en los terren0s de la Exposición, destizado a servir de Escuela de Medicina, el terreno en que está ubicado dicho edificio, que a la letra dice así:
