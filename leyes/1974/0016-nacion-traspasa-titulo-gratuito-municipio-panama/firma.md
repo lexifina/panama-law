@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dado en la ciudad de Panamá, a los 24 días del mes de enero de mil novecientos setenta y cuatro. DEMETRO B. LAKAS Presidente de la República ARTURO SUCRE P. Vicepresidente de la República G.O.17526 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ CARLOS ESPINO Presidente de la Asamblea Nacional de Representantes de Corregimientos ROGER DECEREGA Secretario General
