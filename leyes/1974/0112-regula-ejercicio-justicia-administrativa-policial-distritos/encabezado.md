@@ -1,0 +1,1 @@
+G.O.17769 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 112 (Diciembre 30 de 1974) Por la cual se regula el ejercicio de la justicia administrativa policial en los distritos de Panamá San Miguelito y Colón y se dictan otras disposiciones. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA SECCIÓN I DE LA JUSTICIA ADMINISTRATIVA DE POLICIA
