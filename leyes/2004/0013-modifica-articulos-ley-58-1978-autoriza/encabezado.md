@@ -1,0 +1,1 @@
+G.O. 24988 ASAMBLEA LEGISLATIVA LEY No. 13 De 9 de febrero de 2004 Que modifica artículos de la Ley 58 de 1978, que autoriza el cobro de la Cuota Ganadera, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
