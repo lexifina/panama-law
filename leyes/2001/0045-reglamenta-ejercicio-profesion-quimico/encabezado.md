@@ -1,0 +1,1 @@
+G.O. 24363 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 45 De 7 de agosto de 2001 Que reglamenta el ejercicio de la profesión de Químico LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Propósito y Funciones
