@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 196 a _. ÁDE 24 DE JUNIO DE 1970) cúal se establecen los requisitos para úer la idoneidad y libre ejercicio de la medicina” y otras profesiones afines. Le Junta Provisional de Gobierno DECRETA: _.
