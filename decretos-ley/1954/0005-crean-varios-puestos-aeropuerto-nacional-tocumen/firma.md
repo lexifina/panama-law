@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los veinte: dos días del mes de Abril de mii rovecientes cin cnenta y cuatro. El Presidente, 70.00 100.00 .90:00 150.00 AQUILINO SANCHEZ: El Vice-Presidente, Emiliano Márquez T. Los Comisionados, Claudio C. Cedeño - Vdaldino Ortega EF. Eo El Secretario General,
