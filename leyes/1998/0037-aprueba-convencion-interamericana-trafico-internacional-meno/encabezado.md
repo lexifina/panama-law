@@ -1,0 +1,1 @@
+LEY N* 37 (De 25 de junio de 1998) Por la cual se aprueba la CONVENCIÓN INTERAMERICANA SOBRE TRAFICO INTERNACIONAL DE MENORES, hecha en la Ciudad de México D.F., el 18 de marzo de 1994 LA ASAMBLEA LEGISLATIVA DECRETA: -—.
