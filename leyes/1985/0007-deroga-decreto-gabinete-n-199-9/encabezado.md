@@ -1,0 +1,1 @@
+G. O. 20347 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 7 De 5 de julio de 1985 “Por la cual se deroga el Decreto de Gabinete No. 199 de 9 de septiembre de 1971 y en su lugar se establece la “Condecoración Manuel Roy, al mérito deportivo”. LA ASAMBLEA LEGISLATIVA DECRETA:
