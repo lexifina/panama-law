@@ -1,0 +1,1 @@
+LEY NUMERO 58 (DE 11 DE DICIEMBRE DE 1961) por la cual se aumenta el Impuesto Adicional de Detiiello y se modifica el Decreto Ley 19 de 28 de agosto de 1958. — La Asamblea Nacional de Panamá, DECRETA :
