@@ -1,0 +1,1 @@
+1 G.O. 21218 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 9 De 19 de enero de 1989 Por la cual se adopta una legislación sobre incentivos a las micro y pequeñas empresas del país LA ASAMBLEA LEGISLATIVA DECRETA: CAPITULO I OBJETO Y CAMPO DE APLICACION
