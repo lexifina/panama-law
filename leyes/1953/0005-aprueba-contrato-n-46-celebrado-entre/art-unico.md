@@ -1,0 +1,1 @@
+Artículo único.—Apruébase en todas sus partes el Contrato Número 46, celebrado entre el Gobierno de la República de Panamá y el “Corgas Memorial Institute of Tropical and Preventive Medicine”, cuyo texto es el siguiente:
