@@ -1,0 +1,1 @@
+Comuníquese y publíquese. , . O. A. VaLLARINO. Dado en Panamá, 2 los veinticinco días del Ei Secretario, mes de enero de mil novecientos cuerenta y uno. ARNULFO ARÍAS. Gustavo Villalaz. amos . E E] Ministro de Gobierno y Justicia, RICARDO ADOLFO DE LA GUARDIA. MODIFICASE DECRETO
