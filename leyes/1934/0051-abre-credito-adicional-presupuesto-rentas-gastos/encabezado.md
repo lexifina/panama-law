@@ -1,0 +1,1 @@
+LEY 51 DE 1984 * (DE 26 DE DICIEMBRE) por la cual se abre un crédito adicional al “Presupuesto —de Rentas y Gastos de la actual vigencia, imputable al -. Departamento de Gobierno y Justicia. La Asamblea Nacional de Puñamá, DECRETA:
