@@ -1,0 +1,1 @@
+G.O. 20560 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 11 (De 23 de marzo de 1986) “Por la cual se modifican y adicionan varios artículos de la Ley 8 de 30 de marzo de 1982”. LA ASAMBLEA LEGISLATIVA DECRETA:
