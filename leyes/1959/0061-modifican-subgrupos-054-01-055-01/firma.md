@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los veinti- séis días del mes de noviembre de mil mnovecientos el incuenta Y Tuerve, El Presidente, PABLO OTHON Y. El Secretario Ceneral, ur do dl LA 22 a — i Ñ | - 2 GACETA OFICIAL, MIERCOLES 23 DE DICIEMERE DE 19559 N? 14.011 1 República de Panamá.—Orgaro Ejeentivo Na-
