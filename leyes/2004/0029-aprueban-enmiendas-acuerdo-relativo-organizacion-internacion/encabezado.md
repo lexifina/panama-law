@@ -1,0 +1,1 @@
+G.O. 25096 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY N° 29 (De 7de julio de 2004) Por la cual se aprueban las ENMIENDAS AL ACUERDO RELATIVO A LA ORGANIZACIÓN INTERNACIONAL DE TELECOMUNICACIONES POR SATÉLITE (INTELSAT), adoptadas por la Vigésima Quinta Asamblea de Partes celebrada en Washington, D.C., del 13 al 17 de noviembre de 2000 LA ASAMBLEA LEGISLATIVA DECRETA:
