@@ -1,0 +1,1 @@
+LEY 26 DE 1914 (DE $ DE DICIEMBRE) Por la cnal seabre un crédito adicional al Presupuesto de Gastos de la vigencia de EEES 1911, imputable al Departamento de Gobierno Fasticia. Lu Asamblea Nacional - de Panamá, “DECESTA: :
