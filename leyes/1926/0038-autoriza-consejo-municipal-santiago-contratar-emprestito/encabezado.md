@@ -1,0 +1,1 @@
+LEY 38 DE 1925 | D% 26 DE NOVIEMBRE) por la cual se autoriza al Consejo Municipal de Santiago pura contratar un empréstito hasta por la suma de velaliciuco mi) balbuis (5.25.0.0,00). La Asambteo Nacional de Panamá, DECRETA:
