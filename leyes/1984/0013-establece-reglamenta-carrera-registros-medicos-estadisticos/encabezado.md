@@ -1,0 +1,1 @@
+G. O. 20133 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 13 (de 23 de agosto de 1984) Por la cual se establece y reglamenta la carrera de registros médicos y estadísticos de la salud que presenten servicio en las dependencias de salud del Estado, se reglamenta el Escalafón y se dictan otras disposiciones. EL CONSEJO NACINAL DE LEGISLACION DECRETA: CAPITULO I DEL ESCALAFON
