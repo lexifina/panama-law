@@ -1,0 +1,1 @@
+Ley Ne 59 de Greano Ejec MEINISTE Resoluctones. Mo cualia” te expiden Cs de Perartamenio de M Resuelto Ne 1294 de 3 de expedición de Vue € MINISTES Treueitos 195L, ASAMBLEA AUTORIZA£ AL OM PARA QUE CELE LEY N (DE 17 DE DICI por la cual se anteri celebrar un Contr: S. A. y el Expori-import Dun ? La Asamblea Neci ECRETAS:
