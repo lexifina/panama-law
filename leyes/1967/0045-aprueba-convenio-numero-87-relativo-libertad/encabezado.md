@@ -1,0 +1,1 @@
+LEY NUMERO 45 (DE 2 DE FEBRERO DE. 1967) por la cual se aprueba el Convenio Número 87 Relativo a la Libertad Sindical y a la Protección del Derecho de Sindicación de - 17 de junio de 1948, La Asamblea Nacional de Panamá, , DECRETA: :
