@@ -1,0 +1,1 @@
+LEY NUMERO 60 (DE 22 DE NoviEMBRE DE 1967) Seguro Social y la Ley Número 37 del 71 127 de diciembre de 1966. ; Asamblea Nacional de Panamá, DECRETA: Artículo 19 de la Ley 837 del e es el Artico 28- A 1 cial,
