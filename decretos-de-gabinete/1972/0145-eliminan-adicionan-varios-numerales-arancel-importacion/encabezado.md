@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 145 (de 7 de septiembre de 1972) Por-el cual se elimina la denominación "Brassieres” del numeral 6841-19-06 y se adicionan los numerales 841-19-07 y 841-1908 al Arancel de Iimportación”. LA JUNTA PROVISIONAL DE GOBIERNO DECRETA:
