@@ -1,0 +1,1 @@
+G. O. 23709 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 3 De 6 de enero de 1999 Por la cual se Crea la Entidad Autónoma Denominada Registro Público de Panamá y se Dictan otras Disposiciones LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Creación y Funciones Generales
