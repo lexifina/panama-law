@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los 11 días del mes de diciembre de mil movecientos cincuenta. El Presidente, DR. BERNARDINO GONZALEZ RUIZ. El Secretario, República de Panamá.—Organo Ej cional, —Presidencia. —Panamá, bre de 1950, Ejecútese y publíquese. ARNTULFO ARIAS. El Ministro de Gobierno y Justicia, ALFREDO ALEMAN.
