@@ -1,0 +1,1 @@
+Comuniquese y publíquese, ARNULFO ARIAS, El Ministro de Gobierno y Justicia, RICARDO ADOLFO DE La GUARDIA, NOTA -—Promulgada en el N> 31684 de Ia “Gace- "a Oficial”, correspondiente al 5 de Marzo de 1941, , !
