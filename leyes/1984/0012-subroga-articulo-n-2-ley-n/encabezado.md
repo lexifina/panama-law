@@ -1,0 +1,1 @@
+G. O. 20116 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 12 De 2 de agosto de 1984 Por la cual se subroga el artículo No. 2 de la Ley 32 de 23 de julio de 1975. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
