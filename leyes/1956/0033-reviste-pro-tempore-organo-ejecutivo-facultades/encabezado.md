@@ -1,0 +1,1 @@
+LEY NUMERO 33 (DE 11 DE FEBRERO DE 1556) por la cual se reviste pro-témpore al Organo Ejecutivo de Facultades Extraordinarias de conformidad con el ordinal 25 del Artículo 118 de la Constitución Nacional. La Asamblea Nacional de Panamá, DECRETA :
