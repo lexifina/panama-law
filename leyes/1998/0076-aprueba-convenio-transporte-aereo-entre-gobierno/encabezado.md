@@ -1,0 +1,1 @@
+LEY N* 76 (De 13 de noviembre de 1998) Por la cual se aprueba el CONVENIO DE TRANSPORTE AEREO ENTRE EL GOBIERNO DE LA REPUBLICA DE PANAMA Y EL GOBIERNO DE LA REPUBLICA DE CHILE, firmado en Santiago de Chile, el 21 de octubre de 1997
