@@ -1,0 +1,1 @@
+Dada en la ciudad de ve días del mes de ectul cincuenta y siete. El Presidente, RETA de in de mii El Secretario General, - non O. MAN HE ORGANO EJECUTIVO MACIOMAL Ministerio de Relaciones Exteriores NOMBRAMIENTOS
