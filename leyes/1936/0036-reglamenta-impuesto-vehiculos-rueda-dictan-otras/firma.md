@@ -1,0 +1,1 @@
+Publíquese y ejecútese. J. D. AROSEMENA, El Secretario de Gobierno y Justicia, HECTOR VAtORO.- PODER EJECUT A LAZON-EN: 'REEACIONES”: "EXTERIORES: Y COMUNICACIONES a Sel reglamenta la Sección de Comunicaciones
