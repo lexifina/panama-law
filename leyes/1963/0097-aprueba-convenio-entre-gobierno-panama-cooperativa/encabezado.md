@@ -1,0 +1,1 @@
+LEY NUMERO 97 (DE 4 DE DICIEMBRE DE 1953) por la cual se aprueba el Convenio entre el Gohierno de Panamá y la Cooperativa Americana de Remesas al Exterior (CABE), , La Asamblea Nacional de Panamá, DECRETA:
