@@ -1,0 +1,1 @@
+G.O. 18226 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 60 (De 12 de Noviembre de 1976) Por la cual se modifica el artículo 1057-R del Código Fiscal, modificado por el Artículo 1o. de la Ley 48 de 8 de Agosto de 1975. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
