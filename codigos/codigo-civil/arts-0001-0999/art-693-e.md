@@ -1,0 +1,1 @@
+Artículo 693-E. En la sucesión testamentaria cuando no tenga lugar el derecho de acrecer, la porción vacante del instituído, a quien no se hubiese designado sustituto, pasará a los herederos legítimos del testador, los cuales la recibirán con las mismas cargas y obligaciones.
