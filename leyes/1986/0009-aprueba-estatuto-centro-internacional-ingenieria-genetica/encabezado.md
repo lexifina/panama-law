@@ -1,0 +1,1 @@
+G.O. 20568 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 9 (de 19 de mayo de 1986) Por la cual se aprueba el Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología. LA ASAMBLEA LEGISLATIVA DECRETA:
