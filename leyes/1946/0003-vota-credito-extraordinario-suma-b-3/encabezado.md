@@ -1,0 +1,1 @@
+LEY NUMERO 3 . (DE 26 DE JUNIO DE 1946) por la cual se vota un crédito extraordinario por la suma de tres mil seiscientos cuarenta y cinco balboas, para pagar sueldos adeudados alos empleados de la Comisión Investigadora de la Actuación de los funcionarios públicos. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
