@@ -1,0 +1,1 @@
+LEY NUMERO 1 (DE 21 DE OCTUBRE DE 1964) por la cual se reforman los artículos 265, 270,-271, 272, 273 y 275 del Código Penal artículo 26 de la Ley 34 de 1941. 266, y el La Asamblea Nacional de Panamá, DECRETA:
