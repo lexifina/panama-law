@@ -1,0 +1,1 @@
+G. O. 19971 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 1 De 5 de Enero de 1984 Por la cual se regula el Fideicomiso en Panamá y se adoptan otras disposiciones. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
