@@ -1,0 +1,1 @@
+1 G.O. 19371 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 17 De 23 de julio de 1981 Por la cual se deroga el Decreto Ley 25 de 25 de septiembre de 1963 y se dictan disposiciones sobre el ejercicio de la profesión de Trabajo Social en todo el territorio de la República. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
