@@ -1,0 +1,1 @@
+G.O. 24461-A ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 76 D e 2 8 de diciembre de 2001 Que modifica el artículo 3 de la Ley 8 de 1997, que crea el Sistema de Ahorro y Capitalización de Pensiones de los Servidores Públicos, para adoptar medidas relacionadas con los Certificados de Participación Negociable LA ASAMBLEA LEGISLATIVA DECRETA
