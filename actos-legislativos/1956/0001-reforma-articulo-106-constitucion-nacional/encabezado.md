@@ -1,0 +1,1 @@
+ACTO LEGISLATIVO NUMERO 1 (DE 24 DE OCTUBRE DE 1956) por el cual se reforma el artículo 106 de la Constitución Nacional, La Asamblez Nacional de Panamá, teniendo en cuenta el Acto Legislativo por el cual se reforma el artículo 106 de la Constitución Nacional que a la letra dice: “
