@@ -1,0 +1,1 @@
+Comuníquese y publíquese. Dado en la ciudad de Panamá, a los veinte días del mes de noviembre de mil novecientos cincuenta y cuatro. JOSE A. REMON CANTERA. El Ministro de Educación, - VICTOR C. URRUTIA-
