@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 99. (DE 23 DE ABRIL DE 1970) o Por el cual se autoriza al Organo Ejecutiva bara que adquiera por compra directa uUhas: me joras. . La Junta Provisional de Gobierna - DECRETA:
