@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 219 (DE 26 DE JUNIO DE 1970). Por el cual se auteriza al Organo Ejecutivo para que contrate un empréstito con el Banco Interamericano de Desarrollo. La Junia Provisional de Gobierno DECRETA:
