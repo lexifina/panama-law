@@ -1,0 +1,1 @@
+LEY 40: (de 24 de octubre de 1980) Por medio de la cual se establece la CONTRIBUCION ESPECIAL DE PEAJE, EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
