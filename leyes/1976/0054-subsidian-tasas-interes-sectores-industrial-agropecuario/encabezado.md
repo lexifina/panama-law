@@ -1,0 +1,1 @@
+G.O. 18172 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 54 (De 7 de septiembre de 1976) Por la cual se subsidian las tasas de interés a los sectores industrial y agropecuario y se establece una sobretasa a préstamos locales de acuerdo al Plan de Corrección Económica 1975, contenida en la Ley No. 95 de 24 de noviembre de 1974. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
