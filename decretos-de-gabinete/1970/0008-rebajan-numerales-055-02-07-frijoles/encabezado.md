@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 8 (DE 16 DE ENERO DE 1979) Por el cual se reforman los numerales 055-02-07; 013-02-05; 013-02-06 de la Ley Arancelaria. ia Junta Provisional de Gobierno en tiso de sus facultades legales, DECRETA:
