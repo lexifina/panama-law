@@ -1,0 +1,1 @@
+G. O. 22256 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 6 (De 30 de marzo de 1993) “Por la cual se subroga el Decreto No. 121 de 12 de mayo de 1966, que estableció la zona de inspección y control de la fiebre aftosa en la región fronteriza con la República de Colombia y se dictaron otras disposiciones.” LA ASAMBLEA LEGISLATIVA DECRETA:
