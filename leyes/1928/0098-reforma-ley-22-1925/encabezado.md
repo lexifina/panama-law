@@ -1,0 +1,1 @@
+LEY 98 DE 1928 De -_ - .. —— Ta, E - - .. . LEY 9% DE 1923 (DE 27 DE DICIENDES) por la cual se reforma la Ley 22 de 1925. (0 27 e DIETA) La Asamblea Nacional de Paramé, por Ja cual se reforma el artículo 2? de la Ley 38 de 1926. Po Ea DECRETA: La Asmmblea N. 'enamá, esional de Ponemá,
