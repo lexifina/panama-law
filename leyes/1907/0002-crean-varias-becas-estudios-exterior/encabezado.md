@@ -1,0 +1,1 @@
+LEY 2 DE 1907, (DE 3 DE ENERO), por la cual se crean varias becas. (Segunda Plaza,) 12 de 1906, de 29 La Asamblea Nacional de Panamá, Auto número Noviembre.. 2 DECRETA: Auio número 1 . . . Diciembre... —. 3
