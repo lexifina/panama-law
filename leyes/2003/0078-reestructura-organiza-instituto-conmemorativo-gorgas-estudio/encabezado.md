@@ -1,0 +1,1 @@
+G.O 24952 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 78 De 17 de Diciembre de 2003 Que reestructura y organiza el Instituto Conmemorativo Gorgas de Estudios de la Salud LA ASAMBLEA LEGISLATIVA DECRETA:
