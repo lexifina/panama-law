@@ -1,0 +1,1 @@
+Publíquese y ejecútesc. DOMINGO DIAZ A. El Ministro de Educación, . ERNESTO MENDEZ. ORGANO EJECUTIVO NACIONAL Ministerio de Hacienda y Tesoro APRUEBANSE DILIGENCIAS DE NACIONALIZACION
