@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los 17 días del mes de enero de mil novecientos cincuenta y uno. El Presidente, JUAN. MANUEL MENDEZ MERIDA. El Secretario, - Sebastián Ríos. República de Panamá.—.Organo Ejecutivo Nacional.-—Presidencia, —Panamá, 26 de enero de 1951. Ejecútese y publíquese. ARNULFO ABRTAS. El Ministro de Hacienda y Tesoro LCIBIADES AR Eo E N 1
