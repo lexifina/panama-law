@@ -1,0 +1,1 @@
+G. O. 23848 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 32 (De 23 de julio de 1999) Por la cual se crea la Sala Quinta de Instituciones de Garantía, se modifican artículos del Código Judicial y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
