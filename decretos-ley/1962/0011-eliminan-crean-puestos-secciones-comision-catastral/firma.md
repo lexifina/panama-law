@@ -1,0 +1,1 @@
+Comuníquese y publíquese. Dado en la ciudad de Panamá, a los seis días del mes de agosto de mil novecientos sesenta y dos. - ROBERTO F. CHIARI. El Ministro de Gobierno v Justicia, MARCO A. ROBLES. El Ministro de Gobierno y Justicia, Encargado del Ministerio de Relaciones Exteriores, MARCO A. ROBrEs.
