@@ -1,0 +1,1 @@
+LEY NUMERO 36 (DE 14 DE FEBRERO DE 1955) por la cual se vota una partida de siete mil quinientos balboas (B/.7.500.00) imputable al artículo 18 del presupuesto de la Asamblea Nacional. La Asamblea Nacional de Panamá, DECRETA :
