@@ -1,0 +1,1 @@
+DECRETO LEY 4 (De 4 de octubre de 1989) “Por el cual se modifican los Artículos 1, 7, 8, 9, y 10, de la Ley 82 de 1963 y se derogan algunas disposiciones”. EL PRESIDENTE PROVISIONAL DE LA REPUBLICA en uso de sus facultades legales, DECRETA:
