@@ -1,0 +1,1 @@
+G.O. 17278 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 14 (de 25 de enero de 1973) Por la cual se fija la semana laboral y se establece el horario de trabajo para las Dependencias del Estado. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
