@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los 4 días del mes de Agosto de mil novecientos cincuenta y cinco. El Presidente, HERACLIO BARLETTA. El Vice-Presidente, Huco ToRrIiJOS. Los Comisionados, : José Arosemena G., Carlos Arrocha Barragán, Carlos Uribe. Por el Secretario General, , Francisco Bravo. ORGANO EJECUTIVO NACIONAL Ministerio de Gobierno y Justicia REFORMASE UNA RESOLUCION
