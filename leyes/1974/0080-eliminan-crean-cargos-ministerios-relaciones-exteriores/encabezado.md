@@ -1,0 +1,1 @@
+G.O.17704 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 80 (De 9 de octubre de 1974) Por la cual se elimina y se crean cargos en el Ministerio de Relaciones Exteriores EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
