@@ -1,0 +1,1 @@
+Publíquese y cúmplase. ENRIQUE A. JIMENEZ, Ei Ministro de Gobierno y Justicia, CARLOS SUCRE C. DESTINASE PARTIDA PARA GASTOS DE UNA DELEGACION
