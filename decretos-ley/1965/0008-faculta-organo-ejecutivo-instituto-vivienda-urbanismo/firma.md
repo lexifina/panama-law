@@ -1,0 +1,1 @@
+Comuníquese y publíquese. Dado en la ciudad de Panamá, a los y díns del mes de junio de mi) novece y cinco, veinticinco tas sesenta MARCO A, ROBLES. Gohierno y Justicia, CESAR AR! El Ministra de CONCEDESE UMA LICENCIA
