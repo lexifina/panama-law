@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 148 (de 7 de septiembre de 1972y Por el cual se proponen reformas a los numerales 899-15-99 y 899.99.07 de la Ley Arancelaria y se adicionan los numerales 630.07-05, 8399-11-10, 5899-11-11, 899-11-12 a la misma ley, LA JUNTA PROVISIONAL DE GOBIERNO DECRETA:
