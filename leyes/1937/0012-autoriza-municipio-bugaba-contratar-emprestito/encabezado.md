@@ -1,0 +1,1 @@
+Ley 12 de 1937 — LABOR EN SOBIER 0 Y JUSTI LEY > DE 1937 (DE 23 DE ENFRO) ipto de Bus ito, torgan vacaciones 2 un cedulador con RESOLUCION NUMERO 79 por la cual se autoriza al Munic tratar un empré as "— , Repiúb >anamá..-Poder Ejecutivo Nacional La Asumbles Nacional de Poma, eratar Go 0 y Justicia DECRETA: Resolución número 70.—Panamá,
