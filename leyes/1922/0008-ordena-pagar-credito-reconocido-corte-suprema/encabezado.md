@@ -1,0 +1,1 @@
+LEY 8» DE 1922 (DE 29 DE NOVIEMBRE) Dor la cual se ordena pagar un crédito reconocia do paria Corte Suprema de Justicia y seabre un crédito adicional 21 Presupuesto de Gastos de la actual vige:cia, Le Asamblea Nacional de Panant, DECRETA:
