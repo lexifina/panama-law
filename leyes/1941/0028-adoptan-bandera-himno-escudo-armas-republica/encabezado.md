@@ -1,0 +1,1 @@
+LEY NUMERO 28 (DE 28 DE MARZO DE 1941) por la cual se adoptan la Bandera, el Himno y el Escudo de Armas de la República. LA ASAMBLEA NACIONAL DE PANAMA, de acuerdo con lo dispuesto en el artículo 8? de la Constitución de 1941, DECRETA:
