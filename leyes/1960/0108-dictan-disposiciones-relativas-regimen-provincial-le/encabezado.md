@@ -1,0 +1,1 @@
+LEY NUMERO 108 (DE 29 DE DICIEMBRE DE 1960) por la cual se dictan disposiciones relativas al Régimen Provincial, se le asignan funciones a los Gabernaciores de las Provincias, se crean cargos y se modifira la Ley Número 22, de 20 marzo de TALE, sobre Patrimonio Familiar. Ea Asambica Necional de Panamá, DECRETA: CAPITULO 1 Disposiciones Generales:
