@@ -1,0 +1,1 @@
+G.O. 24238 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA Ley Nº 14 De 7 de febrero de 2001 Que declara el 25 de abril de cada año, Día de la Escritora y del Escritor Panameños y crea la Condecoración Rogelio Sinán LA ASAMBLEA LEGISLATIVA DECRETA:
