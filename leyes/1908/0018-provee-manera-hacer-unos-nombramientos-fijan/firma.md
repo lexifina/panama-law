@@ -1,0 +1,1 @@
+Publiquese:y ejecátesa, - uovecientos ocho, - d El Presidente, Eosabio A. Morarzs, - El Secretario, i - Manuel A. Algesery. — El “Becrebario de Gobierno y Jus ticia, Ra : Provincia de - Los Santos el -antigug: as Pros. - | Distritos “de Ocú y Parita:en la e. boca del Caña. - queda Teser 5 de 1 Art Poder Ejecutivo Nacional — Panamáy uu JD. »a OBALDIA, —
