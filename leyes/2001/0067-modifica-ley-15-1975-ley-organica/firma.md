@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobada en tercer debate, en el Palacio Justo Arosemena, ciudad de Panamá a los 31dias del mes de octubre del año dos mil uno. El Presidente, Rubén Arosemena Valdés El Secretario General José Gómez Núñez G.O. 24457 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA
