@@ -1,0 +1,1 @@
+Comuníquese y publíquese. Dado en la ciudad de Panamá, a los diesiséis días del mes de Septiembre de mil novecientos Cincuenta y cinco. El Presidente, HERACL:0O BARLETTA, El Vice-Presidente, Huvao TOrRrIiJOS, Los Comisionados, José Arosemena G., Carlos Uribe, - Alfredo Cramnell, El Secretario General, G. Sierra Gutiérrez, h
