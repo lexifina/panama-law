@@ -1,0 +1,1 @@
+LEY 105 DE 1928 , (DE 28 DE DICIEXBRE) Pa por la cual se reorganiza la Secretaría de Gobierno y Justicia. y se le fija sueldo al personal subalterno de la misma. La Asamblea Nacional de Penamá, DECRETA,
