@@ -1,0 +1,1 @@
+G.O. 25127 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 48 De 30 de agosto de 2004 Que tipifica los delitos de pandillerismo y de posesión y comercio de armas prohibidas, dicta medidas de protección a la identidad de los testigos y modifica disposiciones de los Códigos Penal y Judicial, y de la Ley 40 de 1999 LA ASAMBLEA LEGISLATIVA DECRETA:
