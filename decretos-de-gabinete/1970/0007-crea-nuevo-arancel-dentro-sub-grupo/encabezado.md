@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 7 “+. (DE 16 DE ENERO DE 1970) “Por-el cual se crea un núevo araneel dentro del aul:-Xrupo 7385-09 de la Ley Arancelaria, La Junta Provisional de Cotierno en uso de sus facultades legales, - ; . DECRETA: “
