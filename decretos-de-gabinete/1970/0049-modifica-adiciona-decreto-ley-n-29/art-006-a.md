@@ -1,0 +1,1 @@
+Artículo 6-A: La expedición de pasaportes diplomático, consular u oficial que correspon-” diere a determinados cónyuges o familiar, conforme a los artículos 4, 5 y 7, no se verá afectado Dor el hecho de ser cualquiera de ellos extranjero”, - ; Ne Artículo Cuarto: - El presente Decreto de Gabinete .comenzará a regir a partir de su promulgación, -
