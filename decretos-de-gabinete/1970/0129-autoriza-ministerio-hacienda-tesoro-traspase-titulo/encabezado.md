@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 129 (DE 28 DE MAYO DE 1970) Por el cual se autoriza el traspaso, a título de venta, a la Asociación de Empleados. de la Contraloría General de la República, de un lote de terreno de propiedad de la Nación. La Junta Provisional. de trobierna DECRETA:
