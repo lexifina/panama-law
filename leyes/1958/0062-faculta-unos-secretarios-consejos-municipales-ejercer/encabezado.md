@@ -1,0 +1,1 @@
+LEY NUMERO 62 (DE 18 DE DICIEMBRE DE 1958) por la cual se faculta a los Secretarios de los Consejos Municipales de los Distritos que no sean cabeceras de Provincia, para el ejercicio de ciertos actos notariales. a La Asamblea Nacional de Panamá, DECRETA:
