@@ -1,0 +1,1 @@
+LEY 49 DE 1934 : (DE 24 DE DICIEMBRE). : al Fondo Obrero y del Agricultor y por la cual sé dicf"n algunas medidas para el desarrollo Agrícola de la EA Ro República. e La Asamblea Nacional de Panamá, E DECRETA:
