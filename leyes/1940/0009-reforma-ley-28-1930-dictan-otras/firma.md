@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá a los 26 días del mes de Noviembre del año de mil novecientos cuarenta, ARCADIO AGUILERA OC. El Secretario, Gustavo Yilalaz. Eevública de Panamá.—Poder Ejecutivo Nacio nal -—Panamá, Noviembre 26 de 1940. Publíquese y Comuníquese, ARNULFO ARTAS, El Secretario de Gobierno y Justicia, RICARDO ADOLFO DE LA GUARDIA.
