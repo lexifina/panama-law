@@ -1,0 +1,1 @@
+G.O. 18931 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ b) LEY 34 (26 de septiembre de 1979) Por la cual se reglamenta el trabajo portuario en los puertos de Balboa y Cristóbal. EL CONSEJO NACIONAL DE LEGISLACION DECRETA: CAPITULO I GENERALIDADES
