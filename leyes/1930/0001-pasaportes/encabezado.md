@@ -1,0 +1,1 @@
+LEY 1: DE 1930 El Secretario, : 1 (DE 23 DE SEPTIEMBRE) — - Antonio Alberto Valdés. sobre pasaportes. — La Asamblea Nacional de Panamá, República de Panamá.—Poder Ejecutivo Nacional. —Panamá, | : Septiembre 23 de 1930. - E DECRETA: i
