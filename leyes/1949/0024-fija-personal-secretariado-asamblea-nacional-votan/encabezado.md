@@ -1,0 +1,1 @@
+LEY NUMERO 24 (DE 31 DE OCTUBRE DE 1949) por la cual se fija el personal del Secretariado de la Asamblea Nacional y se votan créditos suplementales imputables al Presupuesto de Gastos vigente por valor de B/. 48.625.00. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
