@@ -1,0 +1,1 @@
+LEY NUMERO 2 (DE 31 DE MAYO DE 1946) por la cual se fija, remunera y distribuye el persoñal subalterno y se les reconocen gastos de representación a los Secretarios y Relatores de la Asamblea Nacional. La Asamblea Nacional de Panamá, DECRETA: -
