@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 364 (DE 17 DE Dic ¡por medio del cual se aprueba la Recomendación Desempleo, (1919), adoptada en Conferencia General “No. -1 Sobre el la Primera _mización Internacional en Washington, 1EMBRE DE 1970) del. Trabajo, celebrada Estados Unidos de América el 29 de octubre de 19%, La Junta Provisional de Gobierno; - DECRETA: .
