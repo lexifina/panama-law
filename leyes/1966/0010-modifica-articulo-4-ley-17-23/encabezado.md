@@ -1,0 +1,1 @@
+LEY NUMERO 10 (DE 19 DE FEBRERO DE 1966) por la cual se modifica el artículo 4? de la Ley 17, de 23 de enero de 196%, que creó el Patrona. to de Aseo del Municinio de Panamá y se adoptan otras disposiciones. La Asambien Nucionol de Panomá, DECRETA +
