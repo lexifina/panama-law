@@ -1,0 +1,1 @@
+Ley 78 de 1939, de 24 de Diciembre, por la canoas 20782 Avisos oficiales. cual ve dicn varas disposiciones rela : clona as con el ramo de Instrucción EúTE 20775 | Edictos . PODER LucisLaTIVO LEY 78 DE 1930 (DE 24 DE DICIEMBRE) L— por la cual se dictan varias disposiciones relacionadas con el Ramo “ de Instrucción Pública. La Asamblea Nacional de Panamá, DECRETA:
