@@ -1,0 +1,1 @@
+LEY NUMERO 12 (DE 5 DE FEBRERO DE 1954) por la cual se autoriza al Organo Ejecutivo para que celebre contratos con empresas nacionales o extranjeras para la prolongación de la Carretera Panamericana, partiendo de la Población de Chepo hasta la frontera de la República de Colombia, a través de la Provincia del Darién, La Asamblea Nacional de Panamá, DECRETA;
