@@ -1,0 +1,1 @@
+LEY 5» DE 1930 (DE 29 DE SEPTIEMBRE) Ls por la cual se abre un crédiio suplementario al Presupuesto de Gastos en el Departamento de ú“ericultura y Obras Públicas. La Asambiea Nacional de Panamá; DECRETA:
