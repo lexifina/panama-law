@@ -1,0 +1,1 @@
+Ley 10 de 193, de 11 de Febrero, por la L — cual se decretan unos anzilios......... . 20935 | Edictos,............. vee cnuiimereererenes 20935 - 1 PoDER LEGISLATIVO LEY 9: DE 1931 (DE 11 pE FEBRERO) por la cual se dictan varias disposiciones relacionadas con el Departamento Nacional de Higiene. La Asamblea Nacional de Panamá, DECRETA:
