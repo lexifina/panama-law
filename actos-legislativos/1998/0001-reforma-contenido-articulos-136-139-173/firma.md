@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobado por la Asamblea Legislativa, de conformidad con lo dispuesto en el numeral 2 del artículo 308 de la Constitución Política de la República, hoy, dieciocho de mayo de mil novecientos noventa y ocho. GERARDO GONZALEZ VERNAZA HARLEY JAMES MITCHELL D. Presidente Secretario General
