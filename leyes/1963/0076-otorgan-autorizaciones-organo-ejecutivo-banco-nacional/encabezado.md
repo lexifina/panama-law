@@ -1,0 +1,1 @@
+LEY NUMERO 76 (DE 22 DE NOVIEMBRE DE 1963) por la: cual se otorgan autorizaciones al Organo Ejecutivo y al Banco Nacional relativas al Fondo Monetario Internacional. La Asamblea Nacimal de Penamá, DECRETA: E
