@@ -1,0 +1,1 @@
+G. O. 22437 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 31 (De 21 de diciembre de 1993) "Por la cual se aprueba el Contrato de Operación, Desarrollo y Administración de una Terminal de Contenedores en el Puerto de Manzanillo, Coco Solo, provincia de Colón, entre el Estado y la sociedad Motores Internacionales, S.A." LA ASAMBLEA LEGISLATIVA DECRETA:
