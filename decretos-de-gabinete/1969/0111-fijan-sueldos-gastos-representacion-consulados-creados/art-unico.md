@@ -1,0 +1,1 @@
+Articulo único: Autorizar el traspa , 7 obli trato NY 52 de 25 de septiem! Í do entra La Nación, represen terio, Warner Lambert Inc, ada pOr el Lic, José Salvador Muñoz, nada Adams Panamá, 5. que Adams Panamá, $ ios descritos e ad denomidido Parágrafo: Esta El Presidente de Provisional de Conbierno, a
