@@ -1,0 +1,1 @@
+G.O. 22275 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA ASAMBLEA LEGISLATIVA LEY No. 13 (De 28 de abril de 1993) "Por la cual se regula el Régimen de Propiedad Horizontal o Propiedad de Unidades Departamentales." LA ASAMBLEA LEGISLATIVA DECRETA: TITULO I DISPOSICIONES GENERALES
