@@ -1,0 +1,1 @@
+G.O. 19011 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 47 (de 20 de noviembre de 1979) Por la cual se establece la Política Salarial para todos los Educadores que laboran en el Ministerio de Educación y se dictan otras medidas relacionadas con dicha Política. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
