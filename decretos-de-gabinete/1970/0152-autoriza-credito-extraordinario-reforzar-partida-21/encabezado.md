@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 152 (DE 4 DE JUNIO DE 1970) Por el cual se autoriza un Crédito Extraordinario para reforzar la partida 21.1,01.01.97.5062 Pagaré Compra de Equipo de la Guardia Naciona.l La Junta Provisional de Gobierno, - DECRETA:
