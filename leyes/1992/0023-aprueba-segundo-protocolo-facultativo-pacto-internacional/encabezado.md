@@ -1,0 +1,1 @@
+LEY No. 23 De 17 de noviembre de 10092) Per la cual se aprueba el SEGUNDO PROTOCOLO FACULTATIVO DEL PACTO INTERNACIONAL DE DERECHOS CIVILES Y POLITICOS DESTINADO A ASOLIR LA PENA DE MUERTE, adoptado por la Asamblea General de ias Naciones Unidas, el 15 de diciembre de 1989. 1 [9] pl LA ASAMBLEA LEGISLATIVA DECRETA:
