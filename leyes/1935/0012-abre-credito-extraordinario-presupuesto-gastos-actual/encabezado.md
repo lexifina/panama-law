@@ -1,0 +1,1 @@
+LEY 12.DE 1935 (08 7 DE ENERO) por la cual se abre un crédito extraordinario al Presupuesto. de G stos de la actual vigencia, imputable al Departamento de Gobierno y Justicia. La “Asamblea Nacional de Panamá,
