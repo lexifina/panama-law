@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobada en tercer debate, en el Palacio Justo Arosemena, ciudad de Panamá, a los 26 días del mes de junio de mil novecientos noventa y siete. CESAR A. PARDO Presidente VICTOR M. DE GRACIA M. Secretario general
