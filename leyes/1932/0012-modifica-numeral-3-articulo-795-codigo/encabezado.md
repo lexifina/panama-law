@@ -1,0 +1,1 @@
+LEY 12 DE 1932 El Presidente de la República, + . - - ra E Dado en la ciudad de Panamá, a (05 5 Ds OCTUBRE) en uso de sus facultades legales, los catorce dias del mes de Octubre T N cari nta E por la cual se modifica el numeral 3, del artículo 795 del Código Admi DECRETA: de mil novecientos treinta y dos. . Ristrativo.
