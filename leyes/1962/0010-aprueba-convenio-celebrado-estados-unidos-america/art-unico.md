@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio celebrado mediante canje de notas efectuado el día 23 de enero de 1961, entre el Embajador de Panamá ante el Gobierno de Estados Unidos de América yv el Secretario de Estado de Estados Unidos de América. El texto del convenio aparece en el Decreto Ejecutivo N? 138 de 11 de mayo de 1961, que a la letra dice:
