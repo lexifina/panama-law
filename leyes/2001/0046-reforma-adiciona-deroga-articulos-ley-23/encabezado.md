@@ -1,0 +1,1 @@
+G.O. 24368 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 46 DE 14 DE AGOSTO DE 2001 Que reforma, adiciona y deroga articulos de la Ley 23 de 1983, que reglamenta las Organizaciones Campesinas LA ASAMBLEA LEGISLATIVA DECRETA:
