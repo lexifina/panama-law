@@ -1,0 +1,1 @@
+G.O. 24472 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 4 De 15 de enero de 2002 Que modifica el Decreto Ley 9 de 1997, sobre un régimen especial de incentivos para el Casco Antiguo de la Ciudad de Panamá, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
