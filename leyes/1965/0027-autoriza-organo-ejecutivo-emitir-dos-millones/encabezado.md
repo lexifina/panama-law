@@ -1,0 +1,1 @@
+LEY NUMERO 27 El Presidente, (DE 23 DE DICIEMBRE DE 1965) Ne por la cual se autoriza al Organo Ejecutivo para El Secretario General, E emitir dos millones y medio de balboas Afberto Arango N. (BZ 2,500.000.00) en Bonos. La Asamblea Nacional de Panamá, DECRETA :
