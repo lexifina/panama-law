@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los nueve días del mes de Marzo de mil Rovecientos cincuenta y seis. Categoría a E/ El Presidente, DIOGENES A. PiNo, El Vicepresidente, Féliz A, Espinosa, Los Cv nisionados, >. R qelio Alba Jr. - Is wael E. Vallarino, L Juan Antonio Deigado,
