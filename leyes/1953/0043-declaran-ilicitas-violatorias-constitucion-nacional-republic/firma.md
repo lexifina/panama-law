@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veintitrés días del mes de Diciembre de mil novecientos cincuenta y tres. El Presidente, Rogelio Robles. El Secretario General, G. Sierra Gutiérrez. República de Panamá.-Organo Ejecutivo Nacional-—Presidencia.—Panamá, 23 de Diciembre de 1953. Ejecútese y publíquese, JOSE A. REMON CANTERA, El Ministro de Crobierno y Justicia, C. ARROCHA GRAELL..
