@@ -1,0 +1,1 @@
+LEY 31 DE 1924 (DE 8 DE NOVIEMBRE) | Doria cual se abren varios créditos ndicionates sumementales y extra»rdinarios a) Presupuesto de Gastos de la vixencia neomimica de 1973 a 192% imputabies al Departamenzo de Instrucción Pide biica, La Asamblea Nacional de Panamá, DECRETA:
