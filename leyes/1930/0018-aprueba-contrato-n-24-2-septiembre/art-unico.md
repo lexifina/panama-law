@@ -1,0 +1,1 @@
+Artículo único. Con la modificación de la Cláusula 1: apruébase el Contrato número 24, de 2 de Septiembre del corriente año, celebrado entre el Poder Ejecutivo por conducto de la Secretaría de Hacienda y Tesoro con el señor Jorge Domingo Arias, en representación de la Compañía Panameña de Hoteles S, A., cuyo texto es el siguiente:
