@@ -1,0 +1,1 @@
+G.O.19539 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 8 (De 30 de Marzo de 1982) Por la cual se crean los Tribunales Marítimos y se dictan normas de procedimiento. EL CONSEJO NACIONAL DE LEGISLACION DECRETA: ORGANIZACIÓN DE LOS TRIBUNALES MARÍTIMOS
