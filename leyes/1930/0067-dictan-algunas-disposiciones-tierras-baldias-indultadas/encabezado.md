@@ -1,0 +1,1 @@
+LEY 67 DE 1930 (DE 18 DE DICIEMBRE) . . NU. M_ " la cuaj se dictan alyunas disposicí ; - úbl namá.—Poder Ejecutivo Nacional.—Panamá, 18 | POr " : posiciones sobre tierra; República de Pa , o T , e indultadas, en adición a Ja Ley 34 de 1928. Ss baldías de Diciembre de 1930. La Asamblea Nacional de Panamá, Publíquese y ejecútese. DECRETA: F. H. AROSEMENA.
