@@ -1,0 +1,1 @@
+LEY NUMERO 24 ' (DE 29 DE ENERO DE 1962) e por la cual se reviste Pro-témpore al Organo > Ejecutivo de Facultades Extracrdinarias, de " conformidad con el Ordinal 25 del Artícitlo 118 - de la Constitución Nacional. EA La Asamblea Nacional de Panamá, * DECRETA:
