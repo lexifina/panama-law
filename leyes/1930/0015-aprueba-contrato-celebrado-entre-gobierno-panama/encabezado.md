@@ -1,0 +1,1 @@
+LEY 15 DE 19380 (DE 16 DE OCTUBRE) por la cual se aprueba el Contrato celebrado entre el Gobierno de Panamá y el doctor Franklin H. Martin, como Presidente y re- presentante autorizado del Gorgas Memorial Institute of Tropical and Preventive Medicine, Inc. La Asamblea Nacional de Panamá, DECRETA:
