@@ -1,0 +1,1 @@
+LEY NUMERO 39 (DE 24 DE OCTUBRE DE 1962) por la cual se reforma la Ley 72 de 27 de Diciembre de 1961. La Asamblea Nacional de Panamá, DECRETA: Artículo 19 El artículo 19 de la Ley 72 de 47 de diciembre de 1961, quedará así: “
