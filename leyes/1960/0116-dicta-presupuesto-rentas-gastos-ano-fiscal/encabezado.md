@@ -1,0 +1,1 @@
+LEY NÚMERO 116 - ADE 29'DE DICIEMBRE PE 1960) por Ja cual se dicta el Presupuesto de Rentas y Gastos para el:4ño fiscal de 19 de enero a 31 de ”. diciembre de 1961. - La Asamblea Nacional de Panamá, - DECRETA : - “
