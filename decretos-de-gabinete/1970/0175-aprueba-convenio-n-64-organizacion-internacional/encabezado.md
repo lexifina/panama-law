@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 175. (DE 4 DE JUNIO DE 1970) - Por medio del cual se aprueba el Convenio No. 64 Relativo a la Reglamentación de los Contratos . Escritos de Trabajo de los Trabajadores Indígenas. La Junta Provisional de Gobierno DECRETA:
