@@ -1,0 +1,1 @@
+G.O. 18587 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 28 (De 4 de mayo de 1978) “Por la cual se otorga autorizaciones al Órgano Ejecutivo y al Banco Nacional de Panamá, relativas al Fondo Monetario Internacional”. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
