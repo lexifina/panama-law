@@ -1,0 +1,1 @@
+LEY No. 7 (De 30 de marzo de 1993; "Por la cual se establece un régimen sanitario para la importación de productos avícolas para el consumo humano, a la República de Panamá." LA ASAMBLEA LEGISLATIVA DECRETA: CAPÍTULO Í DEFINICIONES
