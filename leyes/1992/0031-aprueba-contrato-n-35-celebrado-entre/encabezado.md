@@ -1,0 +1,1 @@
+G.O. 22198 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY No. 31 (De 31 de diciembre de 1992) “Por la cual se aprueba el Contrato Nº 35 celebrado entre el ESTADO y la sociedad denominada REFINERÍA PANAMÁ, S.A.’’ LA ASAMBLEA LEGISLATIVA DECRETA:
