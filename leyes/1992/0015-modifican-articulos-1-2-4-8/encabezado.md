@@ -1,0 +1,1 @@
+G.O. 22080 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 15 (De 13 de julio de 1992) ‘’Por la cual se modifican los Artículos 1, 2, 4, 8, 9, 10, 11 y se adicionan nuevos Artículos a la Ley No.6 de 16 de junio de 1987, reformada por la Ley No.18 de 7 de agosto de 1989’’ LA ASAMBLEA LEGISLATIVA DECRETA:
