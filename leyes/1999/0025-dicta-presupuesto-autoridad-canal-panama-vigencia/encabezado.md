@@ -1,0 +1,1 @@
+LEY No. 25 De 30 de junio de 1999 Por la cual se dicta el Presupuesto de la Autoridad del Canal de Panamá Para la vigencia fiscal del 31 de diciembre de 1999 al 30 de septiembre del 2000 LA ASAMBLEA LEGISLATIVA DECRETA:
