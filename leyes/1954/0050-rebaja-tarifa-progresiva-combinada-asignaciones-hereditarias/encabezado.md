@@ -1,0 +1,1 @@
+LEY NUMERO 50 (DE 15 DE DICIEMBRE DE 1954) por la cual se rebaja la tarifa progres va combinada sobre Asignaciones Hereditarias y Donaciones de que trata el Artículo 11 de la Lev 4, de 5 de Febrero de 1953, La Asamblea Nacional de Panamá, DECRETA:
