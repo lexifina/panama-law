@@ -1,0 +1,1 @@
+LEY NUMERO 75 (DE 14 DE NOVIEMBRE DE 1963) por la cual se encomienda a la Universidad de Panamá la organización de una Facultad de Odontología y se proveen recursos para su funcionamiento y desarrollo. La Asamblea Nacional de Panamá, DECRETA:
