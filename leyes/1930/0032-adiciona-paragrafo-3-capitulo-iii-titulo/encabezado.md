@@ -1,0 +1,1 @@
+LEY 32 DE 1930 (DE 5 DE NOVIEMBRE) por la cuai se adiciona el Parágrafo Tercero, Capítulo "Tercero, Título se gundo, Libro Tercero del Código Administrativo La Asamblea Nacional de Panamá, DECRETA : De -
