@@ -1,0 +1,1 @@
+ACTO LEGISLATIVO N* 1 (De 18 de mayo de 1998) Por el cual se reforma el contenido de los artículos 136, 139 y 173. se deroga el artículo 145, de la Constitución Política de la República de Panamá, y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
