@@ -1,0 +1,1 @@
+LEY No. 3 (de 15 de marzo de 1978) Por lá cual se autoriza el empleo del Sistema de Procesamiento de Datos para el ingreso al Diario e inscripción de documentos en el Registro Público”. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
