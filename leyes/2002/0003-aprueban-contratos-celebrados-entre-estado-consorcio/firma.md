@@ -1,0 +1,1 @@
+COMUNIQUESE Y CUMPLASE. Aprobada en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los 29 G.O.24472 160 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA días del mes de diciembre del año dos mil uno. El Presidente, Rubén Arosemena Valdés El Secretario General Encargado, Edwin E. Cabrera U.
