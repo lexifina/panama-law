@@ -1,0 +1,1 @@
+Artículo único: Avila, quien abandonó el cargo y mi de Rincón. Este Decreto surtirá efectos de los corrientes. Comuníquese y publíquese. Dado en la ciudad de Panamá, a los 16 días cuarenta del mes de abril de mil novecientos y ocho. ENRIQUE A. JIMENEZ, El Ministro de Gobierno y Justicia, JACINTO Lopez y LEON.
