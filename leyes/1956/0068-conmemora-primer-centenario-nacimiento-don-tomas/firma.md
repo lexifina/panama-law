@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los 18 días del mes de diciembre de mil novecientos cincuenta y seis. - _—— El Presidente, MANUEL R. ARIAS E. El Secretario, Francisco Bravo. - República de Panamá.—Organo Ejecutivo Nacional. —Presidencia.—Panamá, 19 de diciem- ' bre de 1956. Ejecútese y publíquese. ERNESTO DE LA GUARDIA JR.
