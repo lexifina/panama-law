@@ -1,0 +1,1 @@
+G.O. 18148 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 43 (De 5 de agosto de 1976) Por lo cual se modifica el Decreto Ley 14 de 27 de agosto de 1954, Orgánico de la Caja de SEGURO Social. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
