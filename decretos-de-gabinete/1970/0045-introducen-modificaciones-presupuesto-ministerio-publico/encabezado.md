@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 45 5 (DEI18.DE FEBRERO DE 1970) “por el cual se introducen las siguientes modifi + caciones enel Presupuesto del Ministerio : e Público. “La Junta Provisional de Gobierno, y DECRETA : >
