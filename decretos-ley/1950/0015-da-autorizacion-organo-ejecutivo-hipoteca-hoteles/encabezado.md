@@ -1,0 +1,1 @@
+DECRETO LEY NUMERO 15 (DE 26 DE MAYO DE 1950) per el cual se da nmna autorización al Organo Ejecutivo, El Presidente de la República, en ejercicio de la facultad conferida en el acápite n) del artículo 29 de la Ley Ne 12 de 1950. DECRETA: _
