@@ -1,0 +1,1 @@
+LEY NUMERO 58 (DE 30 DE SEPTIEMBRE DE 1946) - Por medio de la cual se reforma y adiciona la Ley N?Y 54 de 1941, sobre el ejercicio de la Abogacia. . La Asamblea Nacional de Panamá, DECRETA - Artículo 19 Eli artículo 1 de la Ley 54 de 1941 quedará así: .
