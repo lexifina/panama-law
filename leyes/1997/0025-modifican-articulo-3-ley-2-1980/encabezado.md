@@ -1,0 +1,1 @@
+G.O. 23338 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 25 (De 18 de julio de 1997) Por la que se modifican el artículo 3 de la Ley 2 de 1980 y el artículo 1053 del Código Fiscal y se dictan otras disposiciones. LA ASAMBLEA LEGISLATIVA DECRETA:
