@@ -1,0 +1,1 @@
+LEY 33 DE 1932 LEY 338 DE 19232 (DE 15 DE DICIEMBRE) Dor la cual se dicta una disposición de carácter fiscal, La Asamblea Nacional de Ponamá, DECRETA: - , Artículo único. El artículo 1% de la Ley 137 de 1928 quedará así: “
