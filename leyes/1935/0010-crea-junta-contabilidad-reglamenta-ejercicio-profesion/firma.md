@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veintiocho días del mes de Diciembre de mil novecientos treinta y cuatro. El Presidente, R. DE LA GUARDIA Y G. El Secretario, - Arcadio Aguilera O. República de Panamá.—Poder Ejecutivo Nacional.—Panamá, Enero siete de mil novecientos treinta y cinco. Publíquese y ejecútese, e HARMODIO ARIAS. El Secretario de Gobierno y Justicia, GALILEO “SoL1S:
