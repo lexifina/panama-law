@@ -1,0 +1,1 @@
+G.O. 23832 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY N° 23 (De 30 de junio de 1999) Por la cual se autoriza al Ministerio de Desarrollo Agropecuario a cobrar por algunos servicios y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
