@@ -1,0 +1,1 @@
+LEY N* 38 (De 25 de Junio de 1998) Por la ' cual se aprueba la CONVENCION INTERAMERICANA SOBRE OBLIGACIONES ALIMENTARIAS, hecha en la ciudad de Montevideo, República Oriental del Uruguay, el 15 de julio de 1989 LA ASAMBLEA LEGISLATIVA DECRETA: -
