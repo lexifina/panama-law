@@ -1,0 +1,1 @@
+G.O.17622 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 55 (De 6 de Junio de 1974) Por la cual se modifica el Artículo 4º del Decreto de Gabinete No. 343 de 31 de octubre de 1969. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
