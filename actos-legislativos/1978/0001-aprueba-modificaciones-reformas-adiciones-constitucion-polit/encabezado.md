@@ -1,0 +1,1 @@
+Acto Reformatorio N* 1 del 5 de ectubre de 1978, y su título se expresa : Por la cual se apruebana.con modificaciones, las reformas y adiciones a la Constitución Política de la República de Panamá, ” propuestas por el Consejo Nacional de Legislación, mediante las leyes 65 y 65-A de 10 de septiembre de 1978, LA ASAMBLEA NACIONAL DE REPRESENTANTES DE CORREGIMIENTOS DECRETA :
