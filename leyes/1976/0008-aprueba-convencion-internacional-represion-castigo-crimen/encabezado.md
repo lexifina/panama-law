@@ -1,0 +1,1 @@
+G.O. 18035 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 8 (De 7 de enero de 1976) ‘’Por la cual se autoriza la conversión de deuda pendiente del Gobierno Nacional con el Banco Nacional de Panamá’’ EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
