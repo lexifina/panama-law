@@ -1,0 +1,1 @@
+LEY NUMERO 17 (DE 9 DE FEBRERO DE 1956) por la cual para facilitar la creación de Mmentos de trabajo, se dan facilidudes para el establecimiento y desarrolló de las industrias nacionales. La Asambiea Nucional de Panamá, DECRETA,
