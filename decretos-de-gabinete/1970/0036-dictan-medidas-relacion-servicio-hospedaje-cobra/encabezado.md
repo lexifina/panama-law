@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 36 (DE 12 DE FEBRERO DE 1970) por el cual se dictan medidas en relación con el' servicio de hospedaje que cobra el Instituto Panameño de Turismo y se concede jurisdicción coactiva a dicha Institución. - La Junta Provisional de Gobierno, DECRETA?
