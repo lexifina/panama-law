@@ -1,0 +1,1 @@
+LEY NUMERO 47 (DE 30 DE ENERO DE 1965) por la cual se autoriza la consecución sde un empréstito hasta nor cincuenta mil, balboas (B/ 50,000.00), al Municipio de Boquete para la construcción de ciertas obras. La Asamblea Nacional de Panamá, DECRETA:
