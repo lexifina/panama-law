@@ -1,0 +1,1 @@
+LEY N* 62 | (De 15 de octubre de 1996) Un año en el exterior, B/.36.00, más porte aéreo Todo pago adelantado. Por la cual se aprueba la CONVENCION INTERAMERICANA PARA EL | CUMPLIMIENTO DE CONDENAS PENALES EN EL EXTRANJERO, hecha en Managua, Nicaragua, el 9 de junio de 1993 LA ASAMBLEA LEGISLATIVA DECRETA:
