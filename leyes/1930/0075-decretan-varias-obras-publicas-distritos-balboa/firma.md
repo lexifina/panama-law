@@ -1,0 +1,1 @@
+Publíquese y ejecútese. F, H. AROSEMENA. El Secretario de Agricultura y Obras Públicas, CARLOS ICAZA A. ! los treinta días del mes de Poder Ejecutivo Nacional : bre de mil novecientos treinta. = A AROSEMENA. ciem- SECRETARIA DE VO. GOBIERNO Y JUSTICIA
