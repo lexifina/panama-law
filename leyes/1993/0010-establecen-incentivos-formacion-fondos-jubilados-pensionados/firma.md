@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE LUCAS R. ZARAK L. RUBÉN AROSEMENA VALDÉS Presidente Secretario General ÓRGANO EJECUTIVO NACIONAL – PRESIDENCIA DE LA REPÚBLICA Panamá, República de Panamá, 16 de abril de 1993. GUILLERMO ENDARA GALIMANY MARIO J. GALINDO Presidente de la República Ministro de Hacienda y Tesoro
