@@ -1,0 +1,1 @@
+G.O.17738 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 92 DE 27 DE NOVIEMBRE DE 1974 Por la cual se adoptan medidas de protección al sueldo del empleado público EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
