@@ -1,0 +1,1 @@
+G.O.21636 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 11 de 1990 De 26 de septiembre de 1990 Mediante la cual se prorroga la Ley No. 3 de 20 de mayo de 1985, “por la cual se establece un régimen de intereses preferenciales en ciertos prestamos hipotecarios”, con las modificaciones introducidas en la presente Ley. ASAMBLEA LEGISLATIVA DECRETA:
