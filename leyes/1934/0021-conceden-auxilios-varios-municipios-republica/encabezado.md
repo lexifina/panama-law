@@ -1,0 +1,1 @@
+LEY 21 DE 1934 - Dada en la ciudad de Panamá, a os: (DE 19 UE NOVIEMBRE) —-. del mes de Noviembre del año de: mil novecient — por la cual se conceden” auxilies. a varios Municipios. y euátro. La Asamblea Nacional de Pañamá, : — El Presidente, DECRETA: E
