@@ -1,0 +1,1 @@
+LEY 77 DE 1928 - (DE 18 DE DICIEMBRE) por la cual se abren varios créditos adicionales y uno extraordinario ai Presupuesto de Gastos de la actual vigencia. LEY 76 DE 1928. . 5 ] (DE 18 DE DICIEMBRE) cmtoprderean Varias obras públicas en la Provincia de . 7 «Coclé. . T La Arambica Nacional de Paramá, - “TENIENDO EN CUENTA: La Asamilea Nacional de Panamá, , DECECITA: >
