@@ -1,0 +1,1 @@
+G.O. 24339 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 36 De 4 de julio de 2001 Que dicta el Presupuesto de la Autoridad del Canal de Panamá para la vigencia fiscal del 1 de octubre del 2001 al 30 de septiembre del 2002 LA ASAMBLEA LEGISLATIVA DECRETA:
