@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 297 (DE 3 DE SEPTIEMBRE DE 1970) Por el cual se autoriza al Organo Ejecutivo para que contrate un empréstito con el Banco Interamericano de Desarrollo. La Junta Provisional de Gobierno; DECRETA:
