@@ -1,0 +1,1 @@
+DECRETO LEY 22 (De 21 de Noviembre de 1989) Por el cual se establece un procedimiento para el pago de la tasa por el servicio de hospedaje, a que se refiere el Decreto de Gabinete No. 58 de 1968 modificado por la Ley No. 83 de 1976, y se adoptan otras medidas. EL PRESIDENTE PROVISIONAL DE LA REPUBLICA DECRETA:
