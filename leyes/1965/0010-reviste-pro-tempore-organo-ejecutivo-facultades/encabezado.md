@@ -1,0 +1,1 @@
+LEY NUMERO 10 (DE 28 DE ENERO DE 1965) par la cual se reviste Pro-témpore al Organo Ejecutivo de Facultades Extraordinarias, de con» formidad con el ordinal 25 del artículo 118 de la Constitución Nacional. La Asamblea Nacional de Panamá, DECRETA
