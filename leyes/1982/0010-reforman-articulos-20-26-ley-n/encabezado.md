@@ -1,0 +1,1 @@
+G.O. 19541 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 10 (De 2 De abril de 1982) Por la cual se reforman los Artículos 20 y 26 de la Ley No. 81 de 5 de octubre de 1978 y se toman otras disposiciones. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
