@@ -1,0 +1,1 @@
+Comuníquese y publíquese. ARNULFO ARIAS. El Ministro de Gobierno y Justicia, RICARDO ÁDOLFO DE La CUARDIA. ]LL—]TLLL———]]——;—];——) ] LO O —]]Ú——][——]Ú. TELEGRAMAS REZAGADOS Panamá, 18 de Abril de 1941, De Chitré, para Ratil. De Pecrí, para Marín Isaac, De Santiago, para José Anria, De Chame, para Gustavo Rodríguez. De Santiago, para Arosemena. De Chorera, para Tus Muñecos.
