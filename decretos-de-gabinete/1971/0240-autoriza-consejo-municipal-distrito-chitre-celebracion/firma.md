@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE, Dado en la ciudad de Panamá, a los 16 días del mes de diciembre de mil novecientos setenta y uno. ING. DEMETRIO B. LAKAS, Presidente de la Junta Provisional de Cobierno., Licedo, 4 Mater no Vásquez Juan Antonio Tack ro de Hacienda y Tesoro, José Guillermo Aizpú El Minist El Ministro de Educación, o ño Moreno El Ministro de Obras ?':
