@@ -1,0 +1,1 @@
+G.O.19714 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 23 (De 14 de Diciembre de 1982) Por la cual se crea la Condecoración Nacional “Orden General de División Omar Torrijos Herrera” y se dan facultades al Órgano Ejecutivo para reglamentarla. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA
