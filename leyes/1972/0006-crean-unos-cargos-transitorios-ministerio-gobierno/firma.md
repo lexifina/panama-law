@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE Dada en la ciudad de Panamá, a los siete días del mes de diciembre de mil novecientos setenta y dos. DEMETRIO B. LAKAS Presidente de la República ARTURO SUCRE Vice-Presidente de la República ELIAS CASTILLO Presidente de la Asamblea Nacional de Representantes de Corregimientos
