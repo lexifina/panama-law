@@ -1,0 +1,1 @@
+G.O. 24438 ASAMBLEA LEGISLATIVA, REPUBLICA DE PBNAMA LEY No. 57 De 21 de noviembre de 2001 Que establece la participación de la Asociación de Criadores de Ganado Cebú en Panamá en ferias internacionales y modifica artículos de las leyes 11 de 1977, 35 de 2000 y 46 de 2000, sobre ferias agropecuarias LA ASAMBLEA LEGISLATIVA DECRETA:
