@@ -1,0 +1,1 @@
+DECRETO LEY 12 (De 26 de Octubre 1989) Por el cual se adoptan disposiciones sobre la importación de medicamentos, productos medicamentosos y piezas de repuesto para vehículos de uso particular o comercial. EL PRESIDENTE PROVISIONAL DE LA REPUBLICA DECRETA:
