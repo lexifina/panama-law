@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 66 (DE 31 DE MARZO DE 1970) . “Por el cual se autoriza al Organo Ejecutivo para adquirir a Título de Compra una propiedad a ls Iglesia Católica Arquidiócesis de Panamá”, La Junta Provisional de Gobierno DECRETA: ,
