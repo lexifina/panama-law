@@ -1,0 +1,1 @@
+G.O. 24821 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 46 De 46 de junio de 2003 Que modifica artículos de la Ley 40 de 1999, sobre el Régimen Especial de Responsabilidad Penal para la Adolescencia, y dicta otra disposición LA ASAMBLEA LEGISLATIVA DECRETA:
