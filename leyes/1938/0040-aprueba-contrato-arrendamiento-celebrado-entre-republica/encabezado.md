@@ -1,0 +1,1 @@
+LEY 40 DE 1938 (DE 25 DE NOVIEMBRE) Conceden libertad condiciopor la cual se zprueba el Contrato de Arrendamiento eciebrado entre nala unos reos PEE O la República de Paramá y los Estados Unidos de América. - SOLUCION NVMERO 219 La Asamblea Nacional de Panama, . República de Panamá — Poder Ejecutivo Nacional. — Secretaría de DECRETA: Gobierno y Justicia. Sección Se.
