@@ -1,0 +1,1 @@
+G.O. 18573 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 25 (De 18 de abril de 1978) “Por la cual se crea el Patronato del Centro de Educación Vocacional Basilio Lakas, en la Provincia de Colón”. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
