@@ -1,0 +1,1 @@
+LEY 2, DE 1921 (05 28 DE ENERO) H | por Is cual se dispone la construcción de cárceles modelos en las ciudades de Panamá y Colón, y se vota un crédito suplementario al Presupuesto dela vigencia económica en curso, La Asamblea Nacional de Panamá, DECRETA:
