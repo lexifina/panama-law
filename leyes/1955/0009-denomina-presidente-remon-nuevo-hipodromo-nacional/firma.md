@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los diecisiete días del mes de Enero de mil novecientos cincuenta y einco, - El Presidente, MELITON ARROCHA GRAELL, El Secretario General, Renública da Panamá —Presidenci —Orcann Eteentico Na. a.—Panamá, 18 de Enero ha cional de 19535. Kiectitese + publiquese, RICARDO M. ARIAS E, Hacienda + Tacoro, ALFREDO ALEMAN,
