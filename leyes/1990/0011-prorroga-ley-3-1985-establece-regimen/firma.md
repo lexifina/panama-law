@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE: Dada en la ciudad de Panamá, a los 26 días del mes de septiembre de 1990 ALONSO FERNANDEZ G. RUBEN AROSEMENA VALDES Presidente Secretario General ÓRGANO EJECUTIVO NACIONAL PRESIDENCIA DE LA REPÚBLICA Panamá, República de Panamá, 26 de septiembre de 1990 GUILLERMO ENDARA GALIMANY MARIO GALINDO Presidente de la República Ministro de Hacienda y Tesoro
