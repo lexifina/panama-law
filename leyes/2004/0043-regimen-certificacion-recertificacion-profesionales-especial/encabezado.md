@@ -1,0 +1,1 @@
+G.O. 25102 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 43 De 21 de julio de 2004 Del Régimen de Certificación y Recertificación de los Profesionales, Especialistas y Técnicos de las disciplinas de la salud LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Disposiciones Generales
