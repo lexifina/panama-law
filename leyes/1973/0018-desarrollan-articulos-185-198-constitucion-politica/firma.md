@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE. Dada en la ciudad de Panamá, a los 28 días del mes de Febrero de mil novecientos setenta y tres. G.O. 17294 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ DEMETRIO B. LAKAS Presidente de la República de Panamá ELIAS CASTILLO C. Presidente de la Asamblea Nacional de Representantes de Corregimientos
