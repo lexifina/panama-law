@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 84 (DE 18 DE DICIEMBRE DE 1968) . Por el cual se destina una partida para la termi-. nación del Cuartel de la Guardia Nacional en la Ciudad de Las Tablas. La Junta Provisional de Gobierno, DECRETA: — . -
