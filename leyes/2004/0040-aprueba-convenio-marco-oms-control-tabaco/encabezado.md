@@ -1,0 +1,1 @@
+LEY N* 40 (De 7 de julio de 2004) Por la cual se aprueba el CONVENIO MARCO DE LA OMS PARA EL CONTROL DEL TABACO, aprobado por la Cuarta Sesión Plenaria de la Organización Mundial de la Salud, el 21 de mayo de 2003 LA ASAMBLEA LEGISLATIVA DECRETA:
