@@ -1,0 +1,1 @@
+LEY NUMERO 40 (DE 19 DE SEPTIEMBRE DE 1946) por la cual se modifican los artículos 1507, 1517, 1527, 1529 y se derogan los artículos 1528 y 1530 del Código de Comercio. LA ASAMBLEA NACIONAL DE PAÑAMA, DECRETA:
