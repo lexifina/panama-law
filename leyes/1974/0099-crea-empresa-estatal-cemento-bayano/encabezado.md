@@ -1,0 +1,1 @@
+G.O.17766 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 99 (de 30 de diciembre de 1974) Por la cual se crea la Empresa Estatal de Cemento BAYANO EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
