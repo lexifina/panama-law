@@ -1,0 +1,1 @@
+G.O. 19045 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 27 ( de 11 septiembre de 1979) Por la cual se modifica el artículo 1 de la Ley 18 de 1941, que crea Juzgados de Tránsito de los Distritos de Panamá y Colón EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
