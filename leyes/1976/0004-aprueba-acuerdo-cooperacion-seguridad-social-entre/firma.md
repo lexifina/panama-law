@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIQUESE Dada en la ciudad de Panamá, a los siete días del mes de enero de mil novecientos setenta y seis. DEMETRIO B. LAKAS Presidente de la República GERARDO GONZALEZ Vicepresidente de la República DARIO GONZALEZ PITTI Presidente de la Asamblea Nacional de Representantes de Corregimientos
