@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 306 (DE-10 DE SEPTIEMBRE DE 1970) “Por el cual'se autoriza al Organo Ejecutivo, para que el Instituto de Fomento Económico traspase 21 Ministerio de Agricultura y Ganadería, la Red Frigorífica del Instituto de Fomento Económico. La Junta Provisional de Gobierno DECRETA:
