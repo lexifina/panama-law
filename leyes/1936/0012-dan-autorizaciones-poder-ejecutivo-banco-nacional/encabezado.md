@@ -1,0 +1,1 @@
+LEY 12 DE 1936 (DE 11 DE NOVIEMBRE) por la cual se dan autorizaciones al Poder Ejerutivo y al Banco Nacional, respecto de lorales para las oficinas del Banco Nacional en Penamá y Colón, La Asombies Nacionel de Panamá, DECELTAS
