@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. G.O. 24030 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA 9 Aprobada en tercer debate, en el Palacio Justo Arosemena, ciudad de Panamá, a los días del mes de marzo del año dos mil. El Presidente, Enrique Garrido A. El Secretario General, José Gómez Núñez
