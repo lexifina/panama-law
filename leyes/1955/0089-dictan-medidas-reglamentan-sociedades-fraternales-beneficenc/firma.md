@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veinte días del mes de Diciembre de mil novecientos cincuenta y cinco. E Presidente. DEMETRIO MARTINEZ A. =l , - 1 El Secretario General, tr. Sierra Gautiérroz, República de Panamá Organo cional. —Presidencia.— PF anamá, bre de 1955. Ejecúte publiquese, RICARDO M. ARIAS HU El Ministro de Gobierno y Ju ALEJ: Ejecutivo Na22 de Diciem-
