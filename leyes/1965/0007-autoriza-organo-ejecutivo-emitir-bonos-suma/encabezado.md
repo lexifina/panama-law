@@ -1,0 +1,1 @@
+LEY NUMERO 7 . (DE 22 DE ENERO DE 1965) por la cual se autoriza al Organo Ejecutivo para emitir bonos por la suma de dos millones sete- > cientos treinta mil balboas (B/2,7380,000.00). La Asamblea Nacional de Panamá, DECRETA :
