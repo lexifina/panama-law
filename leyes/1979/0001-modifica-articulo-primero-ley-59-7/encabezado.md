@@ -1,0 +1,1 @@
+Ley No. 1 de 16 de enero de 1979, por la cual se modifica el Artículo Primero de la Ley 59 de 7 de octubre de 1875, VIDA OFICIAL DE PROVINCIAS AVISOS Y EDICTOS VIDA OFICIAL DE PROVINCIAS ACUERDO No. 2 de 2 de enero de 1975 Por el cual se dictan medidás contra la contaminación ambiental. CONSEJO NACIONAL DE LEGISLACION MODIFICASE EL
