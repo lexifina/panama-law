@@ -1,0 +1,1 @@
+Comuníquese y publíquese, Dado en Panamá, 8 los acho días del mes de Septiembre de mil novecientos velaticuatro. HELISARIO PORRAS. a Secretario da Goblerno y Justicia, RAFsEL NEIRA A. SECRETARIA DE RELACIONES EXTERIORES
