@@ -1,0 +1,1 @@
+Artículo único: Se aprueba el proyecto de De- propaganda de ideas políticas, raciales o reli- > creto-Ley antes mencionado, en los siguientes tér- giosas. ¡ . EN minos. > 5, Fijar el número máximo de certificados de | u aporte .ión que cada cooperador pueda poseer y 1 DECRETO-
