@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 329 ¡DE 23 DE OCTUBRE DE 1969) por el'cua) se díct tan disposiciones en relación con el Aeropuerto Internacional de Tocumen y demás Acropuertos Nacionales de la República, La Junta Provisional de Gobierno, DECRETA
