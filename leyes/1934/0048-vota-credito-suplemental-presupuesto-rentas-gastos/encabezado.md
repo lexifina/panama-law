@@ -1,0 +1,1 @@
+LEY 48 DE 1934 Wi (DE 24 DE DICIEMBRE) hor la cual se vota un crédito suplemental al Presupuesso de Rentas y. Gastos de - la vigencia “económica de 1983 a 19834. La Asambiea Nacional de Panamá; DECRETA:
