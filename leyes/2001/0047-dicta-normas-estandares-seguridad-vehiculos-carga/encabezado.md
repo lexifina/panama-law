@@ -1,0 +1,1 @@
+G.O. 24368 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 47 DE 14 DE AGOSTO DE 2001 Que dicta normas sobre estándares de seguridad para los vehículos de carga y de transporte colectivo y selectivo LA ASAMBLEA LEGISLATIVA DECRETA:
