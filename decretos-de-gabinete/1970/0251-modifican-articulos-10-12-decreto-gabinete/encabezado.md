@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 251 - (DE 16 DE JULIO DE 1970) por el cual se modifican los Artículos 10 y 12 del Decreto de Gabinete No. 144 de 3 de junio - ve 1969. La Junta Provisional de Gobierno, DECRETA :
