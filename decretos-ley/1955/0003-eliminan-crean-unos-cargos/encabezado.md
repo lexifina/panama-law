@@ -1,0 +1,1 @@
+DECRETO LEY NUMERO 3 (DE 26 DE MAYO DE 1955) por el cual se eliminan y crean unos cargos. La Comisión Legislativa Permanente, CONSIDERANDO: : Que el Organo Ejecutivo del Gobierno ha sometido a sú consideración un proyecto de DecretoLey sobre la materia enunciada arriba, y Que se ha dado cumplimiento a las disposiciones constitucionales y legales pertinentes, DECRETA *
