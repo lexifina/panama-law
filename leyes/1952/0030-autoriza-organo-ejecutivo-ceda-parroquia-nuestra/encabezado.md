@@ -1,0 +1,1 @@
+LEY NUMERO 30 (DE 19 DE NOVIEMBRE DE 1952) Por la cual se autoriza al Organo Eiecrtivo para que ceda a la Parroquia de Nuestra Señora del Carmen, Provincia de Bocas del Toro cuatro lotes de terreno ubicados en la ciudad de Almirante. por cl cual se anula La Asamblea Nacional de Panemá. DECRETA:
