@@ -1,0 +1,1 @@
+G. O. 22068 ASAMBLEA LEGISLATIVA, REPÚBLICA DE PANAMÁ LEY 11 De 24 de junio de 1992 "Por la cual se establecen becas para estudiantes y atletas que se destaquen en el deporte". LA ASAMBLEA LEGISLATIVA DECRETA:
