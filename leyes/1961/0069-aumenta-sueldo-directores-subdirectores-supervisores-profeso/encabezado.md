@@ -1,0 +1,1 @@
+LEY NUMERO 69 (DE 20 DE DICIEMBRE DE 1961) por la cual se aumenta el sueldo a los Directores, Subdirectores, Supervisores y Profesores de Enseñanza Secundaria y Vocacional y a los Profesores de Educaciór Primaria con título Universitario en Pedagogía. La Asnmblea Nacional de Panamá, DECRETA:
