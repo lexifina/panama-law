@@ -1,0 +1,1 @@
+DECRETO LEY 2 (de 9 de octubre de 1989) Por el cual se adoptan disposiciones tendientes a garantizar la eficacia en la función administrativa. EL PRESIDENTE PROVISIONAL DE LA REPUBLICA en uso de sus facultades legales DECRETA:
