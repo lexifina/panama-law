@@ -1,0 +1,1 @@
+DECRETO DE GABINETE No. 11 (De 20 de enero de 1992 "Por el cualse deroga el Decreto de Gabinete No. 2 de 8 de enero de 1992 “Por el cualse crec el Programa de Retiro Voluntario del Servidor Público.* EL CONSEJO DE GABINETE en uso de sus facultades legales: DECRETA:
