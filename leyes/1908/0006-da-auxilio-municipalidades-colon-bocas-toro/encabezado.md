@@ -1,0 +1,1 @@
+LEY 6. DE 19(8; GACETA OriCiAL para los fines legales. (DE 12 DE OCTUBRE), por la cual se dea un auxilio 4 las Municipalidades de Colón y Bocas del Toro. + RAmoN M: Vartpñs, Es copia, —El Secretario, - Luis E.- Alfaro, Septiembre 15 de 1908, N —————]]—)Ñ—————— DECRETA: EJECUTIVO. , “+
