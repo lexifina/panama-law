@@ -1,0 +1,1 @@
+ACTO LEGISLATIVO No. 3 | (De 23 de agosto de 1994) "Por el cual se s:stituye el Preámbulo, se introducen nuevos preceptos, se deroga un capítulo y se reforma el contenido de E F varios títulos, capítulos y artículos de la Constitución Política f de la República de Panamá". y LA ASAMBLEA LEGISLATIVA DECRETA: |
