@@ -1,0 +1,1 @@
+Artículo único. compra, torizase al Poder Ejecutivo para aque adguiera por la reliquia histórica conocida per el nombre de “Arco Chato de Santo Demingo”. iones ventajos. actuales prophitarie: Jara el era. ue la transacción rio, y implique desembolso Dada en Panamá Diciembre de mil nove. cientos treinta y dos. ; RICARDO A, MoraAres. Luis Quintrro O. Eep jecutiva Naciona
