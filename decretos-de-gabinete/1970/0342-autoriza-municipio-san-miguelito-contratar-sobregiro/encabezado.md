@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 342 (DE 21 DE OCTUBRE DE 1970) por el cual se concedé Hna autorización para contratar un sobregiro: con el Banco Nacional de Panamá. Lo Juñia Provisional de Gobierno, DECRETA : -
