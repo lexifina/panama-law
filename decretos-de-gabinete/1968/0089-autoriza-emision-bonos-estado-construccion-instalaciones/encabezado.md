@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 89 (E 27-DE DICIEMBRE DE: 1968) por el cual se zutoriza la emisión de Bonos del Estado pára la construcción de instalaciones deportivas de los Juegos Olímpicos de 1970. La Junta Provisional de Gobierno, . DECRETA: =
