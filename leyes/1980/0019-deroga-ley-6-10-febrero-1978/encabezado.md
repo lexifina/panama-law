@@ -1,0 +1,1 @@
+G.O. 19112 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 19 (De 9 de junio de 1980) Por la cual se deroga la Ley 6 de 10 de febrero de 1978 y se dictan disposiciones sobre la pérdida de la representación ejercida por el Representante de Corregimiento y el Suplente. EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
