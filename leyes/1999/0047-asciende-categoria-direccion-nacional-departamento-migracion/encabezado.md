@@ -1,0 +1,1 @@
+G. O. 23892 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 47 (De 31 de agosto de 1999) Por la que asciende a la categoría de Dirección Nacional al Departamento de Migración y Naturalización, se modifican, adicionan y derogan artículos del Decreto Ley 16 de 1960 y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
