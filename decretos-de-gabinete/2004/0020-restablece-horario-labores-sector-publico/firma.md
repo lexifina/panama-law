@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CUMPLASE, Dado en la ciudad de Panamá, a los 30 días del mes de junio de dos mil cuatro (2004). | MOSCOSO - ARNULFO ESCALONA AVILA Presidenta de la República — Ministro de Gobierno y Justicia MINISTERIO DE EDUCACION
