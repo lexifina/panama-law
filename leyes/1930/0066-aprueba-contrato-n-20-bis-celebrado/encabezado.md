@@ -1,0 +1,1 @@
+LEY 66 DE 1930 de Diciembre de 1928. (ox 18 DE DICIEMBRE) -, Aprobada. por la cual se aprueba el contrato número 20-bis, celebrado por la Sométase a la consideración de la Asamblea Nacional. Secretaría de Hacienda y Tesoro y la Tonosí Fruit Co. La Asomblea Nacional de Paramú, F. HE AROSEMENA. , DECRETA: El Secretario de Relaciones Exteriores,
