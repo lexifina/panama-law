@@ -1,0 +1,1 @@
+COMUNIQUESE y PUBLIQUESE Dada en la ciudad de Panamá a los 4 días del mes de junio de mil novecientos noventa y dos MARCO AMEGLIO SAMUDIO Presidente RUBEN AROSEMENA VALDES Secretario General ÓRGANO EJECUTIVO NACIONAL DE LA REPÚBLICA DE PANAMÁ, REPÚBLICA DE PANAMÁ. 13 de junio de 1992. GUILLERMO ENDARA, GALIMANY Presidente de la República MARCO A. ALARCON Ministro de Educación
