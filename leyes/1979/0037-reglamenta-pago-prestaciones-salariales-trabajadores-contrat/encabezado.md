@@ -1,0 +1,1 @@
+G.O. 18928 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 37 ( de 27 de septiembre de 1979) Por la cual se reglamenta el pago de prestaciones salariales a los trabajadores de contratistas y sub-contratistas que operan en el ramo de la construcción en el Área del Canal de Panamá EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
