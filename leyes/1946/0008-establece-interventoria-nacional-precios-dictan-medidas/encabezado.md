@@ -1,0 +1,1 @@
+LEY NUMERO 8 (DE 3 DE JULIO DE 1946) por la cual se establece la interventoría nacional de precios y se dictan medidas para regular los mismos e impedir el acaparamiento, la acumulación y la especulación ilícitos en la distribución de artículos de primera necesidad. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
