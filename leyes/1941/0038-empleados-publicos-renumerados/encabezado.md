@@ -1,0 +1,1 @@
+LEY NUMERO 38 (DE 22 DE ABRIL DE 1041) sobre empleados públicos remunerados. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
