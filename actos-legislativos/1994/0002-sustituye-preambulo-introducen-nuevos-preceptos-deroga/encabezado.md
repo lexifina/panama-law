@@ -1,0 +1,1 @@
+ACTO LEGISLATIVO N* 2 (De 23 de agosto de 1994) "Por el cual se sustituye el Preámbulo, se introducen nuevbsrecertos, se deroga un capítulo y se reforma el contenido de varios títulos, capítulos y artículos de la Constitución Política de la República de Panamá”. LA ASAMBLEA LEGISLATIVA DECRETA:
