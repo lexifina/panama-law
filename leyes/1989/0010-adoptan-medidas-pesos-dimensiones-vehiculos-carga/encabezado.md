@@ -1,0 +1,1 @@
+1 G.O. 21222 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 10 De 24 de enero de 1989 Por la cual se subroga la Ley 11 del 13 de septiembre de 1985 y se adoptan nuevas medidas sobre Pesos y Dimensiones de los Vehículos de Carga que circulan por las Vías Públicas CAPITULO I DISPOSICIONES GENERALES Y DEFINICIONES
