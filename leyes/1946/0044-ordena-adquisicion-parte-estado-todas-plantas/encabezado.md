@@ -1,0 +1,1 @@
+LEY NUMERO 44 (DE 23 DE SEPTIEMBRE DE 1946) por la cual se ordena la adquisición, por parte del Estado, de todas las plantas que suministran energía eléctrica a las ciudades y poblaciones de Ja República y se dan otras facultades al Organo Ejecutivo. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
