@@ -1,0 +1,1 @@
+Comuniquese y publiquese. RON o ROBERTO F. CHIARIL. El Ministro de Agricultura, | Comercio e Industrias, Us FELIPE .J. ESCOBAR. ORGANO EJECUTIVO NACIONAL Ministerio de Gobierno y Justicia NOMBRAMIENTO
