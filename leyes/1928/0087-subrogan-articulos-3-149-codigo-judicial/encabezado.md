@@ -1,0 +1,1 @@
+LEY 87 DE 1928 a (DE 21 DE DICIEMBRE) | ror la cual se subrogan los artículos 3: y 149 del Código Judicial j y sereforman los artículos 129, 1203, 1349 del mismo Gádigo. La iscmblen Nacional de Panamá, DECRETA:
