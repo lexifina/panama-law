@@ -1,0 +1,1 @@
+G. O. 24064 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMÁ LEY No. 8 De 29 de marzo de 2000 De la Autoridad de la Micro, Pequeña y Mediana Empresa LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Ámbito de Aplicación y Definiciones
