@@ -1,0 +1,1 @@
+G.O. 20215 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMA LEY 57 (de 20 de Diciembre de 1984) Por la cual se asigna el nombre de Rafael Núñez Zarzavilla a la Calle 14 Oeste, Corregimiento de Santa Ana, Ciudad de Panamá". EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
