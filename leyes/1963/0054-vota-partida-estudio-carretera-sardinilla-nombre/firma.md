@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veintiséis días del mes de enero de mil navecientos sesenta y tres. : El Presidente, JonGE RUBEN Rosas, El Secretario General; República de Panamá——Or gano E Tjecutivo Nacional Presidencia. de la República.—Panamá, 4'de febrero de 1963. He Comuníquese y pul GACETA OFICIAL, JUEVES 7 DE FEBRERO MODIFICASE EL ARTIE ¡CULO a ; DE LA
