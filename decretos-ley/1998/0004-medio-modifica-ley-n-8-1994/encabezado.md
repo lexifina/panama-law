@@ -1,0 +1,1 @@
+DECRETO LEY N* 4 (De 10 de febrero de 1998) Por medio del cual se modifica la Ley No. 8 del 14 de junio de 1994 EL PRESIDENTE DE LA REPUBLICA En uso de sus facultades constitucionales y especialmente de la que le confiere el ordinal 2 del artículo primero de la Ley No. 1 de 2 de enero de 1998, oído el concepto favorable del Consejo de Gabinete, DECRETA:
