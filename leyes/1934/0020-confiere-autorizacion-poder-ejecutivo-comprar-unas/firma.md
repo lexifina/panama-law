@@ -1,0 +1,1 @@
+Publíquese y. ejecútese. = . HARMODIO ARTAS. El Secretario de Hacienda Y Tesoro, E. A. JIMENEZ. — Parágrafo. El que durante el término del arrenda- — PODER EJECUTIVO. NACIONAL LABOR EN Niégase revocatoria de una Resolución
