@@ -1,0 +1,1 @@
+Comuníquese y publíquese. Dado en la ciudad de Panamá, a los diez y seis días del mes de noviembre de mil mnovecientos cincuenta y siete. ERNESTO DE LA GUARDIA JR. 2] Ministro de Gobierno y Justicia, MAx HEURTEMATTE,
