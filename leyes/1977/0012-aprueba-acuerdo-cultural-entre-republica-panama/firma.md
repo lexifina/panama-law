@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUBLIGU SE. Dada en la ciudad de Panama, a los veintiocho días, del mes de octubre de mil mivecientos setem. Y siete (1977). d53E OCTAVIO HUERTA A, Presidente de la Asambles Rep: sentantes de Correcimientos, Secretario Gen E Lu la Y e + p El - RE NO DPICIONIANIOS «10 Corro: N Ausenao Vips, No.18,495 MINISTERIO DE OBRAS PUBLICAS
