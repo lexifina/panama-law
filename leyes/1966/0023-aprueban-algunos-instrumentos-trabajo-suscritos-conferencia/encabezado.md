@@ -1,0 +1,1 @@
+LEY NUMERO 23 (DE 1" DE FEBRERO UE 1966) por la cual se aprueban algunos instrumentos de trabajo: suscritos por la. Conferencia Internacio. nal del Trabajo en diversas reuniones. La Asamblea Nacional de Ponamá, DECRETA :
