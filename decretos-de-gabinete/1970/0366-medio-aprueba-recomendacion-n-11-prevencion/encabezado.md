@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 366 (DE 17 DE DICIEMBRE DE 1970) por medio «el cual sa aprueba la Recomendación No. 11 Sobre la Prevención del Desempleo en la Agricultura, adoptada en la Tercera reunión de la Conferencia General de la Organización Internacional del Trabajo, celebrada en Ginebra el 25 de octubre de 1921. La Junta Provisional de Gobierno, DECRETA: .
