@@ -1,0 +1,1 @@
+G.O.17756 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 93 (De 27 de noviembre de 1974) Por la cual se modifican los Artículos Nos. 16 y 31 del Decreto de Gabinete No. 238 de 2 de julio de 1970. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
