@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobada en tercer debate, en el Palacio Justo Arosemena, ciudad de Panamá, a los 14 días del mes de octubre del año dos mil dos. El Presidente Encargado, Alcibíades Vásquez Velásquez El Secretario General Encargado, Edwin E. Cabrera U.

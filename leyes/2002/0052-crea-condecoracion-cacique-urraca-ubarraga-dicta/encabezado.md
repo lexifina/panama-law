@@ -1,0 +1,1 @@
+G.O. 24692 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 52 De 22 de Noviembre de 2002 Que crea la Condecoración Cacique Urracá o Ubarragá y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
