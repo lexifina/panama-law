@@ -1,0 +1,1 @@
+Comuníquese y publíquese, RICARDO ADOLFO DE LA GUARDIA. El Ministro de Salubridad y Obras Públicas, . MANUEL PINO RR. PODER EJECUTIVO NACIONAL Ministerio de Salubridad y Obras Públicas SOBRE REGLAMENTACION DENTAL DE LA
