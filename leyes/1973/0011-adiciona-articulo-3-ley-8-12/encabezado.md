@@ -1,0 +1,1 @@
+G.O. 17279 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 11 De 25 de enero de 1973 Por el cual se reforman adiciona el artículo 3º. De la Ley 8ª. Del 12 de enero de 1925 EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
