@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 253 . (DE 16 DE JULIO DE 1970) Por.el-cual.se autoriza un Crédito Extraordina- -Tio pará reforzar la partida de Imprevistas : . del Presupuesto Nacional. La Junta Provisional de Gobierno, ME an, DECRETA : .
