@@ -1,0 +1,1 @@
+G.O. 17842 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 23 (De 29 de abril de 1975) “Por la cual se reglamenta la residencia temporal en el país de corresponsales extranjeros de Prensa y se conceden algunas exenciones”. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
