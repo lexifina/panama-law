@@ -1,0 +1,1 @@
+LEY NUMERO 47 (DE 16 DE FEBRERO DE 1955) “por la cual se votan créditos extraordinarios aplicables al Presupuesto de la actual vigencia económica por valor de seis mil cuatrocientos diez y nueve balboas con diez (B/. 6,419.10) para cubrir compromisos pendientes de la Asamblea Nacional”. La Asamblea Nacional de Panamá, DECRETA:
