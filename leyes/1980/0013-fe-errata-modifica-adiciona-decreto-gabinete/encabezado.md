@@ -1,0 +1,1 @@
+G.O. 19139 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 13 (De 27 de mayo de 1980) Por la cual se modifica y se adiciona el Decreto de Gabinete N° 256 del 16 de julio de 1970, modificado por el Decreto de Gabinete N° 345 de 12 de noviembre de 1970, la Ley 19 de 28 de febrero de 1973 y la Ley 89 de 10 de octubre de 1974. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
