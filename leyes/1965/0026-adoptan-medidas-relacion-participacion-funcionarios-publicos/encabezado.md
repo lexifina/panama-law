@@ -1,0 +1,1 @@
+LEY NUMERO 26 (PE 20 DE DICIEMBRE DE 1965) por la cual se adoptan medidas en relación con ia participación de funcionarios públicos en las antidades Autónomas, Interministeriales y Semiantónomas del Estado. La Asamblea Nueional de Panama, DECRETA:
