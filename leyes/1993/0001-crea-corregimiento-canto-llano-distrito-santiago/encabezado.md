@@ -1,0 +1,1 @@
+G. O. 22203 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 1 (De 7 de enero de 1993) “Por la cual se crea el Corregimiento Canto del Llano en el Distrito de Santiago, Provincia de Veraguas, segregado del Corregimiento de Santiago (Cabecera)." LA ASAMBLEA LEGISLATIVA DECRETA:
