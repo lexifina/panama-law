@@ -1,0 +1,1 @@
+G. O. 23875 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 41 (De 27 de agosto de 1999). Por la cual se transfieren los servicios relacionados con el aseo urbano y domiciliario en la región metropolitana, a los municipios de Panamá, San Miguelito y Colón. LA ASAMBLEA LEGISLATIVA DECRETA:
