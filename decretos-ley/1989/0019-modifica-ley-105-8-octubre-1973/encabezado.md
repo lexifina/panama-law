@@ -1,0 +1,1 @@
+DECRETO LEY 19 (De 11 de Noviembre de 1989) Por el cual se modifica la Ley No. 105, de 8 de Octubre de 1973, que organiza las Juntas Comunales y les señala funciones. EL PRESIDENTE PROVISIONAL DE LA REPUBLICA DECRETA:
