@@ -1,0 +1,1 @@
+Artículo único. El gueld. mensual del Ingeniero en Jefo de 1: Comsión panameña de ¡ímites con 1a Zona del Canal, creado por Decreto número 171. de fecha de 13 de Diciembre, será de viento cinencula balbons, Comuníqueso y publíquese. Dado en Panamá, 4 15 de Diciom. bae de 1906. HM: AMADOR GUERRERO, El Secretario de Gobierno y Rela-. ciones Exteriores, RICARDO ARTas,
