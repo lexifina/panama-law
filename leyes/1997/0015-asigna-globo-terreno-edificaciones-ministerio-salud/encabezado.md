@@ -1,0 +1,1 @@
+G.O. 23276 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LLL LEY 15 (De 25 de Abril de 1997) Por la que se asigna un globo de terreno y sus edificaciones al Ministerio de Salud para establecer el Centro Nacional para la Atención de Enfermos Dependientes de Drogas y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
