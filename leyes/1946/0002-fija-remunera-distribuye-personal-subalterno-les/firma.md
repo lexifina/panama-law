@@ -1,0 +1,1 @@
+Publíquese y cúmplase. ENRIQUE A. JIMENEZ. El Ministro de Gobierno y Justicia, CARLOS SUCRE C. aos ao o a o ara —— e EEE PODER EJECUTIVO NACIONAL Ministerio de Trabajo, Previsión Social y Salud Pública HACENSE UNOS NOMBRAMIENTOS
