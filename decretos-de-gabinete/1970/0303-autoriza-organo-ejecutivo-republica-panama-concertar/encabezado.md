@@ -1,0 +1,1 @@
+DECRETO DE GABINETE N* 303 (DE 3 DE SEPTIEMBRE DE 1970) Per el cual se autoriza al Organo Ejecutivo de la República de Panamá, para concertar un préstame con-la Agencia para el Desarrollo Internacicnal- (AID). La Junta Provisional de Gobierno - DECRETA:
