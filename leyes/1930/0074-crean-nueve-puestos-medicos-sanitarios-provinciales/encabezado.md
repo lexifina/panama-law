@@ -1,0 +1,1 @@
+LEY 74 DE 1930 | Li H | por la cual se crean nueve puestos de Médicos Sanitarios Provin- | ciáles y se dictan varias disposiciones en relación con el servicio. La Asamblea Nazional de Panamá, DECRETA:
