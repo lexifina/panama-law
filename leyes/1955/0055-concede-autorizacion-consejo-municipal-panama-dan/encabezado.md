@@ -1,0 +1,1 @@
+LEY NUMERO 55 (DE 19 DE “ARZO DE 1955) por la cual se concede una autorización al Consejo Municipal de Panamá; se dan facuitades al Organo Ejecutivo y se ubica el Palacio Legislativo Nacional. La Asamblea Nacional de Punumá, DECRETA:
