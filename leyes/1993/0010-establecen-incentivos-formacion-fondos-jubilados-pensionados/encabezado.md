@@ -1,0 +1,1 @@
+G. O. 22267 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 10 (De 16 de abril de 1993) "Por la cual se establecen incentivos para la información de fondos para jubilados, pensionados y otros beneficios." LA ASAMBLEA LEGISLATIVA DECRETA:
