@@ -1,0 +1,1 @@
+G. O. 23854 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 34 (De 28 de julio de 1999) Por la cual se crea la Autoridad del Tránsito y Transporte Terrestre, se modifica la Ley 14 de 1993 y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I De la Autoridad del Tránsito y Transporte Terrestre
