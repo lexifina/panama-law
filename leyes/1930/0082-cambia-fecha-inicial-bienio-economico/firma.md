@@ -1,0 +1,1 @@
+Publíquese y ejecútese. El Secretario de Hacienda y Panamá.—Poder HEjecutivo Nacional.-—Panamá, 26 y, H. AROSEMENA. Tesoro, NicoLas VICTORIA J. Poder Ejecutivo Nacional — SECRETARIA DE COBIERNO Y JUSTICIA
