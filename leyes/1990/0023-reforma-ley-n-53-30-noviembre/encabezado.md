@@ -1,0 +1,1 @@
+G.O.21687 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 23 (De 10 de diciembre de 1990) Por la cual se reforma la Ley No.53 de 30 de noviembre de 1951 que crea el Instituto Panameño de Habilitación Especial LA ASAMBLEA LEGISLATIVA DECRETA:
