@@ -1,0 +1,1 @@
+LEY 47 DE 1934 (DE 24 DE DICIEMBRE) “ or la cual se aprueban los créditos “extraordinarios y suplementales al: Presupuesto de Gastos del bienio eco- nómico de 1933 a 1934, votados por Decretos Nos, 142 y 155 de 1933, y Nos. 6,9, 25, 39,49, 54,-58 y 61 de 19834. La Asamblea Nacional de Panamá, DECRETA: -—
