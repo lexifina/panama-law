@@ -1,0 +1,1 @@
+Comuniquese y publiqueso diez y seis de Noviembre de mil novecientos treinta y ocho. ETT J. D. AROSEMENA. | Publíquese y ejecútese. El Secretario de Gobierno y Jus: “Aa J. D. AROSEMENA. ticia, LEOroLDO AROSEMENA. El Secretario de Educación y Agricultura, « —] —————.[———! ANIBAL RIOS D. Labor en Trabajo, Comercio e Industrias
