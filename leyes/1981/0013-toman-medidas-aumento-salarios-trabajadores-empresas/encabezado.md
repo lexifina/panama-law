@@ -1,0 +1,1 @@
+G.O. 19340 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 13 (De 15 de junio de 1981) Por la cual se toman medidas sobre aumentos de salarios para los trabajadores de empresas privadas EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
