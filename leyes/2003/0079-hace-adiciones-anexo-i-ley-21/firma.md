@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobada en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los 2 días del mes de diciembre del año dos mil tres. El Presidente Encargado, Noriel Salerno Estévez El Secretario General, José Gómez Núñez
