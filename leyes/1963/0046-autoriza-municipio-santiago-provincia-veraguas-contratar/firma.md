@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los vemtiséis días del mes de enero de mil novecientos sesenta y tres. El Presidente, Joras RUBEN Hosas. El Secretario General, Alberto Argago 17. República de Panarná.—Organo Ejecutivo Nacional-—Presidencia de la República... Panamá, 50 de enero de 1963, Comuníquese y publiquese. Ministro de Hacienda y Tesoro, E pte 1
