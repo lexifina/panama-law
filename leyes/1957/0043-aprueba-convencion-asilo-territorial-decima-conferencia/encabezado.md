@@ -1,0 +1,1 @@
+LEY NUMERO 43 (DE 2 DE DICIEMBRE DE 1957) por la cual se aprueba la Convención sobre Asilo Territorial en la Décima Conferencia Interamericana celebrada en la ciudad de Caracas, Venezuela, del 1% al 28 de marzo de 1954. La Asamblea Nacional de Panamá, DECRETA
