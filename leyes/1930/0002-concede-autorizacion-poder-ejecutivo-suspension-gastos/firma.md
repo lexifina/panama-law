@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veinticinco días del mes de Septiembre del año de mil novecientos treinta, El Presidente, F. CHIARI El Secretario, Antonio Alberto Valdés. República de Panamá.—Poder Septiembre 26 de 1930. Publíquese y ejecútese. Ejecutivo - Nacional.—Panamá, F. H. AROSEMENA. NicoLas VICTORIA J. El Secretario de Hacienda y Tesoro,
