@@ -1,0 +1,1 @@
+LEY N* 85 (De 30 de noviembre de 1998) 1 Por la cual se aprueba el ACUERDO SEDE ENTRE LA REPUBLICA DE PANAMA | Y LA CORPORACIÓN ANDINA DE FOMENTO, suscrizo en la ciudad de Panamá, el 17 de noviembre de 1997 LA ASAYBLEA LEGISLATIVA
