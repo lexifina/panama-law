@@ -1,0 +1,1 @@
+G.O. 17499 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 115 De 4 de diciembre de 1973 Por la cual se autoriza el traspaso a título de venta, de la Finca No.49,261 de propiedad de la Nación EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
