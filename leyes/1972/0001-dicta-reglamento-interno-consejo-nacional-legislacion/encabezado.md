@@ -1,0 +1,1 @@
+G. O. 17240 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 1 (De 7 de diciembre de 1972) “Por la cual se dicta el Reglamento Interno del Consejo Nacional de Legislación y el procedimiento para la expedición de las leyes.” EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
