@@ -1,0 +1,1 @@
+Comuniquese y publíquese. Dado en Ja ciudad de Panamá, a los 24 días del mes de junio de mil novecientos setenta, El Presidente de la Junta Provisional de Colñento, mg. DEMETRIO B. LAKAS Miembro de la Junta Provisional de Gobierno, ARTURO SUGRE DP, El Ministro de Cobierno . y Justicia, o A A LA DE ALEJANDRO J. FEGRER S,
