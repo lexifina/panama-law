@@ -1,0 +1,1 @@
+G.O. 18914 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 17 (de 29 de agosto de 1979) Por la cual se declaran de dominio público, todos los bienes que reviertan a la República de Panamá, como resultado del Tratado del Canal de Panamá de 1977 y sus acuerdos conexos EL CONSEJO NACIONAL DE LEGISLACION DECRETA:
