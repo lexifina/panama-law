@@ -1,0 +1,1 @@
+LEY NUMERO 13 (DE 23 DE ENERO DE 1962) r la cual se autoriza al Organo Ejecutivo para hacer una emisión de bonos para cancelar las cuetas y aportes del Estado al Seguro Social urante el año de 1962. La Asamblea Necional de Panamá, DECRETA ;
