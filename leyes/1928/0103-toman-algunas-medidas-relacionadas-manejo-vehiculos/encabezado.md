@@ -1,0 +1,1 @@
+LEY 103 DE 1928 —” — El Secretario, - — (DE 8 DE DICIEMBRE) . por la cual se toman algunas medidas relacionadas con el manejo - - _— 6. C. López García. E * de vehículos de rueda, República de Panama- Poder Ejecutivo Nacional. — Panamá La Asombiez Nacional de Panemá, : . 28 de Diciembre de 1928. emEva: - Publíquese y ejecútese, . —_ :
