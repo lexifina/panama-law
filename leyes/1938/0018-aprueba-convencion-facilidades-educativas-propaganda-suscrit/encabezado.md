@@ -1,0 +1,1 @@
+LEY 18 DE 1938 (DE 28 DE SEPTIEMBRE) por la cual se aprueba la Convención sobre Facilidades a las Películas Educa- c Industrias Se concede una indemnización - tivas o de Propaganda suscrita cl 23 de Diciembre de 1936 en la Conferencia Interathericana de Consolidación de la Pez. La Asamblea Nacional de Panamá, DECRETA:
