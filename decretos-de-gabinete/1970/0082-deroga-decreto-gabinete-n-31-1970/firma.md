@@ -1,0 +1,1 @@
+Comuníquese y publíquese. - Dado en la ciudad de Panamá. a los 17 días del mes de abril de mil novecientos setenta Presidente de la Junta Provisional de Gobierno. Ing. DEMETRIO B. LAKAS Miembro de la Junta Provisiona) de Gobierno, - Lic. ARTURO SUCRE P El Ministro de Gobierno y Justicia. ALEJANDRO J. FERRER S. El Ministro de Relaciones Exteriores, JVAN ANTONIO TACK > Ne 16:602 a
