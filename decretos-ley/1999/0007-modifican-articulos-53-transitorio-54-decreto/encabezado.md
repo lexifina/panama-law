@@ -1,0 +1,1 @@
+DECRETO LEY N*7 (De 23 de agosto de 1999) Por el cual se modifican los artículos 53 (transitorio) y 54 del Decreto Ley No.4 de 8 de julio de 1999 EL PRESIDENTE DE LA REPÚBLICA En uso de sus facultades constitucionales y especialmente de la que le confiere el Ordinal 3 del Artículo 1 de la Ley N127 de 5 de julto de 1999. oido el concepto favorable del Consejo de Gabinete. DECRETA:
