@@ -1,0 +1,1 @@
+Publíquese y ejecútese, DOMINGO DIAZ A, El Ministro de Hacienda y Tesoro, Lurs E. GARCIA Dr PAREDES, ORGANO EJECUTIVO NACIONAL Ministerio de Gobierno y Justicia ————————]———[——]M;T—];;—;l; NOMBRAMIENTOS
