@@ -1,0 +1,1 @@
+G.O. 24956 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 79 De 23 de diciembre de 2003 Que hace adiciones al Anexo I de la Ley 21 de 1997, que aprueba el Plan Regional para el Desarrollo de la Región Interoceánica y el Plan General de Uso, Conservación y Desarrollo del Área del Canal, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
