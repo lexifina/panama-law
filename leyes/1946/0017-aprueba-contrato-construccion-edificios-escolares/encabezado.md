@@ -1,0 +1,1 @@
+LEY NUMERO 17 (DE 10 DE AGOSTO DE 1946) por la cual se aprueba un contrato. ASAMBLEA NACIONAL DE PAN DECRETA : AMA,
