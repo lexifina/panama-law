@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 371 (DE 17 DE DICIEMBRE DE 1970) por medio del cual se aprueba la Recomenda. ción No. 35 Sobre la Imposición : Trabajo, adoptada en la décimocuaria 1 de la Conferencia General de la Organización Internacional del “Trabajo, calebrada en Gi eb el 10 de junio de 1930. La Junta Provisional de - DECRETA:
