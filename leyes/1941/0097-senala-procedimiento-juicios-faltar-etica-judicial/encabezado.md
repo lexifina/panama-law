@@ -1,0 +1,1 @@
+LEY NUMERO 97 Y (DE 3 DE JULIO DE 1941) por la cual se señala el procedimiento para tos El Secretario, Gustavo Vitleahiz. _— .s República de Panamá.— Poder Ejecutivo Nacio pal.—Panama, Julio 3 de 1931. juicios por faltar a la ética judicial. Comuniquese y publiquese. LA ASAMBLEA NACIONAL DE PAÑAMA, ARNULFO ARIAS. DECRETA: Exteriores, E. DE ROUX. El Ministro de Relaciones
