@@ -1,0 +1,1 @@
+G.O. 24209 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 54 De 27 de diciembre de 2000 Que crea el Plan de Retiro Anticipado Autofinanciable para los Educadores y las Educadoras del Ministerio de Educación y del Instituto Panameño de Habilitación Especial, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
