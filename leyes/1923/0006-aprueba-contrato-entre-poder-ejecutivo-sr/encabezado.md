@@ -1,0 +1,1 @@
+LEY 6' DE 1923 (DS 21 DE FEBRERO) por la cusl se aprueba un Contrato entre el Poder Ejecutivo y el señor Enrique 1. Hurtado, para la construcción de una línea férrea entre el lugar donominado Caledonia en al Atlántico y el Valle del Chucunaque. La Asamblea Nacional de Panamá, DECRETA;
