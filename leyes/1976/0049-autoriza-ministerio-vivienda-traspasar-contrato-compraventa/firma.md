@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dada en la Ciudad de Panamá, a los 2 días del mes de Septiembre de 1976. DEMTRIO B. LAKAS Presidente de la República GERARDO GONZALES V. Vicepresidente de la República DARIO GONZALEZ PITTY Presidente de la Asamblea Nacional de Representantes de Corregimientos
