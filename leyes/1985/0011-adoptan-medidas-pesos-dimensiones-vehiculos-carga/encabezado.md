@@ -1,0 +1,1 @@
+G. O. 20526 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 11 De 13 de septiembre de 1985 Por la cual se adoptan medidas sobre Pesos y Dimensiones de los Vehículos de carga que circulan por las Vías públicas. LA ASAMBLEA LEGISLATIVA DECRETA: CAPÍTULO I DISPOSICIONES GENERALES
