@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, 4 los trein ye a y uno, El Presidente, CARLOS A. DELVALL El Secretario General, Alberto Arango M7. República de Panamá. —Organo Ejecutivo Nacio nal —Presidencia de la República.—Panamá, 30 de enero de 1961. Comuniquese y publíquese. ROBERTO EF. CHIARL El Ministro de Hacienda y Tesoro, GILBERTO ARIAS CG. se vota l: 0)
