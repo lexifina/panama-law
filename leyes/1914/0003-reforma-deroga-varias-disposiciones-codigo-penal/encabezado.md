@@ -1,0 +1,1 @@
+LEY 3% DE 1914 (DE 19 DE OCTUBRE) «ue reforma y deroga varias dtsposteiones del Código Penal. 5212 5212 SECRETARÍA DE INSTRUCCIÓN PÚBLICA Decreto número 22 de 1914, de 19 de Sep- tiembre. por el cual e dictan varias La Asamblea Nacional” de Panamá, ispostciones relacionadas con. al gunas - Profesoras de las Escuelas priniaw DECRETA: dela Capital... . Decretomúmero 93 de 1914, d
