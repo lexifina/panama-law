@@ -1,0 +1,1 @@
+G.O. 18174 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 49 (De 2 de septiembre de 1976) Por la cual se da una autorización al Ministerio de Vivienda y se deroga el Decreto de Gabinete No. 93 de 23 de mayo de 1972. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
