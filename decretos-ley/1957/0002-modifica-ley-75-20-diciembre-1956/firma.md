@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los once días del mes de abril de mil novecientos cincuenta y siete, El Presidente, MANUEL R. ARIAS E, Los Comisionados, Felipe Clement Efraín Barnett Pedro Galindo Alfredo Ramirez Alejandro González Revilla José Dominador Bazán. El Secretario General, , Francisco Bravo. MODIFICASE EL CODIGO FISCAL EN LO RELATIVO AL IMPUESTO SOBRE LA RENTA
