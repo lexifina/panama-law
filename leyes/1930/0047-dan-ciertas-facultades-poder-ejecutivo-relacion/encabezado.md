@@ -1,0 +1,1 @@
+LEY 47 DE 1930 (DE 9 DE DICIEMBRE) por la cual se dan ciertas facultades al Poder Ejecutivo en rela- ción con la Junta Central de Caminos y se dictan obas medidas. La Asamblea Nacional de Panamá, DECRETA:
