@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 378 (DE 17 DE DICIEMBRE DE 1570) Por medio del cual se aprueba la Recomendación No.. 42 Scbre las Agencias de Colocación, adoptada en la decimoséptima reunión de la Conferencia Internacional del Trabajo de la Organzicación Internacional del Trabajo; celebrada en Ginebra el E de junio de 19833, La Junta Provisional de Gobierno . . DECRETA:
