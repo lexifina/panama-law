@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 266 (DE 30 DE JULIO DE 1970) Por el cuci se traslada una partida del Presupuesto. de Inversiones, al Presupuesto del Ministerio de Comercio e Industrias. La Junta Provisional de Gobierno, DECRETA:
