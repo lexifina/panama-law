@@ -1,0 +1,1 @@
+G.O. 23235 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 9 De 26 de febrero de 1997 Por la cual se aprueba el Contrato celebrado entre EL ESTADO y la sociedad MINERA PETAQUILLA, S.A. LA ASAMBLEA LEGISLATIVA DECRETA:
