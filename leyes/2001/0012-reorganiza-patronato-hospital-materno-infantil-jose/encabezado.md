@@ -1,0 +1,1 @@
+G.O. 24227 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 12 De 12 de enero de 2001 Que reorganiza el Patronato del Hospital Materno-Infantil José Domingo De Obaldía LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Reorganización y Finalidad
