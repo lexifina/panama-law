@@ -1,0 +1,1 @@
+LEY NUMERO 7 (DE 8 DE FEBRERO DE 1952) ” “porel cual se abren créditos extraordinarios para cubrir sueldos de Ceduladores y Oficiales de Cedulación, para pagar gastos inherentes al proceso electoral, y para favorecer la agricultura”. La Asamblea Nacional de Panamá, DECRETA:
