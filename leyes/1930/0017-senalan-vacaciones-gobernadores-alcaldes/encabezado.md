@@ -1,0 +1,1 @@
+Ley 17 de 1930, de 16 de Octubre. por la Avisos Oficiales...... cual se señalan vacaciones a los Gobernadores y Alcaldes .......... 209513 LEY 16 DE 1930 (DE 15 DE OCTUBRE) por la cual se establece un 27, sobre encomiendas postales y cartas paquetes. La Asamblea Nacional de Panamá, DECRETA:
