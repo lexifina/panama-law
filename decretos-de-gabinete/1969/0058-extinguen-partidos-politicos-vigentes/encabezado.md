@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 58 por el cual se modifica el artículo 99 del Decreto (DE E De Maszo DE 1960) FA Ley N? 30 de 15 de septiembre de 1986, por el cual se extingue: tes partidos políticos á E. vigentes, , pu La Junta Provisional de Gobierno, .. 7 . La Junta Prog! DECRET e simmal ide Gobierno, a Pe
