@@ -1,0 +1,1 @@
+Publíquese y ejecótese. - Publiquese y iecítose - - ] ES terio a de FE AROSEMENA. . F. E AROSEMENA - | poeta de Hacienda y Tesoro, - El Secretario de Gobierno y Justicia, — - .—- T Ganar DIQUE ; "Amuano Rostes.
