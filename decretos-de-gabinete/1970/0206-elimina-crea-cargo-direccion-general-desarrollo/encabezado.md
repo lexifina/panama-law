@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 206 -.. (DE-24 DE JUNIO DE 1979) Por medio del cual'se elimina y se crea un cargo en la Dirección General para el Desarrollo de la Comunidad. Le Junta Provisional de Gobierno, DECRETA:
