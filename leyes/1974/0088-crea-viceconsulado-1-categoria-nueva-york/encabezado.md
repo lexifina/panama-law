@@ -1,0 +1,1 @@
+G.O.17725 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 88 (de 9 de octubre de 1974) Por la cual se crea un Viceconsulado de la Categoría en Nueva York, por necesidades del servicio EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
