@@ -1,0 +1,1 @@
+LEY NUMERO 98 (DE 4 DE DICIEMBRE DE 1963) por la cual se aprueba el canje de notas entre el Ministerio de Relaciones Exteriores y la THonorable Embajada de los Estados Unidos «e América en relación con los Voluntarios del Cuerpo de Paz, el 30: de octubre de 1963. La Asemblea Nacional de Puna, DECRETA: «
