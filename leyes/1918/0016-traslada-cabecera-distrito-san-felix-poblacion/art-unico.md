@@ -1,0 +1,1 @@
+Artículo único. — Declárase insubsisten- * “teel nombramiento hecho enel señor Martín Rivera-C.. para agente de la Estate en el Ferrocarril Naal de Chiriquí, “y, nómbrase en su plazo al señor Aurclio Jiménez. Panamá, 3 de Junio de 1915. pa El Registrador General del Estado Civil de las Personas,
