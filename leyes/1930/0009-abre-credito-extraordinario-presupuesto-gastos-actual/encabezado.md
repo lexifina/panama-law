@@ -1,0 +1,1 @@
+Ley 9 de 1930 de E de Cctubre, por la — cual -e abue un crésito extracidimario al PopDER LEGISLATIVO — LEY 9: DE 1930 (DE $ DE OCTUBRE) por la cual se abre un crédito extraordinario al Presupuesto de Gastos de la actual vigencia, imputable al Departamento de Gobierno y Justicia, La Asamblea Nacional de Panamá, < DECRETA:
