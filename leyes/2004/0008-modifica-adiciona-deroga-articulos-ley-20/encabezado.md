@@ -1,0 +1,1 @@
+G.O. 24973 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 8 De 21 de enero de 2004 Que modifica, adiciona y deroga artículos a la Ley 20 de 1982, del escalafón para los Inspectores Técnicos de Saneamiento Ambiental del Ministerio de Salud LA ASAMBLEA LEGISLATIVA DECRETA:
