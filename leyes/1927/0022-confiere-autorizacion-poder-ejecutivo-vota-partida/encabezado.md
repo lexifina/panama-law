@@ -1,0 +1,1 @@
+LEY 22 DE 1927 (DE 14 DE FEBRERO) por la cual se confiere una autorización al Poder Ejecutivo y se vota una partida lesoecial para la Escuela de Artes y Ofición, La Asamblea Nacionai de Fanamá, DECRETA:
