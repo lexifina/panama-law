@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá a los trece días del mes de Febrero de 1933, El Presidente, ToMAS RopRico ARIAS, El Secretario, G. Sierra Gutiérrez, s — Rep'íblica de Panamá. — Organo Ejecutivo Naci mal.—Presidencia.—Panamá, 19 de Febrero d: 1953. E ¡ecútese y publíquese, JOSE A. REMON CANTERA, ra a o E A NO E
