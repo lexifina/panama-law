@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 260 - -. “(DE 30 DE JULIO DE 1970) Por el cual se otorgan exenciones a jubilados, pensionados 02 personas retiradas de la o vida activa. La Junta Provisional de Gobierno, . | DECRETA: .
