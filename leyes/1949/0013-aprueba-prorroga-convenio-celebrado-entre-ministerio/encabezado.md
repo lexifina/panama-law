@@ -1,0 +1,1 @@
+LEY NUMERO 13 (DE 11 DE FEBRERO DE a por la cual se aprueba la celebrado entre el Mi representación del Ca : Panamá y la Fundación Ec cana aproba de por la Ley Ne 6 tiembre de 1948, La Asamblea Nucional de Peneima, DECRETA:
