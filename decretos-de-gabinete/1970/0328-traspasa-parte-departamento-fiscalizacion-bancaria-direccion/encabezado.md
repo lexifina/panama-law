@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 328 (DE 7 DE OCTUBRE DE 1970) . Por el cual se traspasa nna dependencia de la Contraloría General, al Ministerio de Hacienda N y Tesoro. La Junta Provisional de Gobierno, DECRETA:
