@@ -1,0 +1,1 @@
+G.O.23486 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 16 (De 17 de febrero de 1998) Por la cual se reforma el Texto Único del Reglamento Orgánico del Régimen Interno de la Asamblea Legislativa LA ASAMBLEA LEGISLATIVA DECRETA::
