@@ -1,0 +1,1 @@
+DECRETO DE GABINETE No.15 “(de27 de enero de 1972) or el cual se adiciona el Libro Cuarto del Código Fiscal con el Título XVII denominado “Impuesto .a la Navegación en aguas “jurisdiccionales,” LA JUNTA PROVISIONAL DE GOBIERNO. ECRETA:
