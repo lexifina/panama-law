@@ -1,0 +1,1 @@
+LEY 62 DE 1930 cha Imprenta esté en posibilidad de prestar servicio más eficien- (DE 11 DE DICIEMBRE) te y con mayores ventajas económicas. por la cual se concede una autorización al Toder Ejecutivo. Dada en Panarcá, a los diez días del mes de Diciembre del La Asamblea Nacional de Pananá, año de mil noveci treinta. MD. cientes treinta DECRETA: El President - , ; ; Presidente,
