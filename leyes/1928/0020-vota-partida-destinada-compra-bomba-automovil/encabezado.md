@@ -1,0 +1,1 @@
+LEY 20 DE 1928. (DE 5 DE OCTUBRE) por la cual se vota una partida destinada a la compra de una Bom- ba automóvil contra incendio para la Provincia de Bocas Toro. La Asamblea Nacional de Panamá, DECRETA:
