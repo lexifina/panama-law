@@ -1,0 +1,1 @@
+G.O. 22738 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 7 (De 7 de marzo de 1995) "Por la cual se modifica y adicionan algunos artículos a la Ley 5 de 1993, por la cual se crea la Autoridad de la Región Interoceánica de Panamá y se adoptan medidas sobre los Bienes Revertidos". LA ASAMBLEA LEGISLATIVA DECRETA:
