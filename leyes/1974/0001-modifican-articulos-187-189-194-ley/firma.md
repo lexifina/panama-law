@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dada en la ciudad de Panamá, a los veintitrés días del mes de octubre de mil novecientos setenta y cuatro. RAUL E CHANGP. Presidente de la Asamblea Nacional de Representantes de Corregimientos CARLOS CALZADILLA G. Secretario General de la Asamblea Nacional de Representantes de Corregimientos ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ
