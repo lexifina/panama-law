@@ -1,0 +1,1 @@
+G.O. 24973 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 7 De 21 de enero de 2004 Que concede una moratoria para el pago de las contribuciones obrero-patronales de patronos inscritos como personas naturales o jurídicas, administradas por la Caja de Seguro Social, y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
