@@ -1,0 +1,1 @@
+Artículo único. Con la modificación de la cláusula 7* apruébase el Contrato N* 26 celebrado entre el Poder Ejecutivo y el The National City Bank of New York, el día 30 de Septiembre de 1930. que dice textualmente así: “

@@ -1,0 +1,1 @@
+LEY 12 DE 1930 (DE 16 DE OCTUBRE) por la cual se aprueba el Contrato N* 26 de 1920 celebrado entre el Poder Ejecutivo y el The National City Bank of New York. La Asamblea Nacional de Panamá, DECRETA :
