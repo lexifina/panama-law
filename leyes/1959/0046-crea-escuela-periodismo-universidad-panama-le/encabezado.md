@@ -1,0 +1,1 @@
+LEY NUMERO 46 (DE 24 DE NOVIEMBRE DE 1959) por la cual se crea la Escuela de Periodismo en lz Universidad de Panamá y se le asignan los arbitrios rentísticos para su funcionamiento. La Asamblea Nacimal de Panamá, DECRETA * _
