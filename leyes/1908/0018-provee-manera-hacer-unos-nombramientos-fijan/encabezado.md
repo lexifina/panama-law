@@ -1,0 +1,1 @@
+LEY 18 DE 190, les los “cerros del Horcó DE 7 DE XOYVIRMBRE Palmillos se encuentra uo: a ta que partiendo del río Conaca Anos nombramientos y se fjan unos sesicos. | “ANdo por” dichos eerros termin ñ La Asambies Nacional de Panamá, asta embocadrra enel río Salobre: DECRETA: 2 abajo en éste liasta “su confluencia
