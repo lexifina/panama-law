@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dada en la ciudad de Panamá, a los 7 días del mes de enero de 1976. G.O. 18035 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ DEMERIO B. LAKAS Presidente de la República GERARDO GONZALEZ Vicepresidente de la República DARIO GONZALEZ PITTY Presidente de la Asamblea Nacional de Representantes de Corregimientos
