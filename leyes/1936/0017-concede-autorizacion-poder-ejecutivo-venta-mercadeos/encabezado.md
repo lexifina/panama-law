@@ -1,0 +1,1 @@
+LEY 17 DE 1936 (DE 20 DE NOVIFMERE por la cua: se concede una autorización al Poder Ejecutivo. La Asamblea Nacional de Panamá, DECRETA: Avtorízase al Poder Ejecutivo para título de vente, a los respectivos Muni
