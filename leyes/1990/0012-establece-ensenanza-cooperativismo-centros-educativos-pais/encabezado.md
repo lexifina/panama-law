@@ -1,0 +1,1 @@
+G.O.21643 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 12 (De 5 de octubre de 1990) Por la cual se establece la enseñanza del Cooperativismo en los centros educativos del país y se deroga el Decreto No. 8 de 16 de marzo de 1987 y todas las disposiciones que le sean contrarias. LA ASAMBLEA LEGISLATIVA DECRETA:
