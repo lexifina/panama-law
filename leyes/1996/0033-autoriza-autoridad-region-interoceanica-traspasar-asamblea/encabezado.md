@@ -1,0 +1,1 @@
+G.O.22973 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 33 De 9 de febrero de 1996 Por la cual se autoriza a la autoridad de la región Interoceánica a traspasar a la asamblea Legislativa un globo de terreno para que se edifiquen las instalaciones de este órgano del estado. LA ASAMBLEA LEGISLATIVA DECRETA:
