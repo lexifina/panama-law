@@ -1,0 +1,1 @@
+COMUNIQUESE Y CUMPLASE. Aprobada en tercer debate, en el Palacio Justo Arosemena, ciudad de Panamá, a los 20 días del mes de marzo de mil novecientos noventa y siete. La Presidenta, a.i. Haydee Milanés de Lay El Secretario General, Víctor M. De Gracia M.
