@@ -1,0 +1,1 @@
+G.O. 22044 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 7 (De 27 de mayo de 1992) "Por la cual se reforma la Ley No.49 de 4 de 1984, que dicta el Reglamento Orgánico Interno de la Asamblea Legislativa". LA ASAMBLEA LEGISLATIVA DECRETA:
