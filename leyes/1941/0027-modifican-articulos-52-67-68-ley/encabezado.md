@@ -1,0 +1,1 @@
+LEY NUMERO 27 (DE 28 DE MARZO DE 1941) por la cual se modifican los artículos 52, 67 y ES de la Ley número 15, y se restablece la vigencia del Título XI de la Ley 25 de 1937. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
