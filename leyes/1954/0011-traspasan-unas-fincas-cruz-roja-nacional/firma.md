@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá. a los cinco días del mes de Febrero de mil novecientos cincuenta y cuatro. El Presidente, ELICIO CRESPO V. El Secretario General, G. Sierra Gutiérrez, Ne: áblica de Panamá.—Organo Ejecutivo Nacioal—Presidencia. —Panamá, 5 de Febrero de 954, ¿jecútese y publigu JOSE A. RE? El Ministro de Ha 9 ALEMAN.
