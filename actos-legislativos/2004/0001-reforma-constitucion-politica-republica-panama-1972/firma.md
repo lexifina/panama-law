@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los 11 días del mes de octubre de 1972, reformada por los Actos Reformatorios Nº 1 y Nº 2 de 5 y 25 de octubre de 1978, respectivamente; por el Acto Constitucional aprobado el 24 de abril de 1983; por los Actos Legislativos Nº 1 de 1993 y Nº 2 de 1994; y por el Acto Legislativo Nº 1 de 2004”
