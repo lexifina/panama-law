@@ -1,0 +1,1 @@
+LEY NUMERO 4 (DE 13 DE ENERG DE 1958) por La cual se establecen e de extensión universitaria en las ciudades de David, Provincia de Chiriquí, Chitré, Provincia de Herrera y Santiago, Provincia de Veraguas, La Asamblen Nacional de Panamá, DECRETA :
