@@ -1,0 +1,1 @@
+G.O. 24613 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 39 De 5 de agosto de 2002 Que modifica y adiciona artículos a la Ley 13 de 1993, que regula el Régimen de Propiedad Horizontal o Propiedad de Unidades Departamentales y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
