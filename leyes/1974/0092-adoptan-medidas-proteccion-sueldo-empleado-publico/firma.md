@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dada en la ciudad de Panamá, a los 27 del mes de noviembre de mil novecientos setenta y cuatro. DEMETRIO B. LAKAS Presidente de la República ARTURO SUCRE P. Vicepresidente de la República CARLOS RAUL CHANG Presidente de la Asamblea Nacional de Representantes de Corregimientos ROGER DECEREGA Secretario General
