@@ -1,0 +1,1 @@
+LEY 82 DE 1928. (DE 20 DE NICIEMBRE) * por la cual se ordena la expropiación de tierras en Puerto Armue- . “República de Panamá —Poder Ejecutivo Nacional—Panamá, 319 de Diciembre de 1928. , publiuese y ejecútese. — -lles y Progreso, Provincia de Chiriquí, - E. F. H. AROSEMENA. La Asambica Nacional de Panamá, - DECRETA:
