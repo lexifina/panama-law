@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 310 (DE 10 DE SEPTIEMBRE DE 1970) Por- medio del cual se subrogan los artículos 23457 2349 del Código Judicial y se adiciona el Artículo 65. del Decreto de Gabinete No. 283 de 18: de agosto de 1970, La Junta Provisional de Gobierno, DECRETA: - -
