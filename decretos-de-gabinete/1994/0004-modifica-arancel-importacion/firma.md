@@ -1,0 +1,1 @@
+COMUNIQUESE Y PUSLIQUESE Dacicenta ciuacdae Panamé.alos 19 días del mes de enero de minovecientesnoventay cuatro GUILLERMO ENDARÁ GALIMANY Presidente de la Recública GURLERMO ROLLA PIMENTEL JUAN 8. CHEVALIER Minsto de Salud ROBERTO ALFARO Anstro de Gobiemo y Sic Ministro de Comercio e industrias
