@@ -1,0 +1,1 @@
+Publíquese y ejecútose, - M. AMADOR GUERRERO. El Secretario de Instrucción Pública y Justicia, M Lasse DE La VwGa, PODER EJECUTIVO. nameñes pobres de quince á veinti- | Secretaría de Gobierno y Re- laciones Exteriores.
