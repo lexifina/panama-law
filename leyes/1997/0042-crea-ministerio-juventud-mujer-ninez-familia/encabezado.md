@@ -1,0 +1,1 @@
+G.O. 23424 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 42 (De 19 de noviembre de 1997) Por la cual se crea el Ministerio de la Juventud, la Mujer, la Niñez y la Familia LA ASAMBLEA LEGISLATIVA DECRETA: Título I Creación, Finalidad y Funciones
