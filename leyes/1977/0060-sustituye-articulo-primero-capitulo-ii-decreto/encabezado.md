@@ -1,0 +1,1 @@
+G. O. 18508 ASAMBLEA NACIONAL – REPÚBLICA DE PANAMÁ LEY 60 (De 2 de Diciembre de 1977) Por la cual se sustituye el artículo primero del Capítulo II del Decreto de Gabinete No. 229 de 16 de julio de 1969 y se adiciona otro. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
