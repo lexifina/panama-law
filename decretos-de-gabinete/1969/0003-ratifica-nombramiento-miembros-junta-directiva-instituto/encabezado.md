@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 3 (DE 15 DE ENERO DE 19693 por el cual se ratifica el hombramiento de los miembros de la Junta Directiva del Instituto Panameño de Turismo. La Junia Provisional de Gobierno, DECRETA:
