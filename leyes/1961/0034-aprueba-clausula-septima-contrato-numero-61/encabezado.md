@@ -1,0 +1,1 @@
+LEY NUMERO 34 (DE 30 DE ENERO DE 1961 > aprueba la Cláus: imero 61 de 15 de ser ( e el Gobi ierno Nacional v la Empres: “Cemento + Atlántico, 8. A” ROBE! Comuniquese y publígues Q F, CHIARL La Asamblea Nacional de Panamá, El Ministro de Agricultura, DECRETA: Kemercio e Industrias,
