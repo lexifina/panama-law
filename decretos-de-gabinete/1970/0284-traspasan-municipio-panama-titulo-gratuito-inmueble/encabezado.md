@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 284 (DE 13 DE AGOSTO DE 1970) Por el cual se traspasa al Municipio de Panamá, a título gratuito, un inmueble de propiedad de la Nación. La Junta Provisional de Gobierno DECRETA:
