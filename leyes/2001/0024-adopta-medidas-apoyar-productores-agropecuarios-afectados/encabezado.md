@@ -1,0 +1,1 @@
+G.O. 24317 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 24 De 4 de junio de 2001 Que adopta medidas para apoyar a los productores agropecuarios afectados por las condiciones climatológicas adversas y otras contingencias LA ASAMBLEA LEGISLATIVA DECRETA:
