@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 353 (DE 19 DE NOVIEMBRE DE 1970) Por el cual se modifica el aparte g) del Artículo segundo del Decreto de Gabinete No 277 de 21 de agosto de 1969. La Junta Provisional de Gobierno DECRETA:
