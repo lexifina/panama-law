@@ -1,0 +1,1 @@
+G. O. 20465 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 17 (De 24 de diciembre de 1985) “Por la cual se crea y reglamenta el Escalafón para Inspectores del Servicio Nacional de Erradicación de la Malaria y programas adscritos al mismo”. LA ASAMBLEA LEGISLATIVA DECRETA: CAPÍTULO I OBJETIVOS
