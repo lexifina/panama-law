@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 2 (DE 13 DE OCTUBRE DE 1968) poi el cual se dictan medidas en relación con la Guardia Nacional. La Junto Provisional de Gobierno, en uso de sus facultades legales, DECRETA :
