@@ -1,0 +1,1 @@
+G.O. 24734 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY N° 24 (De 3 de febrero de 2002) “Por el cual se aprueba el Tratado de Libre Comercio entre Centroamérica y Panamá” LA ASAMBLEA LEGISLATIVA DECRETA:
