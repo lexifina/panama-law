@@ -1,0 +1,3 @@
+# Artículo II
+
+Los Gobiernos de Panamá y de Colombia nombrarán una Comisión mixta, compuesta de tres individuos por cada parte, para que señale y amojone sobre el terreno la línea de frontera convenida en el artículo anterior. La Comisión será nombrada dentro de los seis meses siguientes al canje de las ratificaciones del presente Tratado, y se instalará en la ciudad de Panamá dentro del plazo que se considere necesario para que sus miembros puedan reunirse y comenzar inmediatamente los trabajos de demarcación, salvo que lo impida algún accidente imprevisto, caso en el cual los dos Gobiernos podrán señalar un nuevo plazo para empezar dichos trabajos.

@@ -1,0 +1,7 @@
+# Tratado de límites entre Panamá y Colombia (Tratado Victoria-Vélez)
+
+Signed in Bogotá on 20 August 1924 by Nicolás Victoria J. (Panama) and Jorge Vélez (Colombia); approved by the Executive on 6 October 1924 and by the Asamblea Nacional by Ley 65 de 23 de diciembre de 1924 (Gaceta Oficial 4550, 7 January 1925).
+
+A reference text named by the Constitution: Article 3 defines the territory between Colombia and Costa Rica "de acuerdo con los tratados de límites celebrados por Panamá y esos Estados". It is a treaty, not a Panamanian statute.
+
+Source: transcribed from the signed original held by Legispan (<https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/1920/1924/LEY/Administrador%20Legispan_04550_1925_1_7_ASAMBLEA%20NACIONAL_65/law.pdf>) and checked against the Gaceta Oficial print (<https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/1920/1924/LEY/Administrador%20Legispan_04550_1925_1_7_ASAMBLEA%20NACIONAL_65.pdf>); retrieved 2026-12-10. Gaceta Oficial print against the signed original: Art. I "los mismos que la Ley" (original: "los mismos de la Ley"), "por el cerro de Nigue" (original: "por los cerros de Nigue"), "Chugargón y de Meli" (original: "Chugargún y de Malí"). The 7 words not matched (seguida, malí, Pacífico, seis, algún, exactitud, ejemplar) are hyphenated or garbled in the OCR or are the variant above. Reproduce: `python -X utf8 tools/constitution/treaty_1924.py`.
