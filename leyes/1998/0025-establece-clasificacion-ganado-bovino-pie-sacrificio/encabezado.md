@@ -1,0 +1,1 @@
+G.O.23536 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 25 (De 30 de abril de 1998) Por la cual se establece la clasificación del ganado bovino en píe para el sacrificio, se clasifican canales y cortes, se deroga el Decreto 43 de 1993 y se dictan otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA: Capítulo I Disposición General
