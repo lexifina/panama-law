@@ -1,0 +1,1 @@
+G.O. 21831| ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 17 (De 9 de julio de 1991) "Por la cual se modifican los Artículos 8, 10 y 11 de la Ley No. 14 de 29 de julio de 1987, el Artículo 2 de la Ley Nº 36 de 17 de octubre de 1980 y se dictan disposiciones sobre la Telefonía Móvil Celular". LA ASAMBLEA LEGISLATIVA DECRETA:
