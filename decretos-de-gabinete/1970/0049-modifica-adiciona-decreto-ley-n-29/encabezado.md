@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 49 , (DE 3.DE MARZO DE 1970) Por el cual se modifica y adiciona el Decreto Ley Número 29, de 25 de septiembre de 1958 y el Decreto de Gabinete No. 93 de 9 de abril de 1969, “sobre expedición de pasaportes y otros documentos de viaje”. La Junta Provisional de Gobierno - DECRETA:
