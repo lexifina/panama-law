@@ -1,0 +1,1 @@
+LEY N* 102. (De 30 de diciembre de 1998) - - - Por la cual se aprueba la CONVENCION SOBRE La PRONTA NOTIFICACION DE ACCIDENTES NUCLEARES, aprobada vor 1 Conferencia General del Organismo Internacional de Energía” . ZEzómica, en Reunión =Exiraordinaria, en Viena, el 16 a sepriembre de 1986 o e 7 - Y —— LA ASAMBLEA LEGISLATIVA DECRETA:
