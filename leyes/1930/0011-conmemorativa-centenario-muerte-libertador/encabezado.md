@@ -1,0 +1,1 @@
+LEY 11 DE 1930 (DE 10 DE OCTUBRE) Conmemorativa del Centenario de la muerte del Libertador La Asamblea Nacional de Panamá, Que e 17-de Diciembre del año en curso se cu | mple el centenario de la muerte de Simón Bolívar, Libertador, e LL 20500 DECRETA:
