@@ -1,0 +1,1 @@
+G. O. 23855 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 35 (De 30 de julio de 1999) Por la cual se modifica el Reglamento Orgánico del Régimen Interno de la Asamblea Legislativa LA ASAMBLEA LEGISLATIVA DECRETA:
