@@ -1,0 +1,1 @@
+LEY 45 DE 1923 porlac rolla el artículo 37 de la Constitución Nacional. (DE 20 DE NOVIEMBRE) Asumblcea Necional de Panamá, sobre construce! nes y mantenimiento de Hospitales en lag cabeceras de Provincia. DECRETA: - — , 1 La Asemblex Nacional de Panamá, los juegos de suerte y azar a
