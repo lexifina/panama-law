@@ -1,0 +1,1 @@
+Comuniquese 7 publ Dado en la ciudad mes de marzo de mil sientes nom1 De epásito de en reemplazo de amiento se declara a los 29 días del "08 cincuenta. ARNULFO ARIAS. El Ministro de Hacienda y Tesoro, ALCIBIADES AROSEMENA.
