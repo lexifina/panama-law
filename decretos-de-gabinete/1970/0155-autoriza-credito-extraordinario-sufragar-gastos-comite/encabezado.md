@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 155 (DE 4 DE JUNIO DE 1970) Por el cual se autsriza un Crédito Extraordinario para sufragar los ¿astos del Comité Organizador de los Xi Juegos Deportivos Centroame- ricanos y del Caribe durante los meses de mayo y junio de 1970. La Junta Provisional de Gobierno, DECRETA?
