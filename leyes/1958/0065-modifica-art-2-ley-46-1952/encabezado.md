@@ -1,0 +1,1 @@
+LEY NUMERO 65 (DE 22 Dis DICIEMBRE DE 1958) por la cual se modifica el artículo 2? de la Ley Número 46 de 10 de diciembre de 1952, en la clasificación que por orden alfabético corresponde a la letra ”G” (Gastos de Representación) La Asamblea Nucional de Panamá, DECRETA:
