@@ -1,0 +1,1 @@
+DECRETO DE GABINETE No. 41 (De 13 de febrero de 1990) "Por el cual se dictan medidas aciministrativas para prevención y sanción de operaciones bancarias con fondos provenientes. de activ dades ilícitas relacionadas con drogas y se otorgar. facultades a ia Comisión Bancaria Nacional para tal efecto.” El CONSEJO DE GABINETE DECRETA: ——
