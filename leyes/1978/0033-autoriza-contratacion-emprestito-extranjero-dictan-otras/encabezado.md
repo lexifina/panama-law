@@ -1,0 +1,1 @@
+G.O. 18620 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ Ley 33 (De 30 de junio de 1978) “Por la cual se autoriza la contratación de un empréstito en el extranjero, y se dictan otras disposiciones”. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
