@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 345 (de 12 de noviembre de 1970) por medio del cual se adiciona el Artículo Zo. - del Decreto de Gabinete No. 256 de 16 de julio de 1970, por el cual se creó el Fondo de Pre-Inversión. Decreta:
