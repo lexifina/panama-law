@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 225 (DE 2 DE-JULIO DE- 1970y - —— Por el cual se reforma el artículo. Octavo (80:) de la Ley No. 47 de 1956. La Junta Provisional de: Gobierno en use de sus:facultades lerales; DECRETA:
