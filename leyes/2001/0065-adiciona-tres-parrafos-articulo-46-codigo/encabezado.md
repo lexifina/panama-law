@@ -1,0 +1,1 @@
+G.O. 24457 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No.65 De 19 de diciembre de2001 Que adiciona tres párrafos al artículo 46 del Código de Trabajo y dicta otras disposiciones LA ASAMBLEA LEGISLATIVA DECRETA:
