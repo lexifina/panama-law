@@ -1,0 +1,1 @@
+LEY 11 DE 1926 (DE 19 DE OCTUBRE) en uso de sue facuitades legales, por fa cual se abre un crédito adicional al Fresupuesto de Gastos de la acival vigencia imputado H 1 : n H ! H | La 1 i j : DECRETA:
