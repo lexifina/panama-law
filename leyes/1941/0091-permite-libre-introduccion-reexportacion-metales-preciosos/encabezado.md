@@ -1,0 +1,1 @@
+LEY NUMERO 91 (DE 1" DE JULIO DE 1941) por la cual se permite la libre introducción y reexportación de metales preciosos y se les exceptús del pago de derechos consulares y de importación. LA ASAMBLEA NACIONAL DE PANAMA, DECRETA:
