@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá, a los veintisiete días del mes de Octubre del año de mil novecientos treinta. E El Fresidente, . —L. A. GUERRA, El Secretario, - a Antonio Alberto Valdés. República de Panamá.—Poler Ejecutivo Nacional.—Panaámá, Octubre 28 de 1930, Publiquese y ejecútese, : - F, H, AROSEMENA. El Secretario de Hacienda y Tesoro, - NiCconas VICTORIA J.
