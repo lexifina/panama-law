@@ -1,0 +1,1 @@
+LEY NUMERO 61 (DE 30 DE NOVIEMBRE DE 195%) por la cual se modifican los Sub-Grupos 054-01 y 055-01 y las Partidas 055-02-01, 055-02-02, 055-02-053, 055-02-06, 0055-02-00, 0071-03-00, se elimina la Partida 055-03-00 y se crea la Partida 0354-01-03 y el Sub-Grupo 055.05 del Decreto Lev 25 de 1957 del Arancel de Importación Virente. Lea Astmblee Nacional de Ponemá, DECRETA :
