@@ -1,0 +1,1 @@
+G. O. 23944 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 54 (De 7 de diciembre de 1999) De Reforma al Régimen de Seguro Voluntario De la Caja de Seguro Social, para Incorporar a la Persona que se Dedique a la Atención de su Familia LA ASAMBLEA LEGISLATIVA DECRETA:
