@@ -1,0 +1,1 @@
+G.O. 17928 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 53 (de 28 de Agosto de 1975) Por la cual se atribuye competencia al Ministerio de Trabajo y Bienestar Social para conocer de reclamaciones laborales y se toman otras medidas. EL CONSEJO NACIONAL DE LEGISLACION DECRETA CAPTIULO I COMPETENCIA
