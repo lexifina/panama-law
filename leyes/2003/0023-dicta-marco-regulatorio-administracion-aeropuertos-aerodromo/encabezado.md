@@ -1,0 +1,1 @@
+G.O. 24731 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 23 De 29 de enero de 2003 Que dicta el marco regulatorio para la administración de los aeropuertos y aeródromos de Panamá LA ASAMBLEA LEGISLATIVA DECRETA:
