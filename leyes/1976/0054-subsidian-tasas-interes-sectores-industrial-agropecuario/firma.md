@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dada en la ciudad de Panamá, a los 7 días del mes de septiembre de mil novecientos setenta y seis. ING. DEMTRIO B. LAKAS Presidente de la República G.O. 18172 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ GERARDO GONZALEZ V. Vicepresidente de la República DARIO GONZALEZ PITTY Presidente de la Asamblea Nacional de Representantes de Corregimientos
