@@ -1,0 +1,1 @@
+Ley 12 de 1931, de 5 de Enero, por Ja cual Avisos Oficiales .. se dictan ciertas disposiciones relaciona- ! — das conla Gacura OFICIAL . 20954 + Edictos. nevearocneaa 20553 20054 Poner LEGISLATIVO LEY 11 DE 1931 (DE 5 DE ENERO) por la cual se fomenta el turismo por medio del juego de goli y se decreta una exoneración. La Asamblea Nacional de Panamá, DECRETA:
