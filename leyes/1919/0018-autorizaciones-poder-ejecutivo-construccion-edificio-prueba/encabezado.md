@@ -1,0 +1,1 @@
+LEY 18 DE 1919 ! [ l (DT 8 DE YERRERO) obre antorizaciones al Poder Eieculivo para ta” astrucción de un edificio a praeta de incendio para orchivos uacionaies y otras oficinas, La Asamblea Nacionel de Panamá, DECRETA:
