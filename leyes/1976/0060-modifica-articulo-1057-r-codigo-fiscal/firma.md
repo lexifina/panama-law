@@ -1,0 +1,1 @@
+COMUNÍQUESE Y PUBLÍQUESE Dada en la ciudad de Panamá, a los 12 días del mes de noviembre de mil novecientos setenta y seis. G.O. 18226 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ DEMETRIO B. LAKAS Presidente de la República GERARDO GONZALEZ Vicepresidente de la República FERNANDO GONZALEZ Presidente de la Asamblea Nacional de Representantes de Corregimientos.
