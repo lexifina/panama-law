@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 81 - (DE 18 DE DICIEMBRE DE 19685 por el cual se declaran insubsistentes todos los “tembramientos - ad-honorem en la Guardia Nacional. La Junta Provisional 2: Galieran, DECRETA:
