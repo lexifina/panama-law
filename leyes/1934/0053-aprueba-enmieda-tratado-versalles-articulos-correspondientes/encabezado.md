@@ -1,0 +1,1 @@
+LEY 53 DE 1934 (DE 26 pa DICIEMBRE) por la cual se aprueba una enmienda al Tratado de Versalles y a los artículos correspondientes de los otros Tratados de Paz. La Asamblea Nacional de Panamá, DECRETA :
