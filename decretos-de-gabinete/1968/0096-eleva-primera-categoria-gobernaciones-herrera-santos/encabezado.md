@@ -1,0 +1,1 @@
+DECRETO DE GABINETE NUMERO 96 de Panamá. "e (DE 30 DE DICIEMBRE DE 1968) tf por el cual se eleva a la. Categoría. las Gobernaciones de Herrera y Los Santos. La Junia Provisional de Gobierno, CONSIDERANDO: Que el 14 de diciembre de 1968 se decretó la La Junta Provisional de Gobierno, DECRETA :
