@@ -1,0 +1,1 @@
+G.O. 24457 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No. 67 De 19 de diciembre de 2001 Que modifica la Ley 15 de 1975, sobre la Ley Orgánica de la Caja de Seguro Social LA ASAMBLEA LEGISLATIVA DECRETA:
