@@ -1,0 +1,1 @@
+Comuniquese y publíquese, ARNULFO ARIAS. El Ministro de Gobierno y Justicia, RICARDO ÁDOLFO DE LA CUARDIA. Panamá, Junio 11 de 1941. PODER EJECUTIVO NACIONAL Ministerio de Relaciones Exteriores ORDENASE DEPORTACION
