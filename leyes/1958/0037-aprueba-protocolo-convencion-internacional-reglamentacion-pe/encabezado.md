@@ -1,0 +1,1 @@
+LEY NUMERO 37 0: DQDE 25 DE OCTUBRE DE 1958). por lá cual se aprueba el Protocolo de la Con- “vención Internacional. para la de la Pesca de la Ballena, suxcrita en” Washinton, D.C...el 2 de diciembre de 1946. La Asambela. Nacional. de Panamá, DECRETA:
