@@ -1,0 +1,1 @@
+LEY NUMERO 18 -. (DE:25 DE ENERO DE 1963) por el cual se autoriza al Organo Ejecutivo para emitir hasta dos millones.de balboas (E/2,000,- 7 000.00)0 su equivalente en moneda legal extranjera, en Bonos del Estado. La Asamblea Nacional de Panamá, DECRETA :
