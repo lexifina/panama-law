@@ -1,0 +1,1 @@
+LEY 97 DE 1928 República de Panamá.—Poder Ejecutivo Navional. —Parcind, 27 de Diciembre de 1928. Publíquese y ejecátese. e (DE 27. DE DICIEMERE) . > | por la enal se dispone dotar de tierras al Distrito de Chimán y . - decreta un auxilio para el mismo TF. EH. AROSEMENA. - La Asamblea Nacional de Panamá, El Secretario de Instrucción Pública, — . DECRETA: JEPIIA 3. DUNCAN.
