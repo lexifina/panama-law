@@ -1,0 +1,1 @@
+LEY NUMERO 27 (DE 12 DE NOVIEMBRE DE 1949) por la cual se autoriza al Organo Ejecutivo para traspasar al Municipio de Colón el predio que ocupa el edificio de la antigua Cárcel y Cuartel de Policía de dicha ciudad. La Asamblea Nacional de Panamá, DECRETA:
