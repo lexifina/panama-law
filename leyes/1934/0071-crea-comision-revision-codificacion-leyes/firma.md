@@ -1,0 +1,1 @@
+Dada en la ciudad de Panamá mes de Diciembre del año de cuatro. “El Presidente, E , PABLO OTHON, El Secretario, - Arcadio Aguilera O, — República de Panamá.—Poder' Ejecutivo Nacional.—Panamá, Diciembre veintiocho de ai; hovecientos treinta y cuatro, : Publíquese y ejecútese.
