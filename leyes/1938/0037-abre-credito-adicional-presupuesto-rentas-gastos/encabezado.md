@@ -1,0 +1,1 @@
+LEY 37 DE 1938 Registro de marcas de E 17 DE NOVIEM PT (DE 17 DE NOST BRE) fábrica por la cual se abre un crédito adicional al Presupuesto de Rentas y Gastos - de la actual vigencia. RESOLUCION NUMERO 5557 | La Asamblea Nacional de Panama, República de Panamá.—— Poder Eje DECRETA: cutivo Nacional.—Secretaría de "Trabajo, Comercio € Industrias— —
