@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los cuatro días del mes de Abril de mil novecientos cincuen- ta y seis, — El Presidente, DIOGENES A. PINO. Félix A. Espinosa. Los Comisionados, Ismael E. Vallarino. Juan Antonio Delgado, Rogelio Alba Jr. El Secretario General, G. Sierra Gutiérrez. [E ORGANO EJECUTIVO NACIONAL me. a . ... Ministerio de Gobierno y Justicia ASCENSO Y NOMBRAMIENTOS
