@@ -1,0 +1,1 @@
+LEY 22 DE 1938 (DE 4 DE OCTUBRE) tramo de carretera, la reparación por la cual se ordena la construcción de un uí y la construcción de dos . de un puente en la provincia de Chirig _- en la provincia de Herrera. La Asamblea Nacional de Panamá, DECRETA:
