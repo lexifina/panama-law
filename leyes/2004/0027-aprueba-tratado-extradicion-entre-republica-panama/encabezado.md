@@ -1,0 +1,1 @@
+G.O. 25096 ASAMBLEA LEGISLATIVA, REPUBLICA DE PANAMA LEY No 27 (De 7 de julio de 2004) Por la cual se aprueba el TRATADO DE EXTRADICIÓN ENTRE LA REPÚBLICA DE PANAMÁ Y LA REPÚBLICA DEL PERÚ, firmado en la ciudad de Lima, República del Perú, el 8 de septiembre de 2003 LA ASAMBLEA LEGISLATIVA DECRETA:
