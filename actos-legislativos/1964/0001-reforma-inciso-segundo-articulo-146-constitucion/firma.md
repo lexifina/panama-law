@@ -1,0 +1,1 @@
+Dado en la ciudad de Panamá, a los veinte días del mes de octubre de mil novecientos sesenta y -Cuatro. ALFREDO RAMIREZ. El Secretario General, , , Alberto Arango N. —Organo Ejecutivo Nz la República.—Panam la € de octubre de 1 DA e ela Cons- Nali-para lo y titución > > Ne 15.241 ORGANO EJECUTIVO NACIONAL Ministerio de Gobierno y Justicia ANULASE UNA RESOLUCIÓN
