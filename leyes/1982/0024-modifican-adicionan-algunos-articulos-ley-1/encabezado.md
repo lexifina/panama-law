@@ -1,0 +1,1 @@
+G.O.19725 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 24 (De 23 de diciembre de 1982) Por la cual se modifican y adicionan algunos artículos de la Ley 1 de 6 de enero de 1954. EL CONSEJO NACIONAL DE LEGISLACIÓN DECRETA:
