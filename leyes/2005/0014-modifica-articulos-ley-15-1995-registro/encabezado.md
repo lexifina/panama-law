@@ -1,0 +1,1 @@
+G.O. 25297 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 14 De 10 de mayo de 2005 Que modifica artículos de la Ley 15 de 1995, sobre el Registro Único de Vehículos Motorizados LA ASAMBLEA NACIONAL DECRETA:
