@@ -1,0 +1,1 @@
+G.O. 25405 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 32 De 10 de octubre de 2005 Que modifica la vigencia de la Ley 23 de 2005, sobre la suspensión de la Ley 17 de 2005 y el restablecimiento de la vigencia de otras disposiciones legales y reglamentarias LA ASAMBLEA NACIONAL DECRETA:
