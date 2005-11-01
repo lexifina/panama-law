@@ -1,0 +1,1 @@
+G.O. 25336 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 18 (de 2 de junio de 2005) Que adopta el Servicio de Verificación de Identidad y dicta medidas para la inclusión del tipo sanguíneo en la cédula de identidad personal LA ASAMBLEA NACIONAL DECRETA:
