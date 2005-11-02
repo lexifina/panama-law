@@ -1,0 +1,1 @@
+G.O. 25432 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY N° 37 (De 23 de noviembre de 2005) Que modifica el articulo 10 y adiciona los artículos 10-A, 10-B Y 10-C a la Ley 21 de 1982 LA ASAMBLEA NACIONAL DECRETA:
