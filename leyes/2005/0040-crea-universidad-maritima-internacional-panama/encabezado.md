@@ -1,0 +1,1 @@
+G.O. 25438 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 40 De 1 de diciembre de 2005 Que crea la Universidad Marítima Internacional de Panamá LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
