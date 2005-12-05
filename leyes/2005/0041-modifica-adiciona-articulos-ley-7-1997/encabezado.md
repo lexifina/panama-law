@@ -1,0 +1,1 @@
+G.O. 25438 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 41 De 1 de diciembre de 2005 Que modifica y adiciona artículos a la Ley 7 de 1997, que crea la Defensoría del Pueblo, y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
