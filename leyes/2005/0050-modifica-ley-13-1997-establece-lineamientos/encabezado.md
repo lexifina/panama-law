@@ -1,0 +1,1 @@
+G.O. 25451 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 50 De 21 de diciembre de 2005 Que modifica la Ley 13 de 1997, que establece los lineamientos e instrumentos para el desarrollo de la ciencia, la tecnología y la innovación, crea la Secretaría Nacional de Ciencia, Tecnología e Innovación como institución autónoma y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
