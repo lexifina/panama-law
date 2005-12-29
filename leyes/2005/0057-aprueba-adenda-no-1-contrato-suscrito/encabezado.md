@@ -1,0 +1,1 @@
+G.O. 25454 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 57 De 28 de diciembre de 2005 Que aprueba la Adenda No.1 al Contrato suscrito entre el Estado y la Sociedad Colon Container Terminal, S.A., autorizado mediante la Ley 12 de 3 de enero de 1996 y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
