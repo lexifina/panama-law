@@ -1,0 +1,1 @@
+G.O. 25454 ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY No. 55 De 25 de diciembre de 2005 Que aprueba la Addenda No.1 al Contrato suscrito entre el Estado y la Sociedad Panama Ports Company, S.A., autorizado mediante la Ley No. 5 de 16 de enero de 1997 LA ASAMBLEA NACIONAL DECRETA:
