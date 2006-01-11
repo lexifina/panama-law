@@ -1,0 +1,1 @@
+LEY N*e2 (De 7 de enero de 2006) . Que regula las concesiones para la inversión turística y la enajenación - de territorio insular para fines de su aprovechamiento turístico y dicta otras disposiciones .LA ASAMBLEA NACIONAL DECRETA: Capítulo I Concesiones para la Inversión Turística
