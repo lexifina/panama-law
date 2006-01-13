@@ -1,0 +1,1 @@
+LEY No. 3 De 10 de enero de 2006 Que establece la tipificación de canales y la nomenclatura de cortes de carne de ganado bovino y deroga la Ley 25 de 1998 LA ASAMBLEA NACIONAL DECRETA: Capítulo I Objetivos, Ámbito de aplicación, Competencia y Definiciones
