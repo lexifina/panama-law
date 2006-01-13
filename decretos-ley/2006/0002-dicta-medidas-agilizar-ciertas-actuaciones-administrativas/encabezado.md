@@ -1,0 +1,1 @@
+DECRETO LEY N*2 (De 11 de enero de 2006) Que dicta medidas para agilizar ciertas actuaciones administrativas EL PRESIDENTE DE LA REPUBLICA en uso de sus facultades constitucionales, y especialmente de la que le confiere el numeral 9 del artículo 1 de la Ley No. 1 de 3 de enero de 2006, oído el concepto favorable del Consejo de Gabinete, DECRETA:
