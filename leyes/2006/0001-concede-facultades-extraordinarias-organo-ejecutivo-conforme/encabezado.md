@@ -1,0 +1,1 @@
+LEY N*1 (De 3 de enero de 2006) Que concede facultades extraordinarias al Órgano Ejecutivo, conforme lo dispone el numeral 16 del artículo 159 de la Constitución Política LA ASAMBLEA NACIONAL DECRETA:
