@@ -1,0 +1,1 @@
+LEY N* 12 (De 5 de mayo de 2006) Que reconoce el pago de pasivos laborales a los ex trabajadores | de la Autoridad Portuaria Nacional y de la Dirección Generai del Ferrocarril de Panamá LA ASAMBLEA NACIONAL DECRETA:
