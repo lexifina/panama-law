@@ -1,0 +1,1 @@
+LEY N* 15 (De 22 de mayo de 2006) Que modifica, adiciona y restituye artículos del Decreto Ley 5 de 1999, que establece el régimen general de arbitraje de la conciliación y de la mediación LA ASAMBLEA NACIONAL DECRETA:
