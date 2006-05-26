@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobada en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los 18 días del mes de septiembre del año dos mil seis. Z- El Presidente, No El Secruario General, N Presidente de la República CARLOS VALLÁRINO R. Minustn de Econcala y Finanzas REPUBLICA DE PANAMA MINISTERIO DE COMERCIO E INDUSTRIAS DIRECCION NACIONAL DE RECURSOS MINERALES
