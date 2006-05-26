@@ -1,0 +1,1 @@
+LEY No. 39 De 13 de noviembre de 2006 Que crea la Orden de Reconocimiento Sobralia Kruskayae al mérito sobresaliente en la defensa del medio ambiente de la República de Panamá LA ASAMBLEA NACIONAL DECRETA:
