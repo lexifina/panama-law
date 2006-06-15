@@ -1,0 +1,1 @@
+LEY Ne 17 (De 14 de junio de 2006) Por la cual se aprueba el CONVENIO INTERNACIONAL DEL CAFÉ DE 2001, aprobado por la Resolución No. 393 del Consejo Internacional del Cate, adoptada el 28 de septiembre de 2000 LA ASAMBLEA NACIONAL DECRETA:
