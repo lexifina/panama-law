@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Aprobada en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los 18 días del mes de mayo del año dos mil seis. El Presidente, Elías A. Castillo G. El Secretario General, Carlos José Smith S. ASAMBLEA NACIONAL, REPUBLICA DE PANAMA
