@@ -1,0 +1,1 @@
+LEY N* 24 (De 5 de julio de 2006) Que declara de orden público y de interés social las actividades de regularización y titulación masiva de tierras que ejecuta el Estado y adopta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
