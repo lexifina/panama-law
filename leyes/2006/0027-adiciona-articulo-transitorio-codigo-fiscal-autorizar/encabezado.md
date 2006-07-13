@@ -1,0 +1,1 @@
+LEY N* 27 (De 12 de julio de 2006) Que adiciona un artículo transitorio al Código Fiscal para autorizar la acuñación de monedas conmemorativas al Centenario de la Asamblea Nacional y modifica artículos de este Código, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
