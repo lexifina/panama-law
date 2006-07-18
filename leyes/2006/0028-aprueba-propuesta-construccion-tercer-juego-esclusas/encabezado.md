@@ -1,0 +1,1 @@
+LEY N* 28 (De 17 de julio de 2006) Que aprueba la propuesta de c construcción del tercer juego de esclusas en el Canal de Panamá, sometida por el Órgano Ejecutivo, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
