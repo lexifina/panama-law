@@ -1,0 +1,1 @@
+LEY N* 31 (De 25 de julio de 2006) Que regula el registro de los hechos vitales. y demás actos jurídicos relacionados con el estado civil de las personas, y reorganiza la Dirección Nacional del Registro Civil del Tribunal Electoral LA ASAMBLEA NACIONAL DECRETA: Título 1 Disposiciones Generales
