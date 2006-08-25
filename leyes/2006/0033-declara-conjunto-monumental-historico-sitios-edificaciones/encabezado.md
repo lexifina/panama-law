@@ -1,0 +1,1 @@
+LEYN*33 (De 22 de agosto de 2006) Que declara Conjunto Monumental Histórico los sitios y las edificaciones situados en un poligono ubicado en los corregimientos de Calidonia y Ancón LA ASAMBLEA NACIONAL DECRETA:
