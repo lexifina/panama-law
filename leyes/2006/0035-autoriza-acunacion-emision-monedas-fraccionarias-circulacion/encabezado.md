@@ -1,0 +1,1 @@
+LEY N* 35 (De 31 de octubre de 2006) Que autoriza la acuñación y emisión de monedas fraccionarias de circulación corriente por un valor nominal de hasta doce millones de balboas y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
