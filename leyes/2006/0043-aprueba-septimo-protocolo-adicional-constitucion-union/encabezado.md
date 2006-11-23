@@ -1,0 +1,1 @@
+LEY N* 43 (De 21 de noviembre de 2006) Por la cual se aprueba el SÉPTIMO PROTOCOLO ADICIONAL A LA CONSTITUCIÓN DE LA UNIÓN POSTAL UNIVERSAL, firmado en Bucarest, el 5 de octubre de 2004 LA ASAMBLEA NACIONAL DECRETA:
