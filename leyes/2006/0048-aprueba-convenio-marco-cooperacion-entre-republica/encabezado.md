@@ -1,0 +1,1 @@
+LEY NO. 48 : (29 de noviembre de 2006) Por la cual se aprueba el CONVENIO MARCO DE COOPERACIÓN ENTRE LA REPÚBLICA DE PANAMÁ Y LA REPÚBLICA BOLIVARIANA DE VENEZUELA, hecho en la ciudad de Panamá, el 22 de junio de 2006 “LA ASAMBLEA NACIONAL DECRETA:
