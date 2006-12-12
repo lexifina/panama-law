@@ -1,0 +1,1 @@
+LEY No. 49 (de 11 de diciembre de 2006) Que modifica artículos del Decreto de Gabinete 11 de 27 de enero de 1972, de la sobretasa postal y telegráfica, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
