@@ -1,0 +1,1 @@
+LEY No 56 (de 20 de Diciembre de 2006) Por la cual se aprueba la CONVENCIÓN SOBRE LA IMPRESCRIPTIBILIDAD DE LOS CRÍMENES DE GUERRA Y DE LOS CRÍMENES DE LESA HUMANIDAD, aprobada por la Asamblea General de las Naciones Unidas el 26 de noviembre de 1968 LA ASAMBLEA NACIONAL DECRETA:
