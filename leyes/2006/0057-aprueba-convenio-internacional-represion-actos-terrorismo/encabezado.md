@@ -1,0 +1,1 @@
+LEY No. 57 (de 26 de Diciembre de 2006) Por la cual se aprueba el CONVENIO INTERNACIONAL PARA LA REPRESIÓN DE LOS ACTOS DE TERRORISMO NUCLEAR, adoptado en Nueva York el 13 de abril de 2005 LA ASAMBLEA NACIONAL DECRETA:
