@@ -1,0 +1,1 @@
+LEY N*58 (de 28 de Diciembre de 2006) Que establece incentivos fiscales para promover las actividades turísticas en la República de Panamá y modifica un artículo de la Ley 8 de 1994 LA ASAMBLEA NACIONAL. DECRETA:
