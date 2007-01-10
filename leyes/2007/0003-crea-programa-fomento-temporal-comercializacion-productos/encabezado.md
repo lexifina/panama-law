@@ -1,0 +1,1 @@
+LEY No. 3 (de 8 de enero de 2007) Que crea el Programa de Fomento Temporal para la Comercialización de los productos nacionales en los mercados internacionales y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
