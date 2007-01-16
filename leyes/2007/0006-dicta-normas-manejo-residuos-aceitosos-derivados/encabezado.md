@@ -1,0 +1,1 @@
+LEY No. 6 (de 11 de enero de 2007) Que dicta normas sobre el manejo de residuos aceitosos derivados de hidrocarburos o de base sintética en el territorio nacional LA ASAMBLEA NACIONAL DECRETA: Capítulo 1I Objetivos y Definiciones
