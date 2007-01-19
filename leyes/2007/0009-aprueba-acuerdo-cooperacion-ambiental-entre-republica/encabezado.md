@@ -1,0 +1,1 @@
+LEY No. 9 (de 12 de enero de 2007) Por la cual se aprueba el Acuerdo de Cooperación Ambiental entre la República de Panamá y la República de Chile LA ASAMBLEA NACIONAL DECRETA: ACUERDO DE COOPERACIÓN AMBIENTAL ENTRE LA REPÚBLICA DE PANAMÁ Y LA REPÚBLICA DE CHILE PREÁMBULO N*25,714
