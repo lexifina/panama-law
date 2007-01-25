@@ -1,0 +1,1 @@
+LEY No. 10 (de 23 de enero de 2007) Que establece los concursos nacionales de círculos de lectores, de redacción y narración de cuentos, de dibujo y pintura, de música, canto, teatro y otras áreas de las artes LA ASAMBLEA NACIONAL DECRETA:
