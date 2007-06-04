@@ -1,0 +1,1 @@
+LEY No. 18 De 31 de mayo de 2007 Que declara Zona Especial de Manejo Marino-Costera al Archipiélago de Las Perlas y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo I Objetivo y Definiciones
