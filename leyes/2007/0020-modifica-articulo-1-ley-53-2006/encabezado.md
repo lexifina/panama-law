@@ -1,0 +1,1 @@
+LEY No. 20 De 20 de junio de 2007 Que modifica el artículo 1 de la Ley 53 de 2006, que suspende los efectos del artículo 20 de la Ley 16 de 1991, Orgánica de la Policía Técnica Judicial LA ASAMBLEA NACIONAL DECRETA:
