@@ -1,0 +1,1 @@
+LEY No. 21 (de 20 de junto de 2007) Que madifica el articulo 3 de la Ley 15 de 1959, que regula el ejerricio de las profesiones de ingenieria y arquitectura, y el artículo 5 de Ja Ley 7 de 1980, que desarrolla el artículo 12 de 12 Constitución Política y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
