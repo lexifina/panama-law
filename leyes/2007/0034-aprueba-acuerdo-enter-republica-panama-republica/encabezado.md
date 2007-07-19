@@ -1,0 +1,1 @@
+LEY No. 34 (de 18 de julio de 2007) Por la cual se aprueba el ACUERDO ENTRE LA REPÚBLICA DE PANAMÁ Y LA REPUBLICA ARGENTINA SOBRE SERVICIOS AEREOS, suscrito en Buenos Aires, Argentina el 20 de noviembre de 2006 LA ASAMBLEA NACIONAL DECRETA:
