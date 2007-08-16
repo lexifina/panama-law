@@ -1,0 +1,1 @@
+LEY No. 39 (de 14 de agosto de 2007) Que modifica y adiciona artículos a la Ley 8 de 1987, que regula las actividades relacionadas con los hidrocarburos, y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
