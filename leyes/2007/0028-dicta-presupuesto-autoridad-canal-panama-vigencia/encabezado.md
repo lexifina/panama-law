@@ -1,0 +1,1 @@
+LEY No. 28 (de 10 de julio de 2007) Que dicta el Presupuesto de la Autoridad del Cana! de Panamá para la Vigencia Fiscal del 1 de octubre de 2007 al 30 de septiembre de 2008 LA ASAMBLEA NACIONAL DECRETA:
