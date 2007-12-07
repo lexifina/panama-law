@@ -1,0 +1,1 @@
+COMUNIQUESE Y CUMPLASE. N ! , y N . - Proyecto de Ley 347 de 2007 aprobado en tercer debate, en el Palacio Justo Arosemena. ciudad de Panamá, a los siete. - días del mes de noviembre del año dos mil siete. NA El Presidente, Pedro Miguel González P. El Secretario General, Carlos José Smith S.
