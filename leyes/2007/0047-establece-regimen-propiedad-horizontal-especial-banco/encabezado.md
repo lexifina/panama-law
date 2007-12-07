@@ -1,0 +1,1 @@
+LEY No. 47 De 4 de diciembre de 2007 Que establece un Régimen de Propiedad Horizontal Especial para el Banco Hipotecario Nacional y adopta otras medidas LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
