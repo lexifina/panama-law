@@ -1,0 +1,1 @@
+LEY No. 56 De 14 de diciembre de 2007 Que crea el Sistema Nacional de Investigación y establece incentivos para la investigación y el desarrollo científico y tecnológico == Me. En, 20 LA ASAMBLEA NACIONAL oy EN E 1 DECRETA: ae " Capítulo 1 Disposiciones Generales
