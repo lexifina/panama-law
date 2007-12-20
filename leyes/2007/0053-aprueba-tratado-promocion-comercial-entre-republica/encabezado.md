@@ -1,0 +1,1 @@
+G.O. 25944 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 53 De 13 de diciembre de 2007 Que aprueba el Tratado de Promoción Comercial entre la República de Panamá y los Estados Unidos de América LA ASAMBLEA NACIONAL DECRETA:
