@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE, Proyecto 322 de 2007 aprobado en tercer debate, en el Palacio Justo Arosemena, ciudad de Panamá, a los cinco días del mes de diciembre del año dos mil siete. El Presidente, Ped ez P. El Secretario General, Carl a ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA. PANAMÁ, REPÚBLICA DE PANAMÁ, 2 | DE DE 2007. Presidente de la República
