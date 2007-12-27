@@ -1,0 +1,1 @@
+LEY No.61 De 21 de diciembre de 2007 Por la cual se aprueba el PROTOCOLO DE MODIFICACIONES AL CONVENIO INTERAMERICANO SOBRE EL PERMISO INTERNACIONAL DE RADIOAFICIONADO, adoptado el 10 de junio de 2003, en s REO": Chile, durante el XXXIII período ordinario de sesiones de la Asamblea General de la OEA LA ASAMBLEA NACIONAL DECRETA:
