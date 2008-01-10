@@ -1,0 +1,1 @@
+Ley 10 De 4 de enero de 2008 Que aprueba el Segundo Protocolo Modificatorio al Protocolo Bilateral entre El Salvador y Panamá al Tratado de Libre Comercio entre Centroamérica y Panamá La Asamblea NACIONAL DECRETA:
