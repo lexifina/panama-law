@@ -1,0 +1,1 @@
+LEY No. 6 te De 4 de enero de 2008 — Por la cual se aprueba el CONVENIO SOBRE LA SEGURIDAD Y LA SALUD EN LA CONSTRUCCIÓN=1988= (Núm. 167), adoptado por la Conferencia General de la Organización Internacional del Trabajo (OIT), el 20 de junio de 1988 LA ASAMBLEA NACIONAL DECRETA:
