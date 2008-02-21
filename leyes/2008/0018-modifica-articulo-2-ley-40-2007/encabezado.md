@@ -1,0 +1,1 @@
+LEY 18 De 18 de febrero de 2008 Que modifica el artículo 2 de la Ley 40 de 2007, que deroga las leyes 61 de 1998 y 70 de 2001, sobre retiro por edad de algunos servidores públicos LA ASAMBLEA NACIONAL DECRETA:
