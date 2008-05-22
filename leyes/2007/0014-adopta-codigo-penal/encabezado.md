@@ -1,0 +1,1 @@
+LEY No. 14 (de 18 de mayo de 2007) ...PAG. 1 "QUE ADOPTA EL CODIGO PENAL."..... LA ASAMBLEA NACIONAL LEY No. 14 (de 18 de mayo de 2007) Que adopta el Código Penal LA ASAMBLEA NACIONAL DECRETA: Artículo Único. Se adopta el Código Penal de la República de Panamá, cuyo texto es el siguiente: LIBRO PRIMERO LA LEY PENAL EN GENERAL Título Preliminar Capítulo I Postulados Básicos
