@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 297 de 2007 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los 22 días del mes de abril del año dos mil ocho. El Presidente, ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA. PANAMÁ, REPÚBLICA DE PANAMÁ, DE 3 DE Pr DE 2008. TRE RÓS ESO Presidente de la República VA 1 ROSARIO TURNER MONTENEGRO Ministra de Salud
