@@ -1,0 +1,1 @@
+LEY 33 De 5 de junio de 2008 Que reforma el Código Fiscal para autorizar la acuñación de monedas conmemorativas de la Campaña de la Cinta Rosada y del Patronato del Hospital del Niño, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
