@@ -1,0 +1,1 @@
+LEY 40 De 3 de julio de 2008 Que concede facultades extraordinarias al Órgano Ejecutivo, conforme al numeral 16 del artículo 159 de la Constitución Política de la República LA ASAMBLEA NACIONAL DECRETA:
