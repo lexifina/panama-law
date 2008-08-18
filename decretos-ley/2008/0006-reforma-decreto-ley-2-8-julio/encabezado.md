@@ -1,0 +1,1 @@
+DECRETO LEY No. 6 de 18 de agosto de 2008) Que reforma el Decreto Ley 2 de 8 de julio de 1999, Orgánico del Servicio de Protección Institucional EL PRESIDENTE DE LA REPÚBLICA, en uso de sus facultades constitucionales y legales, especificamente de la que le confiere el numeral 3 del artículo 1 de la Ley 40 de 2008, vido el concepto favorable del Consejo de Gabinete, DECRETA:
