@@ -1,0 +1,1 @@
+LEY 61 De 12 de agosto de 2008 Que dicta la Ley General de Adopciones de la República de Panamá y otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Título 1 Disposiciones Generales , Capítulo 1 Ambito de Aplicación, Definiciones, Principios y Reglas de Interpretación
