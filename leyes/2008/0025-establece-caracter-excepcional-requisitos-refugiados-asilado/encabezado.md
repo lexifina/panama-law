@@ -1,0 +1,1 @@
+LEY 25 De 9 de mayo de 2008 Que establece, con carácter excepcional, los requisitos para que los refugiados y asilados puedan aplicar ala categoría migratoria de residente permanente LA ASAMBLEA NACIONAL DECRETA:
