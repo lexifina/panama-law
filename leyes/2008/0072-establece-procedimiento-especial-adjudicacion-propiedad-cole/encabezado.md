@@ -1,0 +1,1 @@
+LEY 72 De 23 de diciembre de 2008 Que establece el procedimiento especial para la adjudicación de la propiedad colectiva de tierras de los pueblos indígenas que no están dentro de las comarcas LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Disposiciones Generales
