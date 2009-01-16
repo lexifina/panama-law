@@ -1,0 +1,1 @@
+LEY 6 De 14 de enero de 2009 Por la cual se aprueba el TRATADO DE EXTRADICIÓN ENTRE LA REPÚBLICA DE PANAMÁ Y LA REPÚBLICA ORIENTAL DEL URUGUAY, hecho en la ciudad de Panamá, el 16 de junio de 2008 LA ASAMBLEA NACIONAL DECRETA:
