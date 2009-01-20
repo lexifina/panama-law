@@ -1,0 +1,1 @@
+LEY 9 De 19 de enero de 2009 Que adiciona el artículo 1172-W (transitorio) al Código Fiscal, para autorizar la acuñación de monedas conmemorativas al Centenario del Banco Nacional de Panamá, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
