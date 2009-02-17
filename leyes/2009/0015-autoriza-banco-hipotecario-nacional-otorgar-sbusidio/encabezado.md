@@ -1,0 +1,1 @@
+LEY 15 De 10 de tebrero de 2009 Que autoriza al Banco Hipotecario Nacional a otorgar un subsidio a los prestatarios constituidos bajo la cartera de préstamos hipetecarios, los lotes servidos, mejoras habitacionales y préstamos personales, constituides y entregados hasta el 1 de enero de 1995 LA ASAMBLEA NACIONAL DECRETA:
