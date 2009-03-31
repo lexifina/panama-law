@@ -1,0 +1,1 @@
+LEY 20 De 27 de marzo de 2009 Que establece un procedimiento especial de expropiación extraordinaria para definir y formalizar los asentamientos comunitarios por antigiledad y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo ] Asentamiento Comunitario por Antigiedad
