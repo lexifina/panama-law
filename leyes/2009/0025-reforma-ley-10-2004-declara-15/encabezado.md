@@ -1,0 +1,1 @@
+LEY 25 De 22 de mayo de 2009 Que reforma la Ley 10 de 2004, Que declara el 15 de octubre de cada año día cívico y fiesta folclórica del Festival del Torito Guapo en el distrito de Antón LA ASAMBLEA NACIONAL DECRETA:
