@@ -1,0 +1,1 @@
+LEY 38 De 29 de junio de 2009 Que modifica el artículo 21 y deroga los artículos 31 y 37 de la Ley 28 de 2009, que modifica el Reglamento Orgánico del Régimen Interno de la Asamblea Nacional LA ASAMBLEA NACIONAL DECRETA:
