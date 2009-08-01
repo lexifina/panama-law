@@ -1,0 +1,1 @@
+LEY 43 De 30 de julio de 2009 Que reforma la Ley 9 de 1994, que desarrolla la Carrera Administrativa, y la Ley 12 de 1998, que desarrolla la Carrera del Servicio Legislativo, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
