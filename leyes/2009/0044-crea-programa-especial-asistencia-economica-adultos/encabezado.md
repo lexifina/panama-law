@@ -1,0 +1,1 @@
+LEY 44 De 4 de agosto de 2009 Que crea el Programa Especial de Asistencia Económica para los Adultos Mayores de Setenta Años o más sin Jubilación ni Pensión LA ASAMBLEA NACIONAL DECRETA: Capítulo I Creación y Objetivos
