@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CUMPLASE. Proyecto 295 de 2007 aprobado en tercer dobata en el Palalo Justo Aroscmena, ciudad de Panamá, alos 3. días del mes de junio del año dos mil marve. El Semaretario Qe » Carlos - ÓRGANO EJECUTIVO NACIONAL CEP DE REPTIBLICA, PANAMÁ, REPÚBLICA TE PANAMÁ MZ DE 2009. RICAMD Presidente de la E Dis. y a. FLAT Ministro de Salud
