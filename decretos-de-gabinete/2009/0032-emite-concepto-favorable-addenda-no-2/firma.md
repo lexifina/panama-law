@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CUMPLASE. Dado en la ciudad de Panamá, alos 1% del mes de Uptisular de dos mil nueve (2009). RI ELLI B. Presidente de la República Le O PA ITRIU o de la sidencia REPÚBLICA DE PANAMÁ MINISTERIO DE SALUD
