@@ -1,0 +1,1 @@
+LEY 51 De 18 de septiembre de 2009 Que dicta normas para la conservación, la protección y el suministro de datos de usuarios de los servicios de telecomunicaciones y adopta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Registro de Datos
