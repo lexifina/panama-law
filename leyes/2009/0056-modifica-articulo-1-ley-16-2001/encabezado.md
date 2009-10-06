@@ -1,0 +1,1 @@
+LEY 56 De 02 de octubre de 2009 Que modifica el artículo 1 de la Ley 16 de 2001, sobre franquicias tributarias a las importaciones de mercancías no nacionalizadas consignadas a la Cruz Roja Panameña LA ASAMBLEA NACIONAL DECRETA:
