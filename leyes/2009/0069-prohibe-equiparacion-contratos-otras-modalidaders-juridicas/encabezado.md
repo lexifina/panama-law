@@ -1,0 +1,1 @@
+LEY 69 De 06 de noviembre de 2009 Que prohíbe la equiparación en los contratos y otras modalidades jurídicas en los que el Estado sea parte, reforma disposiciones de contrataciones públicas y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
