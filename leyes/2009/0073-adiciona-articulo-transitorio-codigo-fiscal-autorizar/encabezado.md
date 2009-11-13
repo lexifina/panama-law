@@ -1,0 +1,1 @@
+LEY 73 De // denmgruem. das? de 2009 Que adiciona un articulo transitorio al Código Fiscal para autorizar la acuñación de monedas conmemorativas al Conjunto Monumental Histórico de Panamá Viejo y establece la normativa correspondiente LA ASAMBLEA NACIONAL DECRETA:
