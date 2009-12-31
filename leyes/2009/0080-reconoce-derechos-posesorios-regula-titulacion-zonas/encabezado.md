@@ -1,0 +1,1 @@
+LEY 80 De 31 de diciembre de 2009 Que reconoce derechos posesorios y regula la titulación en las zonas costeras y el territorio insular con el fin de garantizar su aprovechamiento óptimo y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
