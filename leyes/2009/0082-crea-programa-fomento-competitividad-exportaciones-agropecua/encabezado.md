@@ -1,0 +1,1 @@
+LEY 82 De 31 de diciembre de 2009 Que crea el Programa de Fomento a la Competitividad de las Exportaciones Agropecuarias LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Objeto, Ámbito de Aplicación y Definiciones
