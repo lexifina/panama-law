@@ -1,0 +1,1 @@
+Artículo 2-A. Los expositores no tendrán límite en la entrada de los artículos que puedan exhibir dentro del área arrendada, para lo cual deben tomar en consideración lo normado en el artículo 6 del presente Decreto con respecto a los espacios dentro del área de exhibición contratada por cada uno.”
