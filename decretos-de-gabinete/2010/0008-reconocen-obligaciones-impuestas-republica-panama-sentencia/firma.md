@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. del Presidente de lá República O Orarane FRANKLIN F. VERGARA J. Ministro de Salud REPÚBLICA DE PANAMÁ AUTORIDAD NACIONAL DE ADUANAS
