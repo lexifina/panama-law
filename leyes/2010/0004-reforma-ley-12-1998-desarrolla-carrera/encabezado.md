@@ -1,0 +1,1 @@
+G.O. 26477-C ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 4 De 25 de febrero de 2010 Que reforma la Ley 12 de 1998, que desarrolla la Carrera del Servicio Legislativo, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
