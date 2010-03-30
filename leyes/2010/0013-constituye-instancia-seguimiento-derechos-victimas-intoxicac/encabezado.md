@@ -1,0 +1,1 @@
+G.O. 26500-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 13 De 29 de marzo de 2010 Que constituye una instancia para el seguimiento de los derechos de las víctimas de la intoxicación masiva con dietilenglicol LA ASAMBLEA NACIONAL DECRETA:
