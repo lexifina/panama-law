@@ -1,0 +1,1 @@
+G.O. 26511-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 15 De 14 de abril de 2010 Que crea el Ministerio de Seguridad Pública LA ASAMBLEA NACIONAL DECRETA:
