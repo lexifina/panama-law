@@ -1,0 +1,1 @@
+G.O.26552-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 29 De 08 de junio de 2010 Que crea un régimen especial para el establecimiento y operación del Área Económica Especial de Barú LA ASAMBLEA NACIONAL DECRETA:
