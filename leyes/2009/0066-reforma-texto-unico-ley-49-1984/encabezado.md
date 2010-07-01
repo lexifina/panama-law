@@ -1,0 +1,1 @@
+G.O. 26400-C ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 66 De 30 de Octubre de 2009 Que reforma el Texto Único de la Ley 49 de 1984, Reglamento Orgánico del Régimen Interno de la Asamblea Nacional LA ASAMBLEA NACIONAL DECRETA:
