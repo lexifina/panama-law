@@ -1,0 +1,1 @@
+G.O. 26660-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 76 De 15 de noviembre de 2010 Que autoriza la creación de la Empresa Nacional de Autopistas, S.A. y establece su marco regulatorio y reforma la Ley 5 de 1988, sobre concesión administrativa para la ejecución de obras públicas LA ASAMBLEA NACIONAL DECRETA:
