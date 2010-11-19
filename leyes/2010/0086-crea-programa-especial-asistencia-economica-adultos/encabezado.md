@@ -1,0 +1,1 @@
+G.O.26663-E ASAMBLEA NACIONAL, REPUBLICA DE PANAMA LEY 86 De 18 de noviembre de 2010 Que crea el Programa Especial de Asistencia Económica para los Adultos Mayores de Setenta Años o más sin Jubilación ni Pensión, en condiciones de riesgo social, vulnerabilidad, marginación o pobreza, y subroga la Ley 44 de 2009 LA ASAMBLEA NACIONAL DECRETA: Capítulo I Creación y Objetivos
