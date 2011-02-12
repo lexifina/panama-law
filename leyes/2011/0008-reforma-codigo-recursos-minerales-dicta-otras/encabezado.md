@@ -1,0 +1,1 @@
+G.O. 26721-D ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 8 De 11 de FEBRERO de 2011 Que reforma el Código de Recursos Minerales y dicta otras disposiciones relacionadas con la actividad minera LA ASAMBLEA NACIONAL DECRETA:
