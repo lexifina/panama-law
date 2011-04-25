@@ -1,0 +1,1 @@
+G.O. 26771 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMA LEY 43 De 25 de abril de 2011 Que reorganiza la Secretaría Nacional de Energía y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
