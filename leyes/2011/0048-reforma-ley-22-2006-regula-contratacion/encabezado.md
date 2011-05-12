@@ -1,0 +1,1 @@
+G.O. 26782 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 48 De 10 de mayo de 2011 Que reforma la Ley 22 de 2006, que regula la Contratación Pública, y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
