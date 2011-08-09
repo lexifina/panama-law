@@ -1,0 +1,1 @@
+G.O. 26846 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 63 De 9 de agosto de 2011 Que modifica artículos de la Ley 46 de 2011, sobre el impuesto al consumo de algunos combustibles líquidos LA ASAMBLEA NACIONAL DECRETA:
