@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 370 de 2011 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los ocho días del mes de agosto del año dos mil once. El Presidente Encargado, Marco A. González G. El Secretario General, Wigberto E. Quintero G.
