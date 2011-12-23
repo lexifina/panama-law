@@ -1,0 +1,1 @@
+G.O. 26938 REPÚBLICA DE PANAMÁ, ASAMBLEA NACIONAL LEY 82 De 22 de diciembre de 2011 Que aprueba el Tratado de Libre Comercio entre la República de Panamá y la República del Perú. LA ASAMBLEA NACIONAL DECRETA:
