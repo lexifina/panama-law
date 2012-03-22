@@ -1,0 +1,1 @@
+G.O. 26,998 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 8 De 15 de marzo de 2012 Que constituye el Hospital Regional Nicolás A. Solano como una entidad de gestión pública LA ASAMBLEA NACIONAL DECRETA: Capítulo I Constitución, Objetivo y Principios
