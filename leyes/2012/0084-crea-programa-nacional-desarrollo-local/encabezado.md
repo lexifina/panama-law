@@ -1,0 +1,1 @@
+G.O. 27,160 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 84 De 84 de noviembre de 2012 Que crea el Programa Nacional para el Desarrollo Local LA ASAMBLEA NACIONAL DECRETA: Capítulo I Creación y Propósito del Programa
