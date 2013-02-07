@@ -1,0 +1,1 @@
+G.O. 27221 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 2 De 5 de Febrero de 2013 Que reforma disposiciones de la Ley 5 de 2007 y la Ley 55 de 1973, relativas al proceso de apertura de empresas y a la regulación especial de empresas cuya actividad principal sea el expendio de bebidas alcohólicas LA ASAMBLEA NACIONAL DECRETA:
