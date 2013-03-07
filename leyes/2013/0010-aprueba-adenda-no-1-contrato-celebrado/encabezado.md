@@ -1,0 +1,1 @@
+G.O. 27,240 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 10 De 6 de marzo de 2013 Que aprueba la Adenda No.1 al Contrato celebrado entre EL ESTADO y la sociedad PSA PANAMA INTERNATIONAL TERMINAL, S. A., aprobado mediante Ley 36 de 19 de junio de 2008 LA ASAMBLEA NACIONAL DECRETA:
