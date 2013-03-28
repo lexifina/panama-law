@@ -1,0 +1,1 @@
+G.O. 27254 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 20 De 26 de marzo de 2013 Que modifica artículos de la Ley 13 de 2010, que constituye una instancia para el seguimiento de los derechos de las víctimas de la intoxicación masiva con dietilenglicol, y establece una pensión vitalicia especial LA ASAMBLEA NACIONAL DECRETA:
