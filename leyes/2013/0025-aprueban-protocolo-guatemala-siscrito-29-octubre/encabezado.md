@@ -1,0 +1,1 @@
+G.O. 27268-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 25 De 10 de abril de 2013 Por la cual se aprueban el Protocolo de Guatemala suscrito el 29 de octubre de 1993 y su Enmienda de 27 de febrero de 2002 LA ASAMBLEA NACIONAL DECRETA:
