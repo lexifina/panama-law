@@ -1,0 +1,1 @@
+G.O. 27,360 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 50 De 26 de agosto de 2013 Que modifica la Ley 45 de 1995, respecto al impuesto selectivo al consumo de bebidas alcohólicas, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
