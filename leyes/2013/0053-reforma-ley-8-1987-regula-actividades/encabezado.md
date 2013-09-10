@@ -1,0 +1,1 @@
+G.O. 27369-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 53 De 9 de septiembre de 2013 Que reforma la Ley 8 de 1987, que regula las actividades relacionadas con los hidrocarburos, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
