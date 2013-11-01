@@ -1,0 +1,1 @@
+G.O. 27408-C ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 89 De 01 de Noviembre de 2013 Que modifica disposiciones de la Ley 69 de 2013, Que autoriza al Ministerio de Salud y a la Caja de Seguro Social para contratar profesionales y técnicos de la salud extranjeros de manera temporal por servicios profesionales LA ASAMBLEA NACIONAL DECRETA:
