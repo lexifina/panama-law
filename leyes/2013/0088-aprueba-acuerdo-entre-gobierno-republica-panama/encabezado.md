@@ -1,0 +1,1 @@
+G.O. 27409 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 88 De 30 de octubre de 2013 Por la cual se aprueba el Acuerdo entre el Gobierno de la República de Panamá y el Gobierno de la República Bolivariana de Venezuela en Materia de Servicios Aéreos, hecho en la República Bolivariana de Venezuela, Caracas, el 8 de julio de 2013 LA ASAMBLEA NACIONAL DECRETA:
