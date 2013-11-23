@@ -1,0 +1,1 @@
+G.O. 27420 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 105 De 21 de Noviembre de 2013 Que crea el Programa para la Promoción y Modernización Agropecuaria y Agroindustrial LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
