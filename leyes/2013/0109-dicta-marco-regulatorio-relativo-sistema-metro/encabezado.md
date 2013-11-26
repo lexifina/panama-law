@@ -1,0 +1,1 @@
+G.O. 27421 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 109 De 25 de Noviembre de 2013 Que dicta el marco regulatorio relativo al Sistema Metro de Transporte de Personas LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
