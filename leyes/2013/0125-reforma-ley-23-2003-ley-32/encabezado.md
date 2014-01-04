@@ -1,0 +1,1 @@
+G.O.27446-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 125 De 31de diciembre de 2013 Que reforma la Ley 23 de 2003 y la Ley 32 de 2011, sobre la administración de aeropuertos y aeródromos de Panamá, y deroga artículos del Decreto Ley 1 de 13 de febrero de 2008 LA ASAMBLEA NACIONAL DECRETA:
