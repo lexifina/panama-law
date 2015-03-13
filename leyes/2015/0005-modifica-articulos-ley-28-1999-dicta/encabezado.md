@@ -1,0 +1,1 @@
+LEYS De 12 de marzo de 2015 Que modifica artículos de la Ley 28 de 1999, que dicta la Ley Orgánica del Ministerio de Relaciones Exteriores y establece la Carrera Diplomática y Consular LA ASAMBLEA NACIONAL DECRETA:
