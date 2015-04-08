@@ -1,0 +1,1 @@
+LEY 12 De 7 de abril de 2015 Que modifica artículos de la Ley 13 de 2010 y la Ley 20 de 2013, relativas a la intoxicación masiva con dietilenglicol, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
