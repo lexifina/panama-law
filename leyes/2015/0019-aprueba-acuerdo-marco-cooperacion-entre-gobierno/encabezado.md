@@ -1,0 +1,1 @@
+LEY 19 De 23 de abril de 2015 Por la cual se aprueba el Acuerdo Marco de Cooperación entre el Gobierno de la República de Panamá y el Gobierno de la República de Haití, hecho en Puerto Príncipe, el 18 de febrero de 2014 LA ASAMBLEA NACIONAL DECRETA:
