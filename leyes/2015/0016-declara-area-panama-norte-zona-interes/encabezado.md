@@ -1,0 +1,1 @@
+LEY 16 De 21 de abril de 2015 Que declara el área de Panamá Norte Zona de Interés Ecológico y Turístico y de Protección Etnocultural e Histórica, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo LI Disposiciones Generales
