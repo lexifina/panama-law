@@ -1,0 +1,1 @@
+LEY 23 De 27 de abril de 2015 Que adopta medidas para prevenir el blanqueo de capitales, el financiamiento del terrorismo y el financiamiento de la proliferación de armas de destrucción masiva, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Título I Disposiciones Generales
