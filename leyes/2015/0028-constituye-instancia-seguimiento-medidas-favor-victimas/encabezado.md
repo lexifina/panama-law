@@ -1,0 +1,1 @@
+LEY 28 De 4 de mayo de 2015 Que constituye una instancia para el seguimiento de medidas a favor de las víctimas afectadas en los hechos ocurridos del 6 al 10 de julio de 2010 en el distrito de Changuinola, provincia de Bocas del Toro, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
