@@ -1,0 +1,1 @@
+LEY 48 De 24 de junio de 2015 Por la cual se aprueba el Acuerdo entre el Gobierno de la República de Panamá y el Gobierno de la República de Sudáfrica sobre Cooperación en el Ambito de las Artes y la Cultura, firmado en Pretoria, el 31 de marzo de 2014 LA ASAMBLEA NACIONAL DECRETA:
