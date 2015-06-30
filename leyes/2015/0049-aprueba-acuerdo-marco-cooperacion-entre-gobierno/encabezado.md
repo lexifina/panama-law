@@ -1,0 +1,1 @@
+LEY 49 De 4 de pumas de 2015 Por la cual se aprueba el Acuerdo Marco de Cooperación entre el Gobierno de la República de Panamá y el Cobierno del Reino de Marruecos, hecho en Rabat el 17 de abril de 2014 La LA ASAMBLEA NACIONAL DECRETA:
