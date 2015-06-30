@@ -1,0 +1,1 @@
+LEY 45 De 24 de junio de 2015 Por la cual se aprueba el Convenio de Cooperación Turística entre el Gobierno de la República de Panamá a través de la Autoridad de Turismo de Panamá y el Gobierno de la República de Guatemala a través del Instituto Guatemalteco de Turismo-INGUAT-, suscrito en la ciudad de Panamá, el 27 de agosto de 2014 LA ASAMBLEA NACIONAL DECRETA:
