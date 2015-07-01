@@ -1,0 +1,1 @@
+LEY 52 De 26 de junio de 2015 Que crea el Sistema Nacional de Evaluación y Acreditación para el Mejoramiento de la Calidad de la Educación Superior Universitaria de Panamá, y deroga la Ley 30 de 2006 LA ASAMBLEA NACIONAL DECRETA: , Capítulo LI Creación, Ambito de Aplicación y Definiciones
