@@ -1,0 +1,1 @@
+LEY 55 De 09 de septiembre de 2015 Que adopta el Protocolo de Enmienda del Acuerdo de Marrakech, por el cual se establece la Organización Mundial del Comercio, y el Anexo a dicho Protocolo referente al Acuerdo sobre Facilitación del Comercio LA ASAMBLEA NACIONAL DECRETA:
