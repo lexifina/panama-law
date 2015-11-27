@@ -1,0 +1,1 @@
+LEY 70 De 24 de noviembre de 2015 Que modifica disposiciones de la Ley 10 de 2010, que crea el Benemérito Cuerpo de Bomberos, y artículos de la Ley 19 de 2010, sobre el régimen de organización del Ministerio de Gobierno, y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
