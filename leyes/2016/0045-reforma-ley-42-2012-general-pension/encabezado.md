@@ -1,0 +1,1 @@
+G.O.28140-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 45 De 14 de octubre de 2016 Que reforma la Ley 42 de 2012, General de Pensión Alimenticia, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
