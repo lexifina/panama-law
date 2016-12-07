@@ -1,0 +1,1 @@
+G.O.28172-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 64 De 6 de diciembre de 2016 Que crea la Secretaría Nacional para el Desarrollo de los Afropanameños LA ASAMBLEA NACIONAL DECRETA: Capítulo I Creación y Estructura
