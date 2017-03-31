@@ -1,0 +1,1 @@
+28429-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 81 De 19 de diciembre de 2017 Por la cual se aprueba el Acuerdo por el que se crea la Fundación Internacional UE-ALC, abierto a la firma en Santo Domingo el 25 de octubre de 2016 LA ASAMBLEA NACIONAL DECRETA:
