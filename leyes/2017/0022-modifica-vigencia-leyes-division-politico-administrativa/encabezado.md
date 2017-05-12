@@ -1,0 +1,1 @@
+G.O. 28276-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 22 De 9 de mayo de 2017 Que modifica la vigencia de leyes sobre división político-administrativa en las provincias de Chiriquí, Coclé y Los Santos LA ASAMBLEA NACIONAL DECRETA:
