@@ -1,0 +1,1 @@
+G.O 28285-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 27 De 23 de mayo de 2017 Que crea la licencia de paternidad para los trabajadores de empresas privadas y los servidores públicos LA ASAMBLEA NACIONAL DECRETA:
