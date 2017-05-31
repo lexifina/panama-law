@@ -1,0 +1,1 @@
+G.O 28290‐B ASAMBLEA NACIONAL DE PANAMÁ, REPÚBLICA DE PANAMÁ LEY 39 De 30 de mayo de 2017 Que modifica y adiciona artículos a la Ley 12 de 1998, que desarrolla la Carrera del Servidor Legislativo, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
