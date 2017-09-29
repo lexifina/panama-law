@@ -1,0 +1,1 @@
+G.O. 28376‐A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 61 De 27 de septiembre de 2017 Que reforma la Ley 22 de 2006, que regula la contratación pública, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
