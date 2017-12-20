@@ -1,0 +1,1 @@
+G.O 28429-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 87 De 19 de diciembre de 2017 Por la cual se aprueba la Enmienda del Protocolo de Montreal Relativo a las Sustancias que Agotan la Capa de Ozono, adoptada en Kigali, Rwanda, el 15 de octubre de 2016 LA ASAMBLEA NACIONAL DECRETA:
