@@ -1,0 +1,1 @@
+G.O. 28675-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 66 De 13 de DICIEMBRE de 2018 Que modifica y adiciona artículos a la Ley 41 de 2004, que crea un régimen especial para el establecimiento y operación del Área Económica Especial Panamá-Pacífico, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
