@@ -1,0 +1,1 @@
+G.O. 28641 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 57 De 24 de octubre de 2018 Que reforma la Ley 41 de 2007, que crea el Régimen Especial para el Establecimiento y la Operación de Sedes de Empresas Multinacionales y la Comisión de Sedes de Empresas Multinacionales, y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
