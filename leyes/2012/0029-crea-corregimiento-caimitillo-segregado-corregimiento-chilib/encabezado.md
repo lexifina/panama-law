@@ -1,0 +1,1 @@
+G.O. 27032-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 29 De 10 de mayo de 2012 Que crea el corregimiento Caimitillo, segregado del corregimiento Chilibre, distrito de Panamá, provincia de Panamá LA ASAMBLEA NACIONAL DECRETA:
