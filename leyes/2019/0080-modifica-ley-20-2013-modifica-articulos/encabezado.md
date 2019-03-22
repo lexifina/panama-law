@@ -1,0 +1,1 @@
+G.O. 28737-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 80 De 20 de MARZO de 2019 Que modifica la Ley 20 de 2013, que modifica artículos de la Ley 13 de 2010, que constituye una instancia para el seguimiento de los derechos de las víctimas de la intoxicación masiva con dietilenglicol, y establece una pensión vitalicia especial LA ASAMBLEA NACIONAL DECRETA:
