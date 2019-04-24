@@ -1,0 +1,1 @@
+G.O. 28760-B ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 82 De 18 de abril de 2019 Que modifica la Ley 80 de 2012, que dicta normas de incentivos para el fomento de la actividad turística LA ASAMBLEA NACIONAL DECRETA:
