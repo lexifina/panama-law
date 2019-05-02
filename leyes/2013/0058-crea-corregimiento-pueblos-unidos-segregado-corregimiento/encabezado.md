@@ -1,0 +1,1 @@
+G.O. 27,377 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 58 De 17 de septiembre de 2013 Que crea el corregimiento Pueblos Unidos, segregado del corregimiento El Roble, en el distrito de Aguadulce, provincia de Coclé LA ASAMBLEA NACIONAL DECRETA:
