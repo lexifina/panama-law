@@ -1,0 +1,1 @@
+G.O. 27,377 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 61 De 17 de septiembre de 2013 Que crea el corregimiento El Hato de San Juan de Dios, segregado del corregimiento El Cristo, distrito de Aguadulce, provincia de Coclé LA ASAMBLEA NACIONAL DECRETA:
