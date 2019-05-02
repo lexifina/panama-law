@@ -1,0 +1,19 @@
+# Ley 59 de 2013: QUE CREA EL CORREGIMIENTO VIRGEN DEL CARMEN, SEGREGADO DEL CORREGIMIENTO POCRI, DISTRITO DE AGUADULCE, PROVINCIA DE COCLE.
+
+- Promulgación: Gaceta Oficial No. 27377 de 2013-09-19
+- Fecha de la norma: 2013-09-17
+- Vigencia (fecha de los commits): 2019-05-02 (its own clause: "comenzara a regir el 2 de mayo de 2019. comuniquese y cumplase. proyecto 560 de 2013 aprobado en tercer debate en el palacio justo arosemena, ciudad de panama, a los veinticinco dias del mes de julio")
+- Fuente: Legispan, Asamblea Nacional: <https://legispan.asamblea.gob.pa/norms/8766b8a5-7c52-4f35-89e5-7d106c935757>; PDF: <https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2013/LEY/Administrador%20Legispan_27377_2013_9_19_ASAMBLEA%20NACIONAL_59.pdf> (texto: Legispan extracted text of the publisher PDF)
+- Texto tal como se promulgó.
+
+| Archivo | Disposición |
+| --- | --- |
+| [art-001.md](art-001.md) | Artículo 1. Se crea el corregimiento Virgen del Carmen, segregado del corregimiento Pocrí, en el distrito de A |
+| [art-002.md](art-002.md) | Artículo 2. El artículo 4 de la Ley 58 de 1998 queda así: Artículo 4. El distrito de Aguadulce se divide en si |
+| [art-003.md](art-003.md) | Artículo 3. Las comunidades que conforman el corregimiento Virgen del Carmen son: Camino al Cristo, Perú, Nuev |
+| [art-004.md](art-004.md) | Artículo 4. El Ministerio de Gobierno, la Comisión Nacional de Límites PolíticoAdministrativos, el Ministerio  |
+| [art-005.md](art-005.md) | Artículo 5. El actual representante del corregimiento Pocrí y las autoridades de policía continuarán ejerciend |
+| [art-006.md](art-006.md) | Artículo 6. La presente Ley modifica el artículo 4 de la Ley 58 de 29 de julio de 1998. |
+| [art-007.md](art-007.md) | Artículo 7. Esta Ley comenzará a regir el 2 de mayo de 2019. |
+| [encabezado.md](encabezado.md) | G.O. 27,377 ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 59 De 17 de septiembre de 2013 Que crea el corregimient |
+| [firma.md](firma.md) | COMUNÍQUESE Y CÚMPLASE. Proyecto 560 de 2013 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad d |
