@@ -1,0 +1,1 @@
+G.O. 28875-A ASAMBLEA NACIONAL, REPÚBLICA DE PANAMÁ LEY 97 De 4 de octubre de 2019 Que modifica y adiciona artículos a la Ley 1 de 2001, Sobre Medicamentos y otros Productos para la Salud Humana, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
