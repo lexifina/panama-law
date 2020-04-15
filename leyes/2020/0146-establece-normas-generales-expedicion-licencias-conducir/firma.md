@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 119 de 2019 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veinticinco días del mes de marzo del año dos mil veinte. El Secretario fE' Qu([!.R;anay G. El Presidente, 5 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, /0" DE A81!.IL DE 2020.
