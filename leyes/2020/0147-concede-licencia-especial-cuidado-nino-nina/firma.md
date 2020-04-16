@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 113 de 2019 aprobado en tercer debate en el Palacio .Justo Arosemena, ciudad de Panamá, a los dieciocho días del mes de febrero del año dos mil veinte. El Presidente, La Secretaria General Encargada, 2 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, IS-DE AUIL DE 2020.
