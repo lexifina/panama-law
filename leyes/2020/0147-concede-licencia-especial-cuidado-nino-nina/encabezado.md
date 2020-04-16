@@ -1,0 +1,1 @@
+LEY /'1'1 De i.) de a.t~"/ de 2020 Que concede licencia especial para el cuidado del niño, niña o adolescente con leucemia, cáncer o enfermedad degenerativa en estado grave o terminal LA ASAMBLEA NACIONAL DECRETA:
