@@ -1,0 +1,1 @@
+LEY /5/ ak:I de 2020 Q u e a didona un :Jrtículo a la Ley 59 de 2005, sobre prolección laboral para la s personas con enrermedades crónicn s, inYolucivRS y/o degene r ativas que p roduzcllII discllp8cidad labora l LA ASAMBLEA NACIONAL DECRETA,
