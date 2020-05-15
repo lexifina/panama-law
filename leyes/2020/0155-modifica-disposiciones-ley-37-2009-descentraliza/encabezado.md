@@ -1,0 +1,1 @@
+De I$'de LEY m<Uj" ¡sS" de 2020 Que modifica disposiciones de la Ley 37 de 2009, que descentraliza la Administración Pública, relativas al funcionamiento de los gobiernos locales LA ASAMBLEA NACIONAL DECRETA:
