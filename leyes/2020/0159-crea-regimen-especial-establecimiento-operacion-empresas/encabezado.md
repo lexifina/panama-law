@@ -1,0 +1,1 @@
+LEY /51 De ~I de tl ~de 2020 Que crea el Régimen Especial para el Establecimiento y la Operación de Empresas Multinacionales para la Prestación de Servicios Relacionados con la Manufactura LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Creación, Aplicación y Definiciones
