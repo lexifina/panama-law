@@ -1,0 +1,1 @@
+De I LEY. ! ~O de~fnuJe 2020 Que modifica la Ley 99 de 2019, relativa a la amnistía tributaria para el pago de tributos y al Código de Procedimiento Tributario, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
