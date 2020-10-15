@@ -1,0 +1,1 @@
+LEY 0-0 De /, de Oc./u6,u-de 2020 Por la cual se aprueba la Convención Multilateral para Aplic:,n las l\oledidas Relacionadas con los Tratados Fiscales para Prevenir la Erosión de las Bases Imponibles y el Traslado de Beneficios, hecha en París, el 24 de noviembre de 2016, firmada por Panamá el 24 de enero de 2U18 LA ASAMBLEA NACIONAL DECRETA:
