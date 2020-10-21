@@ -1,0 +1,1 @@
+!-Ey /(p9 De l;r de a.A<lJilL de 2020 Que establece el marro jurídico para el control y la prevención de la tuberculosis en la República de Panamá LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
