@@ -1,0 +1,1 @@
+LEY / '1-3 DeóJde~de2020 Por la cual se aprueba el Acuerdo de Cooperación entre la República de Panamá y la Soberana Orden Militar y Hospitalaria de San Juan de Jerusalén de Rodas y Malta, firmado en la ciudad de Panamá, el 28 de enero de 2019 LA ASAMBLEA NACIONAL DECRETA:
