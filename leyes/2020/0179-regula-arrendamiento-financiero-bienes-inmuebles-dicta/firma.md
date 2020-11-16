@@ -1,0 +1,1 @@
+COMUNIQUESE y CUMPLASE: :fi( _ _ Proyecto 476 de 2020 aprobado en tercer deba e en el Palacio Justo Arosemena, ciudad de Panamá, a los veintiocho días del mes de octubre-del año dos mil veinte. El Secretario Gel~l Qur!/;;anay G. 19 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, If1l D~DE 2020.
