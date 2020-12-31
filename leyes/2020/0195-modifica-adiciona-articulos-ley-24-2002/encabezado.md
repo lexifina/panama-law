@@ -1,0 +1,1 @@
+-- LEY /9~ DeJ I de ¿'"<.c '-ji.{ ¡'~de 2020 Que modifica y adiciona artículos a la Ley 24 de 2002, que regula el servicio de información sobre el historial de crédito de los consumidores o clientes LA ASAMBLEA NACIONAL DECRETA:
