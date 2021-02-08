@@ -1,0 +1,1 @@
+LEY De 8 de -;.h-..u.o 1'14> de 2021 Que crea el Régimen Especial para el Establecimiento de Empresas Operadoras y Desarrolladoras de Agroparques y dieta disposiciones para su funcionamiento LA ASAMBLEA NACIONAL DECRETA: Capítulo I Creación y Definiciones
