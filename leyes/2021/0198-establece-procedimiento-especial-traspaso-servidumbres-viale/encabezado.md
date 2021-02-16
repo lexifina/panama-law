@@ -1,0 +1,1 @@
+LEY /1 g De lb de FJgf<l-,-o de 2021 Que establece un procedimiento especial para el traspaso de servidumbres viales de urbanizaciones, lotificaciones y parcelaciones que no han sido traspasadas al Estado LA ASAMBLEA NACIONAL DECRETA:
