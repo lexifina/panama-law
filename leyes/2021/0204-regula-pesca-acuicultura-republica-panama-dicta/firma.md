@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 131 de 2019 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veintiocho días del mes de enero del año dos mil veintiuno. El Presidente, EIS(f¿G~ Quibian IJ'. Panay G. 42 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE P ANAMÁ, I~ DE ~ DE 2021.
