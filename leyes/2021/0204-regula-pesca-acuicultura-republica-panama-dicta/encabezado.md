@@ -1,0 +1,1 @@
+De ¡tJ de LEY ;0<1 ¡YJJ)¡ 1J de 2021 Que regula la pesca y la acuicultura en la República de Panamá y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Título 1 Fundamentos Rectores Capítulo 1 Ámbito de Aplicación
