@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 250 de 2019 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veintiséis días del mes de abril del año dos mil veintiuno. El Presidente, 3 Powered by TCPDF (www.tcpdf.org) ÓRCiANO EJECUTIVU NACIONAL. PRESIDENCIA OE LA REl' lÍ BLlCA PANAMÁ. RI~I'ÚBLlCA DE PANAMÁ. z...1 DE S'<.J"u1 é) DE 2021.
