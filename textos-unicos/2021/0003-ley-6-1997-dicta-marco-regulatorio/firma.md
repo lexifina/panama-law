@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Texto Único de la Ley 6 de 3 de febrero de 1997 ordenado por el artículo 8 de Ley 194 de 31 de diciembre de 2020, que subroga el Texto Único ordenado por el artículo 9 de la Ley 58 de 30 de mayo de 2011, que regirá desde su publicación en la Gaceta Oficial. Ei Presidente, cº":lL:fl~ 54 Powered by TCPDF (www.tcpdf.org)
