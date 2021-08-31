@@ -1,0 +1,1 @@
+LEl-2-::'5' Dc2~dc ~ de 2021 Que modifica y adiciona artículos a la Ley 74 de 2017, Sobre movilidad de ciclismo en la República de Panamá LA ASAMBLEA NACIONAL DECRETA: Artículo lo El artículo I de la Ley 74 de 2017 queda así:
