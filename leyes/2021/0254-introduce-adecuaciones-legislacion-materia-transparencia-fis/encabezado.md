@@ -1,0 +1,1 @@
+LEY ZS-l! De 7/ de ~f)vlt:,N¿L t. de 2021 Que introduce adecuaciones a la legislación en materia de transparencia fiscal internacional y de prevención de blanqueo de capitales, el financiamiento del terrorismo y el financiamiento de la proliferación de armas de destrucción masiva LA ASAMBLEA NACIONAL DECRETA:
