@@ -1,0 +1,1 @@
+LEY z,S5 De 1:; de ~O,)Ita..-6L(l de 2021 Que modifica la Ley 94 de 2019, que modifica la Ley 3 de 1985, que establece un régimen de intereses preferenciales en ciertos préstamos hipotecarios, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
