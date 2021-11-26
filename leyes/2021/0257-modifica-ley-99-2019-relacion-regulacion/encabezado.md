@@ -1,0 +1,1 @@
+LEY ~S~ De Úde P6rJle~6 .. ~ de 2021 Que modifica la Ley 99 de 2019, en relación con la regulación tributaria para el pago de tributos y al Código de Procedimiento Tributario, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
