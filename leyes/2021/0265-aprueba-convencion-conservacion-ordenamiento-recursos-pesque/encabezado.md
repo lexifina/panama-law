@@ -1,0 +1,1 @@
+LEY zCf' DeZ1'de d<.~k de 2021 Por la cual se aprueba la Convención sobre la Conservación y Ordenamiento de los Recursos Pesqueros en Alta Mar en el Océano Pacífico Sur, hecha en Auckland, el14 de noviembre de 2009 LA ASAMBLEA NACIONAL DECRETA:
