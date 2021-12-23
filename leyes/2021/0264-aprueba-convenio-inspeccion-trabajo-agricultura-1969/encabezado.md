@@ -1,0 +1,1 @@
+LEY 2(;, r De Z3 de di'~'IlYIIJLJl de 2021 Por la cual se aprueba el Convenio sobre la Inspección del Trabajo (Agricultura), 1969, (núm. 129), adoptado por la Conferencia General de la Organización Internacional del Trabajo, en Ginebra, el 25 de junio de 1969 LA ASAMBLEA NACIONAL DECRETA:
