@@ -1,0 +1,1 @@
+LEY Z ¿;, t:;, De z3 de ~~ de 2021 Que regula el cabotaje y las actividades de comercio interior en las aguas jurisdiccionales de la República de Panamá y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
