@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 212 de 2019 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los seis días del mes de octubre del año dos mil veintiuno. El Secrelario l ' Qrl!!!; Panay G. 3 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPlJ BUCA DE PANAMÁ, ~ DE !>1C,LEMBté' DE 2021. Presidente d
