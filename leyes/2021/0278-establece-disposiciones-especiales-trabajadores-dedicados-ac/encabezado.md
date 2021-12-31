@@ -1,0 +1,1 @@
+LEY 2:;1" De Ji) de ~erJ, ·k de 2021 Que establece disposiciones especiales para los trabajadores dedicados a la actividad o industria del cultivo, cosecha, empacadora y comercialización del banano LA ASAMBLEA NACIONAL DECRETA:
