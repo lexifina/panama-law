@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 541 de 2021 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veintisiete días del mes de julio del año dos mil veintiuno. , r El Presidente, CriQk~sqL~~M~y.J r > 13 _444 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDhNCIA DE LA REPÚBLiCA PANAMÁ, REPÚBLICA DE PANAMÁ, 2"1 DE C(r; osrO DE 2021.
