@@ -1,0 +1,1 @@
+LEY De2,l{de ~ z.3.3 de 2021 Que crea la Carrera de Protección Civil y modifica y adiciona artículos a la Ley 7 de 2005, que reorganiza el Sistema Nacional de Protección Civil LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Disposiciones Generales
