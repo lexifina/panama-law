@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 582 de 2021 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los diecinueve días del mes de enero del año dos mil veintidós. El Secretario [, Q~anaYG. El Presidente, 50 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIIJ)EljCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, /11 DE~';"-DE 2022. Ministro de
