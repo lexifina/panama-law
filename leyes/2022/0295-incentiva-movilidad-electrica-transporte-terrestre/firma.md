@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 162 de 2019 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veinticuatro días del mes de febrero del año dos mil veintidós. El Presidente, El¡ GFt Quibián T . Panay G. 6 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, 2.5" DE A é ¿I L DE 2022.
