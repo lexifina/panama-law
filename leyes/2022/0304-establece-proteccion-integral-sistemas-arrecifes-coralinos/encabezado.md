@@ -1,0 +1,1 @@
+LEY 30~ De 31 de r>1~ de 2022 Que establece la protección integral de los sistemas de arrecifes coralinos, ecosistemas y especies asociados en Panamá LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Disposiciones Generales
