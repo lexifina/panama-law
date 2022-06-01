@@ -1,0 +1,1 @@
+De1 de LEY c.3()171~D de 2022 Por la cual se aprueba el Acuerdo entre la República de Panamá y el Reino de los Países Bajos sobre Asistencia Administrativa Mutua en Asuntos Aduaneros, celebrado en Panamá, el 28 de abril de 2021 LA ASAMBLEA NACIONAL DECRETA:
