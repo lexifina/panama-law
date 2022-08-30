@@ -1,0 +1,1 @@
+LEY 322 De 30 de agocts de 2022 Que declara de interés nacional la atención médica, investigación y capacitación profesional en la detección temprana, diagnóstico y tratamiento integral de la psoriasis LA ASAMBLEA NACIONAL DECRETA:
