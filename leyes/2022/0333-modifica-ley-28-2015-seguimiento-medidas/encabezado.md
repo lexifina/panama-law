@@ -1,0 +1,1 @@
+LEY 333 De Zt. de ~ de 2022 Que modifica la Ley 28 de 2015, sobre el seguimiento de medidas a favor de las víctimas afectadas en los hechos ocurridos del 6 altO de julio de 2010 en el distrito de Changuinola, provincia de Bocas del Toro, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
