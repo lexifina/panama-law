@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 846 de 2022 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los diez días del mes de octubre del año dos mil veintidós. El Presidente, Cri~a{Jf 3 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, 2'1 DE ()C1f..; /!J ~E.. DE 2022.
