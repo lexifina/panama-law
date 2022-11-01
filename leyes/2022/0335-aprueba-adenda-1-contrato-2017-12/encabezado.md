@@ -1,0 +1,1 @@
+De I LEY .335 dc~~ de 2022 Que aprueba la Adenda No.1 al Contrato A-2017-12 de 17 de mayo de 2013, suscrito entre EL ESTADO Y la sociedad PANAMA CANAL COLON PORT, INe., (hoy PANAMA COLON CONTAINER PORT, INe.), aprobado mediante Ley 43 de 18 de junio de 2013 LA ASAMBLEA NACIONAL DECRETA:
