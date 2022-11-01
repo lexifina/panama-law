@@ -1,0 +1,1 @@
+De 1 LEY 33'-./ de.~ de2022 Que aprueba la Adenda No.1 al Contrato A-2019-12 de 21 de mayo de 2013, suscrito entre EL ESTADO y la sociedad UNITED CROWN CONSTRUCTION, INC., aprobado mediante Ley 42 de 18 de junio de 2013 LA ASAMBLEA NACIONAL DECRETA:
