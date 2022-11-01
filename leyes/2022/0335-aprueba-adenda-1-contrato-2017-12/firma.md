@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 913 de 2022 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veinticuatro días del mes de octubre del año dos mil veintidós. El Secretario [, Qu~panaYG. 12 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, j DE AJOUIENS¿.I? DE 2022. CORTIZO COHEN
