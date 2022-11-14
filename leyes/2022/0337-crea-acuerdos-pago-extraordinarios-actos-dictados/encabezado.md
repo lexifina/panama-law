@@ -1,0 +1,1 @@
+LEY 337 De /Y/ de v0u/2m bee de 2022 Que crea los Acuerdos de Pago Extraordinarios en actos dictados por la Dirección General de Ingresos como medida temporal para dinamizar la recaudación, modifica artículos de la Ley 76 de 2019, que aprueba el Código de Procedimiento Tributario, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
