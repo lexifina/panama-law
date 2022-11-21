@@ -1,0 +1,1 @@
+LEY ..31¡12. De 2. l de tJdlllE/WSf.l, de 2022 Por la cual se aprueba el Acuerdo de Asociación Estratégica entre la República de Panamá y los Estados Unidos Mexicanos, firmado en la ciudad de México, el 23 de julio de 2021 LA ASAMBLEA NACIONAL DECRETA:
