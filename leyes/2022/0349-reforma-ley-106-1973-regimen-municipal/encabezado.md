@@ -1,0 +1,1 @@
+LEY'3'{q De J4 de J.icit.m J,'-e de 2022 Que reforma la Ley 106 de 1973, Sobre Régimen Municipal, y dicta otras disposiciones, respecto a las contrataciones menores en los municipios, juntas comunales y consejos provinciales y comarcales LA ASAMBLEA NACIONAL DECRETA:
