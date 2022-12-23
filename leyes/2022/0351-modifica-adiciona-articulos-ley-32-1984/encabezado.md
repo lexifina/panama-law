@@ -1,0 +1,1 @@
+· LEY..351 De 22. de di c,; t..tNt'" de 2022 Que modifica y adiciona artículos a la Ley 32 de 1984, Orgánica de la Contraloría General de la República, y modifica la Ley 67 de 2008, que desarrolla la Jurisdicción de Cuentas LA ASAMBLEA NACIONAL DECRETA:
