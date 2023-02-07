@@ -1,0 +1,1 @@
+LEY 3' t¡ De 1-de~ de 2023 Que crea el Programa de Voluntariado Empresarial para el Mejoramiento de la Formación Estudiantil y Apoyo a la Infraestructura Educativa a nivel nacional LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Disposiciones Generales
