@@ -1,0 +1,1 @@
+De ~ de'. /) ~f"Y_~(~ ~ ~de2023 Que modifica y adiciona artículos a la Ley 47 de 2012, que declara el Día del Canto de la Décima Panameña, del Poeta, del Trovador y de los Artistas relacionados con esta, y reconoce la mejoranera como instrumento tradicional en las manifestaciones folclóricas panameñas LA ASAMBLEA NACIONAL DECRETA:
