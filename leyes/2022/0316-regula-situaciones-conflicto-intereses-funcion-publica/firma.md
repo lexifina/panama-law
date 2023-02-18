@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÍTMPLASE. Proyecto 329 de 2019 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los dos días del mes de agosto del· año dos mil veintidós. El¡;~W' Quibián T. Panay G. 10 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, / F DE ¡tJ ~{).s lO DE 2022. ,..
