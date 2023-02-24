@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 471 de 2020 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veinticinco días del mes de octubre del año dos mil veíntiuno. El Presidente, El Secretario General, Q&t,.~ 6 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ. REPÚBLICA DE PANAMÁ. 2."¡ DE ~~cJV DE 2022.
