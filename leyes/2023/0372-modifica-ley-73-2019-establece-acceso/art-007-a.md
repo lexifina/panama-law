@@ -1,0 +1,1 @@
+Artículo 7-A. La institución, empresa o vehículo que cuente con un monitor dcsfibrilador podrá utilizarlo para suplantar al desfibrilador externo automático, siempre que cuente con personal de salud capacitado para su uso.
