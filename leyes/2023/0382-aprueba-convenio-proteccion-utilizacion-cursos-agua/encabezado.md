@@ -1,0 +1,1 @@
+De bde de 2023 Por la cual se aprueba el Convenio sobre la Protección y Utilización de los Cursos de Agua Transfronterizos y de los Lagos Internacionales en su forma enmendada, adoptado en Helsinki, el 17 de marzo de 1992 LA ASAMBLEA NACIONAL DECRETA:
