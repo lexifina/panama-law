@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. --- --· Proyecto 958 de 2023 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veinticinco días del mes de abril del año dos mil veintitrés. El Presidente, El Secretario ral, Qucftt. Panay G. 18 ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICADEPANAMÁ, b DE ~ DE 2023. Powered by TCPDF (www.tcpdf.org)
