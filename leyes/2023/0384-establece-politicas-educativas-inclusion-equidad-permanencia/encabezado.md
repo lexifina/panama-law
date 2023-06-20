@@ -1,0 +1,1 @@
+LEY .3Rf De J't de ~ de 2023 Que establece políticas educativas de inclusión, equidad y permanencia para la diversidad de estudiantes, asociadas o no a una discapacidad, en todos los centros educativos del país LA ASAMBLEA NACIONAL DECRETA:
