@@ -1,0 +1,1 @@
+LEY 09.3 De3t> de ~ de 2023 Por la cual se aprueba el Tratado de Amistad y Cooperación en el Sudeste Asiático, hecho en Denpasar (Bali), Indonesia, el 24 de febrero de 1976 y sus Protocolos LA ASAMBLEA NACIONAL DECRETA:
