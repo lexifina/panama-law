@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 1052 de 2023 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los veintidós días del mes de agosto del año dos mil veintitrés. El Presidente, Jaime E.J.as Centella 8 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA PANAMÁ, REPÚBLICA DE PANAMÁ, 3 O DE /9 r;.orSrD DE 2023.
