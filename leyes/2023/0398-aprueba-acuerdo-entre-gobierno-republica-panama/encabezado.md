@@ -1,0 +1,1 @@
+LEY 39,!' De /J de ~Lu-de 2023 Por la cual se aprueba el Acuerdo entre el Gobierno de la República de Panamá y el Gobierno de la República del Ecuador sobre Servicios Aéreos, firmado en la ciudad de Panamá en fecha del 20 de abril de 2022 LA ASAMBLEA NACIONAL DECRETA:
