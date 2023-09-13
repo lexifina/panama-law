@@ -1,0 +1,1 @@
+LEY 395 De/3 de 20v%,.,,re de 2023 Por la cual se aprueba el Acuerdo Marco sobre el Establecimiento de la Alianza Solar Internacional (ISA), hecho en la ciudad de Marrakech, el 15 de noviembre de 2016, firmado por Panamá el 24 de agosto de 2022 LA ASAMBLEA NACIONAL DECRETA:
