@@ -1,0 +1,1 @@
+LEY L/Oó¡ De q de tJ..~ de 2023 Que adopta el Código Procesal Civil de la República de Panamá LA ASAMBLEA NACIONAL DECRETA: Artículo Único. Se adopta el Código Procesal Civil de la República de Panamá, cuyo texto es el siguiente: LIBRO PRIMERO Disposiciones Generales Título Preliminar Normas Fundamentales
