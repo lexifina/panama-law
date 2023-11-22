@@ -1,0 +1,1 @@
+LEY '71'/3 Dez/de ;JDUleh'/b.(.1¿ de 2023 Que declara las razas bovinas criollas de la República de Panamá como parte de su patrimonio genético y cultural nacional, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
