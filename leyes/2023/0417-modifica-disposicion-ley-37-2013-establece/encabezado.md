@@ -1,0 +1,1 @@
+LEY J./ 1'1 De ~t de D;C-i(Lmhrq.. de 2023 Que modifica una disposición de la Ley 37 de 2013, Que establece el régimen de incentivos para el fomento de la construcción, operación y mantenimiento de centrales y/o instalaciones solares LA ASAMBLEA NACIONAL DECRETA:
