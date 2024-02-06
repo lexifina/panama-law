@@ -1,0 +1,1 @@
+LEY "'"12 / De C de~ de2024 Que promueve la investigación, desarrollo, producción y comercialización de sueros antiponzoñosos, antivenenos y otros antídotos en la República de Panamá LA ASAMBLEA NACIONAL DECRETA:
