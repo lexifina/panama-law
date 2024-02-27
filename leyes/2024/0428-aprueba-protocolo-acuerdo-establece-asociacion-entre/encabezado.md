@@ -1,0 +1,1 @@
+LEY </Z.JY De23 de ·f ~ de 2024 Por la cual se aprueba el Protocolo del Acuerdo por el que se establece una Asociación entre Centroamérica, por un lado, y la Unión Europea y sus Estados Miembros, por otro, para tener en cuenta la adhesión de la República de Croacia a la Unión Europea LA ASAMBLEA NACIONAL DECRETA:
