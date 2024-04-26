@@ -1,0 +1,1 @@
+L~Y ~30 De 26 de ~ de 2024 Que crea la Dirección Nacional de Control de Alimentos y Vigilancia Veterinaria, y dicta otras. disposiciones LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones Generales
