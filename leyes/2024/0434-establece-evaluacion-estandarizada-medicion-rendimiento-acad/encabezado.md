@@ -1,0 +1,1 @@
+De 1.3 de t/t3J/ de 2024 Que establece la evaluación estandarizada para la medición del rendimiento académico de los estudiantes de educación básica general y media de los centros educativos LA ASAMBLEA NACIONAL DECRETA:
