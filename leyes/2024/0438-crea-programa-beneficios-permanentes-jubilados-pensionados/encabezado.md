@@ -1,0 +1,1 @@
+LEY 1/dJV DeJt.jde ~J de2024 Que crea el Programa de Beneficios Permanentes para los Jubilados y Pensionados del Régimen de Invalidez, Vejez y Muerte y de Riesgos Profesionales de la Caja de Seguro Social y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
