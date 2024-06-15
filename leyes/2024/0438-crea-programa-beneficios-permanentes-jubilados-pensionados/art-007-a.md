@@ -1,0 +1,1 @@
+Artículo 7-A. El impuesto selectivo al consumo para las bebidas alcohólicas de que trata esta Ley será de seis centésimos y medio (B/.O.065) por cada grado de contenido de alcohol por litro de bebida.
