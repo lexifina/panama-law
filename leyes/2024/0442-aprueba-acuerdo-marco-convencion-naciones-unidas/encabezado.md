@@ -1,0 +1,1 @@
+LEY/'-Il/ L De 3 O de;Pf~~ de 2024 Porla cual se aprueba el Acuerdo en el Marco de la Convención de las Naciones Unidas sobre el Derecho del Mar Relativo a la Conservación y el Uso Sostenible de la Diversidad Biológica Marina de las Zonas Situadas Fuera de la Jurisdicción Nacional, adoptado en Nueva York, el 19 de junio de 2023 LA ASAMBLEA NACIONAL DECRETA:
