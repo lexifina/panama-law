@@ -1,0 +1,1 @@
+LEY 114 De If de ~~ de 2024 Por la cual se aprueba el Convenio de Extradición entre el Gobierno de la República de Panamá y el Gobierno de la República Francesa, hecho en Panamá el 11 de julio de 2023 LA ASAMBLEA NACIONAL DECRETA:
