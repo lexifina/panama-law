@@ -1,0 +1,1 @@
+LEYJ/«5 De..tf de Ot1~ de 2024 Que reforma la Ley 34 de 2008, de Responsabilidad Social Fiscal, y la Ley 38 de 2012, sobre el Fondo de Ahorro de Panamá, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
