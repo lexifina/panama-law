@@ -1,0 +1,1 @@
+LEY ¿¡¿¡::¡ De.JO de 00 tvlrTe de 2024 Por la cual se aprueba el Tratado de Asistencia Legal Mutua en Materia Penal entre la República de Panamá y la Confederación Suiza, hecho en Panamá el día 3 de marzo de 2023 LA ASAMBLEA NACIONAL DECRETA:
