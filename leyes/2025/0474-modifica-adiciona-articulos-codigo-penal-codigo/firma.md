@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 49 de 2024 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los treinta días del mes de abril del año dos mil veinticinco. La Presidenta, El Secretarío General, 3 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA DE PANAMÁ, REPÚBLICADEPANAMÁ, 2.<f-DE Ju!JfO DE 2025. ALVO DE GRACIA
