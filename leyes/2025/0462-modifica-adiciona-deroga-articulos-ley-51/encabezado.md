@@ -1,0 +1,1 @@
+LEY q (;;2 De/f de -"JN( ct y zode 2025 Que modifica, adiciona y deroga artículos de la Ley 51 de 2005, que reforma la Ley Orgánica de la Caja de Seguro Social, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
