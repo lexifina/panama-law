@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. JUAN MANUEL URRIOLA Secretario Nacional de Energía Powered by TCPDF (www.tcpdf.org) Gaceta Oficial Digital Para verificar la autenticidad de una representación impresa del mismo, ingrese el código en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO67EDA7C292FE1
