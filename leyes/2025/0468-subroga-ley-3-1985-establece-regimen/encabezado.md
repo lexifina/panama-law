@@ -1,0 +1,1 @@
+De L'lde LEY /Jé3 a-b r, / de2o25 eue subroga la Ley 3 de 1985, que estabXece un régimen de intereses preferenciales en ciertos préstamos hipotecarios, y dicta otras disposiciones LA ASAMBLE,A NACIONAL DECRETA: Capítulo I Disposiciones Generales
