@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 215 de 2025 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los treinta días del mes de abril del año dos mil veinticinco. La Presidenta, El Secretario General, 9 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA DE PANAMÁ, REPÚBLICA DE PANAMÁ, Ctf DE --'l,A ({yt? DE 2025.
