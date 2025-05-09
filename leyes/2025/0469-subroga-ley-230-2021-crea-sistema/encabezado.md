@@ -1,0 +1,1 @@
+LEY 409 De(~ de de 2025 Que subroga la Ley 230 de 2021, que crea el Sistema Nacional de Alerta AMBER para la ubicación rápida y expedita ante la desaparición o sustracción de personas menores de edad LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Disposiciones Generales
