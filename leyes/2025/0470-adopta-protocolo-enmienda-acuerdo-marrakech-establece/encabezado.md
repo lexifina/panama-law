@@ -1,0 +1,1 @@
+LEY /fl 0 De ;l9de de 2025 Que adopta el Protocolo de Enmienda del Acuerdo de Marrakech, por el cual se establece la Organización Mundial del Comercio y el Anexo a dicho Protocolo referente al Acuerdo sobre Subvenciones a la Pesca LA ASAMBLEA NACIONAL DECRETA:
