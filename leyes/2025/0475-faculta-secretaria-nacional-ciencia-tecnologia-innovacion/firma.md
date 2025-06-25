@@ -1,0 +1,1 @@
+COMUNÍQUESE Y CÚMPLASE. Proyecto 182 de 2024 aprobado en tercer debate en el Palacio Justo Arosemena, ciudad de Panamá, a los treinta días del mes de abril del año dos mil veinticinco. El Secretario General, 5 Powered by TCPDF (www.tcpdf.org) ÓRGANO EJECUTIVO NACIONAL. PRESIDENCIA DE LA REPÚBLICA DE PANAMÁ, REPÚBLICADEPANAMÁ, 25" DE S¡J¡¡)Je; DE 2025.
