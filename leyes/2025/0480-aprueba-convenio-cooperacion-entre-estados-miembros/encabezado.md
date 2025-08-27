@@ -1,0 +1,1 @@
+LEY .cJ80 De 2.rP de a~ de 2025 Por la cual se aprueba el Convenio de Cooperación entre los Estados Miembros de la Conferencia de Ministros de Justicia de los Países Iberoamericanos en Materia de Equipos Conjuntos de Investigación, firmado en Viña del Mar, Chile, el día 5 de abril de 2013 LA ASAMBLEA NACIONAL DECRETA:
