@@ -1,0 +1,1 @@
+De .q LEY 13~ de ~ tbvu ~ de 2025 Que modifica artículos de la Ley 468 de 2025, que subroga la Ley 3 de 1985, que establece un régimen de intereses preferenciales en ciertos préstamos hipotecarios LA ASAMBLEA NACIONAL DECRETA:
