@@ -1,0 +1,1 @@
+LEY 4 'iff5 De q de oe,lvbre de 2025 Que adiciona capítulos a la Ley 16 de 1995, que reorganiza el Instituto Nacional de Deportes, relativos al Programa de Alto Rendimiento Deportivo y de Medicina Aplicada al Deporte LA ASAMBLEA NACIONAL DECRETA:
