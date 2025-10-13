@@ -1,0 +1,1 @@
+LEY 48"Cj De)} de vc.-fv6ve de 2025 Por la cual se aprueba el Acuerdo de Complementación Económica N° 76 entre los Estados Partes del Mercado Común del Sur (MERCOSUR) signatarios del Tratado de Asunción y la República de Panamá, suscrito en la ciudad de Montevideo, el 6 de diciembre de 2024 LA ASAMBLEA NACIONAL DECRETA:
