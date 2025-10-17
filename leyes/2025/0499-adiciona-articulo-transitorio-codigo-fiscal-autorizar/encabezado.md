@@ -1,0 +1,1 @@
+LEY t./ 99 De/1de-~ de2025 Que adiciona un artículo transitorio al Código Fiscal para autorizar la acuñación de monedas conmemorativas para la Asociación Pro Obras de Beneficencia LA ASAMBLEA NACIONAL DECRETA:
