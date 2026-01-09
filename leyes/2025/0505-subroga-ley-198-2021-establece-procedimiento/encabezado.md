@@ -1,0 +1,1 @@
+LEY y-o_s' De 'JI de Ji e i tt.. """ ,Ye-de 2025 Que subroga la Ley 198 de 2021, que establece el procedimiento para el traspaso a la nación de la servidumbre pública de las urbanizaciones, lotificaciones y parcelaciones, y dicta otra disposición LA ASAMBLEA NACIONAL DECRETA:
