@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO69A08E0C2DFEE 11 ~ ~ . LEY.soCJ Oees'de ~ de 2026 Que adiciona un capitulo a la Ley 16 de 1995, que reorganiza ellllstiluto Nacional de Deportes, y dicta otras disposiciones LA ASAMBLEA NACIONAL DECRETA:
