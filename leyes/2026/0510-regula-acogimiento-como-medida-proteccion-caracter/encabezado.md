@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO69A7613858466 LEY 6f[) De0 de m<>.e z." de 2026 Que regula el acogimiento como medida de protección de carácter temporal LA ASAMBLEA NACIONAL DECRETA: Capítulo 1 Disposiciones Generales
