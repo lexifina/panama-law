@@ -1,0 +1,1 @@
+De2'2..de LEY SJ3 abll-j L de 2026 Que establece la utilización de productos reciclados de neumáticos fuera de uso en las mezclas asfálticas para la superficie de rodadura y los reciclados de pavimentos asfálticos en las mezclas asfálticas y bases estabilizadas en la red vial LA ASAMBLEA NACIONAL DECRETA:
