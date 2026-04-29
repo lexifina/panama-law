@@ -1,0 +1,1 @@
+LEY 5/1 Dc2lcíc o6u/ de 2026 Que modifica y adiciona artículos a la Ley \36 de 2013, para incluir la zona de amortiguamiento del Conjunto Monumental Histórico del Casco Antiguo de la ciudad de Panamá y el Conjunto Monumental Histórico del Casco Anti~tJo de la ciudad de Colón LA ASAMBLEA NACIONAL DECRETA:
