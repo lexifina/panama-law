@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO6A064A472AA78 Que permite la opción de sustItuir bebidas azucaradas por agua en combos de comidas rápidas en la República de Panamá LA ASAMBLEA NACIONAL DECRETA:
