@@ -1,0 +1,1 @@
+LEY 926 DeJ( de 2a%zr de2o26 Que modifica y adiciona artículos al Código Fiscal relativos al impuesto sobre la renta y a la sustancia económica para determinadas rentas pasivas de fuente extranjera LA ASAMBLEA NACIONAL DECRETA:
