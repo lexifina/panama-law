@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO6A3595AA18467 LEY 53" De Itoe ~ de 2026 Que modifica un artículo de la Ley 99 de 1998, pua denominar Ganayala a la comarca Kuoa Yala, y dieta otra disposición LA ASAMBLEA NACIONAL DECRETA:
