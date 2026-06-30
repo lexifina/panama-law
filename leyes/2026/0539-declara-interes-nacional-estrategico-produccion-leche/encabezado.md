@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO6A440F32D1BD0 LEY !J-39 DeJO de ~ de2026 Que declara de interés nacional y estratégico la producción de leche en la República de Panamá y establece medidas para su protección y fomento LA ASAMBLEA NACIONAL DECRETA:
