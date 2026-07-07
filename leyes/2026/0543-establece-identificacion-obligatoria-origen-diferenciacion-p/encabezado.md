@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO6A4D477D70BA6 LEY y<!j Deo7de ~~J de 2026 Que establece la identificación obligatoria del origen y la diferenciación de productos alimenticios originales. sucedáneos e imitaciones en Panamá LA ASAMBLEA NACIONAL DECRETA:
