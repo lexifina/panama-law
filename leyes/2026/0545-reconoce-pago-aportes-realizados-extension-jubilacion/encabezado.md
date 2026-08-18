@@ -1,0 +1,1 @@
+LEY o4'ó ~de de 2026 Que reconoce el pago de los aportes realizados, por extensión de jubilación, a los educadores jubilados de las promociones de 1972 y 1973 certificados por la Caja de Seguro Social LA ASAMBLEA NACIONAL DECRETA:
