@@ -1,0 +1,1 @@
+Gaceta Oficial Digital Para verificar la autenticidad de una representación en el sitio web www.gacetaoficial.gob.pa/validar-gaceta GO6AA2DDE6843E2 o, LEY 6.5'0 De I de~ de 2026 Que declara el mes de agosto Mes de la Conmemoración, Reconocimiento y Exaltación de los Pueblos Originarios de la República de Panamá LA ASAMBLEA NACIONAL DECRETA:
