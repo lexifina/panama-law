@@ -1,0 +1,1 @@
+LEY I57 oe 1/ ae úuAtl ¡"zoza Que regula el uso y operación de aeronaves no tripuladas en la actividad agropecuaria en la República de Panamá LA ASAMBLEA NACIONAL DECRETA: Capítulo I Disposiciones (lenerales
