@@ -333,5 +333,3 @@ CP · 1 versions, from 2004-11-15 (latest in force: 2004-11-15) · <https://asam
 | Artículo 327 | [art-327.md](art-327.md) | 0 |  |
 | Artículo 328 | [art-328.md](art-328.md) | 0 |  |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
-
-- `notes.json`: provisions spent by their own terms (Artículo 327, numerales 2, 4 first sentence, 5 and 7), each with the official record that confirms the event or date.
