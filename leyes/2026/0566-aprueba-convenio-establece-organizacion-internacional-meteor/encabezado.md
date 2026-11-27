@@ -1,0 +1,1 @@
+tav 5ÓA oe Z? de ñ¡orcrnt¿¿, de2o26 Por la cual se aprueba el Convenio por el que se establece una Organización Internacional de Metrología Legal, firmado en París, el l2 de octubre de 1955, modificado en 1968 LAASAMBLEA NACIONAL DECRETA:
