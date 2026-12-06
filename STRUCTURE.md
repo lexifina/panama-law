@@ -18,14 +18,15 @@ norma sin artículos queda en `texto.md`. Ninguna carpeta tiene más de 1.000 en
 
 Each norm is one commit, as promulgated, dated 12:00 America/Panama on the day it took effect, repeated in its
 `In-force:` trailer; `In-force-basis:` quotes the norm's own entry-into-force clause, counted from its promulgation in
-the Gaceta Oficial (`Published:`). Norms with no such clause, or one that cannot be dated, are held, not guessed.
+the Gaceta Oficial (`Published:`). A norm with no such clause takes effect on its promulgation, the default rule of the Constitution (art. 173: "Toda Ley será promulgada dentro de los seis días hábiles que siguen al de su sanción y comenzará a regir desde su promulgación, salvo que ella misma establezca que rige a partir de una fecha posterior"); it is dated to its promulgation in the Gaceta Oficial (`Published:`, the Gaceta date Legispan records), and `In-force-basis:` says so. A clause the scripts cannot read is treated the same way and quoted in `In-force-basis:`. A norm with neither a clause nor a Gaceta date is held, not guessed.
 Norms in force before 1970 are stamped 1970-01-01, with the real day in the subject and the `In-force:` trailer. No
 date in this repository is the day we downloaded anything.
 
 ## Fuentes / Sources
 
 Legispan (Asamblea Nacional de Panamá): the text it extracts from each norm's PDF. Text read from a scan's own OCR
-layer carries `Text-source: publisher OCR` (we do no OCR ourselves). The Constitution, the Código Penal, the Código
+layer carries `Text-source: publisher OCR`. Norms Legispan holds only as scans are read by our own OCR (Tesseract or Surya, run locally, uncorrected) and say so in `Text-source:` and in their README; such a text is kept only when the norm's own heading and article chain are found.
+Where no official text of a code is at hand, a consolidated text from a secondary source (Justia Panamá; the Órgano Judicial CENDOJ editions) is used, marked `Source-status: secondary`, dated to the newest amending norm it cites; the record of that code starts there. The Constitution, the Código Penal, the Código
 Procesal Penal and the Código del Trabajo come from the editions named in README.md.
 
 ## Ahora / Now
