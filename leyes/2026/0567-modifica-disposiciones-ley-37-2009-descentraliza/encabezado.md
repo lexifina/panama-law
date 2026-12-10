@@ -1,0 +1,1 @@
+oe /0 a" Que modifica disposiciones de la Ley 37 de 2009, Que descentraliza la Administración Pública, para facilitar la atención de emergencias catastróficas y la reconstrucción tras el terremoto en Panamá LA ASAMBLEA NACIONAL DECRETA:
