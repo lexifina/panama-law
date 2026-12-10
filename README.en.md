@@ -85,7 +85,7 @@ Each law is credited to itself (`Ley 45 de 2010`), and the Código Procesal Pena
 
 See [`LICENSE`](LICENSE). None of the sources states a licence; the texts are reproduced without change to their wording, as the law of Panama, and the Asamblea Nacional does not endorse this repository. Lexifina's own contributions (the arrangement of the history, the commit messages and the tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts that read the sources and build this repository were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
