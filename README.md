@@ -85,7 +85,7 @@ Cada ley se atribuye a sí misma (`Ley 45 de 2010`), y el Código Procesal Penal
 
 Véase [`LICENSE`](LICENSE). Ninguna de las fuentes indica una licencia; los textos se reproducen sin cambios en su redacción, como derecho de Panamá, y la Asamblea Nacional no respalda este repositorio. Las aportaciones propias de Lexifina (la ordenación del historial, los mensajes de commit y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts que leen las fuentes y construyen este repositorio los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts que leen las fuentes y construyen este repositorio los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
